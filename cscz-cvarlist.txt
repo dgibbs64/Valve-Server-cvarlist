@@ -267,16 +267,16 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/csczserver-script.log <==
-Nov 01 04:24:14.544 csczserver: SEND: PASS: Command "cvarlist" sent to console
-Nov 01 04:24:14.556 csczserver: SEND: INFO: LinuxGSM version: v26.4.0
-Nov 01 04:24:14.560 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
-Nov 01 04:24:34.676 csczserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 01:38:12.379 csczserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 01:38:12.390 csczserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 01:38:12.393 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 01:38:32.493 csczserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/csczserver-console.log <==
 cvarlist
 
 ==> /data/log/script/csczserver-script.log <==
-Nov 01 04:24:35.739 csczserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 01:38:33.519 csczserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/csczserver-console.log <==
 CVar List
@@ -548,27 +548,15 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/csczserver-script.log <==
-Nov 01 04:24:35.751 csczserver: SEND: INFO: LinuxGSM version: v26.4.0
-Nov 01 04:24:35.755 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
-Nov 01 04:24:38.159 csczserver: CORE: PASS: Using cached IP as public IP address
-Nov 01 04:24:39.106 csczserver: MONITOR: PASS: Using cached IP as public IP address
-Nov 01 04:24:41.161 csczserver: MONITOR: PASS: Using cached IP as public IP address
-Nov 01 04:24:42.788 csczserver: MONITOR: INFO: Checking session: CHECKING
-Nov 01 04:24:43.685 csczserver: MONITOR: PASS: Checking session: OK
-Nov 01 04:24:44.622 csczserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
-Nov 01 04:24:45.531 csczserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Nov 01 04:24:45.569 csczserver: MONITOR: INFO: Server name: LinuxGSM
-Nov 01 04:24:45.605 csczserver: MONITOR: INFO: Players: 0/16
-Nov 01 04:24:45.640 csczserver: MONITOR: INFO: Map: de_dust2
-Nov 01 04:24:45.756 csczserver: MONITOR: INFO: LinuxGSM version: v26.4.0
-Nov 01 04:24:45.791 csczserver: MONITOR: PASS: core_exit.sh exiting with code: 0
-Nov 01 04:24:55.868 csczserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 01:38:33.531 csczserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 01:38:33.535 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 01:38:53.639 csczserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/csczserver-console.log <==
 cvarlist
 
 ==> /data/log/script/csczserver-script.log <==
-Nov 01 04:24:56.939 csczserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 01:38:54.674 csczserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/csczserver-console.log <==
 CVar List
@@ -840,12 +828,34 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/csczserver-script.log <==
-Nov 01 04:24:56.952 csczserver: SEND: INFO: LinuxGSM version: v26.4.0
-Nov 01 04:24:56.956 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
-Nov 01 04:25:17.724 csczserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 01:38:54.686 csczserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 01:38:54.690 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 01:38:54.737 csczserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 01:38:55.568 csczserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 01:38:57.710 csczserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 01:38:58.696 csczserver: MONITOR: INFO: Checking session: CHECKING
+Dec 06 01:38:58.914 csczserver: MONITOR: PASS: Checking session: OK
+Dec 06 01:39:00.529 csczserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+
+==> /data/log/console/csczserver-console.log <==
+[S_API FAIL] Tried to access Steam interface SteamNetworkingUtils004 before SteamAPI_Init succeeded.
+
+==> /data/log/script/csczserver-script.log <==
+Dec 06 01:39:00.977 csczserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 06 01:39:00.981 csczserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 06 01:39:00.984 csczserver: MONITOR: INFO: Players: 0/16
+Dec 06 01:39:00.988 csczserver: MONITOR: INFO: Map: de_dust2
+Dec 06 01:39:01.125 csczserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 06 01:39:01.466 csczserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 06 01:39:14.791 csczserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/csczserver-console.log <==
 cvarlist
+
+==> /data/log/script/csczserver-script.log <==
+Dec 06 01:39:15.823 csczserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/csczserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -1115,13 +1125,17 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/csczserver-script.log <==
-Nov 01 04:25:18.145 csczserver: SEND: PASS: Command "cvarlist" sent to console
-Nov 01 04:25:18.157 csczserver: SEND: INFO: LinuxGSM version: v26.4.0
-Nov 01 04:25:18.161 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
-Nov 01 04:25:38.276 csczserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 01:39:15.834 csczserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 01:39:15.838 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 01:39:35.945 csczserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/csczserver-console.log <==
 cvarlist
+
+==> /data/log/script/csczserver-script.log <==
+Dec 06 01:39:36.971 csczserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/csczserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -1391,18 +1405,5 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/csczserver-script.log <==
-Nov 01 04:25:39.350 csczserver: SEND: PASS: Command "cvarlist" sent to console
-Nov 01 04:25:39.362 csczserver: SEND: INFO: LinuxGSM version: v26.4.0
-Nov 01 04:25:39.366 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
-Nov 01 04:25:45.182 csczserver: CORE: PASS: Using cached IP as public IP address
-Nov 01 04:25:46.364 csczserver: MONITOR: PASS: Using cached IP as public IP address
-Nov 01 04:25:48.624 csczserver: MONITOR: PASS: Using cached IP as public IP address
-Nov 01 04:25:50.251 csczserver: MONITOR: INFO: Checking session: CHECKING
-Nov 01 04:25:50.471 csczserver: MONITOR: PASS: Checking session: OK
-Nov 01 04:25:52.870 csczserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
-Nov 01 04:25:52.519 csczserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Nov 01 04:25:52.523 csczserver: MONITOR: INFO: Server name: LinuxGSM
-Nov 01 04:25:52.527 csczserver: MONITOR: INFO: Players: 0/16
-Nov 01 04:25:52.531 csczserver: MONITOR: INFO: Map: de_dust2
-Nov 01 04:25:52.544 csczserver: MONITOR: INFO: LinuxGSM version: v26.4.0
-Nov 01 04:25:52.548 csczserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 06 01:39:36.983 csczserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 01:39:36.986 csczserver: SEND: PASS: core_exit.sh exiting with code: 0
