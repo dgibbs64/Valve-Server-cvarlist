@@ -642,6 +642,11 @@ mp_defuser_allocation                                                           
 mp_disable_autokick                                                              : cmd              : sv, release                      : Prevents a userid from being auto-kicked
 mp_disconnect_kills_bots                                                         : false            : sv, release                      : When a bot disconnects, kill them first.  Requires mp_disconnect_kills_players.
 mp_disconnect_kills_players                                                      : true             : sv, release                      : When a player disconnects, kill them first (triggering item drops, stats, etc.)
+
+==> /data/log/script/cs2server-script.log <==
+Dec 06 06:04:23.567 cs2server: SEND: INFO: LinuxGSM version: v26.6.0
+
+==> /data/log/console/cs2server-console.log <==
 mp_display_kill_assists                                                          : true             : sv, rep, release                 : Whether to display and score player assists
 mp_dm_bonus_length_max                                                           : 30               : sv, rep, release                 : Maximum time the bonus time will last (in seconds)
 mp_dm_bonus_length_min                                                           : 30               : sv, rep, release                 : Minimum time the bonus time will last (in seconds)
@@ -1268,6 +1273,11 @@ respawn_player                                                                  
 restart                                                                          : cmd              : cheat, vconsole_set_focus        : Poor man's restart: reload the current map from disk.
 retake_barrier_clear                                                             : cmd              : sv, cheat                        :
 retake_barrier_point                                                             : cmd              : sv, cheat                        :
+
+==> /data/log/script/cs2server-script.log <==
+Dec 06 06:04:23.571 cs2server: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/cs2server-console.log <==
 retake_barrier_spawn                                                             : cmd              : sv, cheat                        :
 rr_dump_rules                                                                    : cmd              : sv, cheat                        : Print all response rules
 rr_followup_maxdist                                                              : 1800             : sv, cheat                        : 'then ANY' or 'then ALL' response followups will be dispatched only to characters within this distance.
