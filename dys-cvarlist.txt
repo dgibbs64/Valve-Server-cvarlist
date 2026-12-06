@@ -129,20 +129,380 @@ bind_mac                                 : cmd      :                  : Bind th
 BindToggle                               : cmd      :                  : Performs a bind <key> 'increment var <cvar> 0 1 1'
 bloodspray                               : cmd      :                  : blood
 bot                                      : cmd      :                  : Add a bot.
-bot_ai                                   : 0        : , "sv"           : Bots use AI (really bad AI)
-bot_attack                               : 0        : , "sv"           : Shoot!
-bot_crouch                               : 0        : , "sv"           : Bot crouches
-bot_forceclass                           : cmd      :                  : Force class of a given botname, use bot_forceclass <botnick> <classnumber>
-bot_forceimplants                        : cmd      :                  : Force loadout of a given bot, use bot_forceimplants <botnick> <implantmask>.
-bot_forceweapon                          : cmd      :                  : Force weapon of a given botname, use bot_forceweapon <botnick> <weaponnumber>
-bot_gib                                  : cmd      :                  : Gib all bots
-bot_jump                                 : 0        : , "sv"           :
-bot_mimic                                : 0        : , "sv"           : Bot uses usercmd of player by index.
-bot_mimic_yaw_offset                     : 0        : , "sv"           : Offsets the bot yaw.
-bot_sendcmd                              : 0        : , "sv"           : Forces bots to send the specified command. Single commands allowed, no parameters.
-bot_stealth                              : cmd      :                  : Force stealth on. use bot_stealth <botnick>
-bot_tac                                  : cmd      :                  : Forces a tac scan done by the bot. use bot_tac <botnick>
-bot_teleport_to_me                       : cmd      :                  : Teleports a given bot to your position, use bot_teleport_to_me <botnick>
+bot_actions                              : 112      : , "sv"           : Bot action-stack behaviours enabled, a bitmask of (1 << kind): 2 Navigate, 4 Attack, 8 Retreat, 16 Ladder, 32 Cyber, 64 TurretTrapped, 128 Evac, 256 ObjectiveWork, 512 Hold, 1024 SpawnWait. 0 = everything runs in the Legacy think.
+bot_add                                  : cmd      :                  : Add bots: bot_add [-count N] [-punks|-corps] [-frozen]. With bot_quota 0 the bots are manual (bot_kick removes one, bot_kick all removes them all); with a positive quota the command raises bot_quota by N and the population fills to it.
+bot_aggro_max                            : 1        : , "sv", "cheat"  : Highest rolled bot aggression (the roll is 0.2 to this).
+bot_aim_burst_floor                      : 0        : , "sv", "cheat"  : bot_aim_human: aim error falls to this share while a burst goes on.
+bot_aim_burst_tau                        : 0        : , "sv", "cheat"  : bot_aim_human: seconds of fire for the burst correction's first 63%.
+bot_aim_chest_frac                       : 0        : , "sv", "cheat"  : bot_aim_human body point: this far from the target's hull centre (0) to its eyes (1).
+bot_aim_head_share                       : 0        : , "sv", "cheat"  : bot_aim_human: chance per aim window (0.5-0.9 s) to aim at the head, x0.6-1.0 by skill.
+bot_aim_human                            : 1        : , "sv", "cheat"  : 1 = human aim point: chest + rolled head windows, centre far out / on the move, sideways error that settles over a burst. 0 = old.
+bot_aim_low_range                        : 1200     : , "sv", "cheat"  : bot_aim_human: past this the aim point slides to the hull centre (fully at +800u).
+bot_aim_pitch_err                        : 0        : , "sv", "cheat"  : bot_aim_human: scale on the vertical aim error (1 = old).
+bot_aim_speed                            : 0        : , "sv", "cheat"  : Fraction of the aim error a bot closes per 66Hz tick (0-1, frame-rate independent); capped by the fight turn rate.
+bot_aim_tolerance                        : 6        : , "sv", "cheat"  : Bots fire once their 3D aim error is within this many degrees (at least the angle the target's width subtends).
+bot_allowed_maps                         : 0        : , "sv"           : Exact comma/semicolon-separated BSP basenames (case-insensitive); empty allows nowhere, * (the default) allows everywhere. Denied maps remove existing bots.
+bot_ammo_save_clips                      : 2        : , "sv", "cheat"  : c4: 'low ammo' = clip + reserve below this many full clips.
+bot_ammo_save_mult                       : 2        : , "sv", "cheat"  : c4: a low-ammo clip weapon holds fire past this many times its preferred range band max (0 = off).
+bot_autojump                             : 1        : , "sv", "cheat"  : Bots hop low obstacles they can't step over (Dystopia has a low step height).
+bot_aware_callouts                       : 0        : , "sv", "cheat"  : ha5: share first sightings with the team (voice call-outs, rate-limited) and call for backup when outnumbered (0 = off).
+bot_aware_corner                         : 0        : , "sv", "cheat"  : ha10: while walking, pre-aim down the leg after the next path turn (> 45 deg, within 350u) before turning it (0 = off, 1 = every turn, 2 = sparse: real corners, no mate ahead, walk direction unseen 0.3 s max).
+bot_aware_fallback                       : 0        : , "sv", "cheat"  : ha4: outnumbered by 2+ known enemies, regroup on the nearest friend instead of pushing (0 = off).
+bot_aware_fov                            : 0        : , "sv", "cheat"  : ha1: full view-cone angle (deg) inside which bots see enemies at once (0 = off: all-round sight).
+bot_aware_fov_keep                       : 0        : , "sv", "cheat"  : ha1: the enemy a bot is fighting stays in view this many s after it was last seen, even outside the cone (a player keeps tracking the target in a duel; 0 = off).
+bot_aware_fov_peri                       : 200      : , "sv", "cheat"  : ha1: full peripheral angle (deg): outside bot_aware_fov but inside this, a moving / firing enemy is noticed at bot_aware_peri_rate per s (a still one at a quarter of it).
+bot_aware_glance                         : 0        : , "sv", "cheat"  : ha7: while walking with nothing to look at, glance along the open sightlines beside the heading (0 = off).
+bot_aware_hear                           : 1        : , "sv", "cheat"  : ha2: bots hear enemy gunfire, running footsteps and explosions (0 = off).
+bot_aware_hear_blast                     : 2600     : , "sv", "cheat"  : ha2: explosion hearing range.
+bot_aware_hear_gun                       : 2600     : , "sv", "cheat"  : ha2: gunfire hearing range (melee: 400).
+bot_aware_hear_step                      : 750      : , "sv", "cheat"  : ha2: running footsteps hearing range (x1.3 sprinting).
+bot_aware_implants                       : 0        : , "sv", "cheat"  : ha6: steps heard close by with nobody in view start a thermal hunt; TAC scan before a search / trade push (0 = off).
+bot_aware_memory                         : 1        : , "sv", "cheat"  : ha3: bots remember last-known enemy positions, pre-aim and search them (0 = off).
+bot_aware_memory_s                       : 12       : , "sv", "cheat"  : ha3: seconds a seen contact is remembered (heard: x0.6).
+bot_aware_pace                           : 0        : , "sv", "cheat"  : ha4: an attacker alone far ahead of its team walks until a friend closes up (0 = off).
+bot_aware_peri_near                      : 0        : , "sv", "cheat"  : ha1: inside the peripheral band an enemy this close is noticed at once, moving or not (a player sees somebody beside him; 0 = off).
+bot_aware_peri_rate                      : 3        : , "sv", "cheat"  : ha1: peripheral noticing rate (per s) for a moving / firing enemy.
+bot_aware_rotate                         : 1        : , "sv", "cheat"  : ha9: with no known contact for bot_aware_rotate_s, attackers stop holding / probing and push the objective, defenders drop a far investigate and go home (0 = off).
+bot_aware_rotate_s                       : 10       : , "sv", "cheat"  : ha9: seconds without a known contact before a bot rotates.
+bot_aware_route_guard                    : 1        : , "sv", "cheat"  : ha8: drop an aware search / trade / regroup whose route crosses a learned stuck area, or that stalls on the way (0 = off).
+bot_aware_search_range                   : 1400     : , "sv", "cheat"  : ha3: farthest remembered contact a bot goes to search.
+bot_aware_trade                          : 0        : , "sv", "cheat"  : ha4: the nearest two free teammates push to where a teammate just died (0 = off).
+bot_aware_trade_range                    : 1500     : , "sv", "cheat"  : ha4: a teammate's death this close is ours to trade.
+bot_badarea_episodes                     : 3        : , "sv", "cheat"  : Stuck episodes before a nav area is excluded as a roam/hold goal.
+bot_bhop                                 : 1        : , "sv"           : Bots bunnyhop along long, straight, safe stretches of path (only with sv_newmovement 0).
+bot_bhop_fight                           : 1        : , "sv"           : Bots hop in fights when it pays: closing on a shotgun / melee target, escaping when hurt, dodging an incoming grenade / rocket (bot_bhop is the master switch).
+bot_body_peel                            : 1        : , "sv", "cheat"  : an enemy that shot a jacked-in teammate's body in the last 3 s scores as a top threat
+bot_body_veto_step_s                     : 0        : , "sv", "cheat"  : c1: seconds of friend_body veto before the side step (was 1.0).
+bot_body_veto_step_speed                 : 0        : , "sv", "cheat"  : c1: friend_body side step speed, fraction of max speed (was 0.5).
+bot_break_blast_io                       : 0        : , "sv", "cheat"  : h19: a breakable's blast keep-out also counts env_explosions its OnBreak output fires (0 = off: its own explode fields only)
+bot_break_blast_io_delay                 : 0        : , "sv", "cheat"  : h19: OnBreak env_explosions fired within this many s of the break count for the keep-out
+bot_break_blast_io_late                  : 0        : , "sv", "cheat"  : h19: an OnBreak env_explosion's keep-out applies once the breakable's health is at or below this share of its max health
+bot_break_blast_late                     : 0        : , "sv", "cheat"  : c13: an explosive breakable's blast keep-out applies only once its health is at or below this share of its max health (floor 300 hp; 0 = always, the old rule)
+bot_bridge_door_floor                    : 1        : , "sv", "cheat"  : u3: a start-open func_door no thicker than 16u is a retractable bridge: it blocks A* edges over its closed footprint until fully closed (0 = off)
+bot_chat                                 : 1        : , "sv"           : Bots say a short in-character chat line now and then (gg, nice shot, on it, cover me...).
+bot_chat_interval                        : 240      : , "sv"           : Chat budget: seconds for a bot to earn one chat line (at most one banked; gg is free).
+bot_class_churn                          : 0        : , "sv"           : Chance a bot changes class / weapon / implant kit after a death.
+bot_cloak_detect_range                   : 250      : , "sv", "cheat"  : Bots notice a fully cloaked enemy's shimmer only within this range (x1.5 if it moves fast).
+bot_cmd_truedir                          : 0        : , "sv", "cheat"  : r68: grounded bots send a 400-long forward/side command along the requested direction instead of a 900 command the +-400 per-axis clamp bends (same ground speed)
+bot_combat                               : 1        : , "sv", "cheat"  : Bots aim at and fire on visible enemies.
+bot_combat_range                         : 400      : , "sv", "cheat"  : Distance a fighting bot tries to hold from its target (closes in past 1.25x, backs off inside 0.6x).
+bot_contact_hunt                         : 0        : , "sv", "cheat"  : 1 = defenders hunt the enemy when their team has had no fight for bot_contact_hunt_quiet_s (no-contact maps such as dys_coast).
+bot_contact_hunt_max                     : 2        : , "sv", "cheat"  : bot_contact_hunt: hunters per team at once.
+bot_contact_hunt_quiet_s                 : 45       : , "sv", "cheat"  : bot_contact_hunt: seconds without a team fight before a hunt.
+bot_contact_hunt_s                       : 60       : , "sv", "cheat"  : bot_contact_hunt: a hunt ends this long after it starts.
+bot_crack_any                            : 1        : , "sv", "cheat"  : u3: deckers crack a trigger_crackable that opens no door (objective cracks), session = CrackTime + 4 s
+bot_crack_hold_spot                      : 1        : , "sv", "cheat"  : u3: an attacking decker holds inside a door-less trigger_crackable near its hold anchor (0 = normal slot)
+bot_crack_room_keepout                   : 1        : , "sv", "cheat"  : u5: non-crackers do not hold in the nav area under an enabled door-less trigger_crackable near their hold anchor (0 = off)
+bot_crack_sticky                         : 1        : , "sv", "cheat"  : u6: keep the chosen cracker of a crack trigger while it is valid (0 = nearest every call)
+bot_crouch_jump                          : 1        : , "sv", "cheat"  : h16: bots crouch-jump a lip above the 52u plain jump (up to bot_crouch_jump_max): the move gate and the autojump take it and the bot ducks at the apex (0 = off)
+bot_crouch_jump_max                      : 60       : , "sv", "cheat"  : h16: the tallest lip (feet to lip top) a crouch-jump takes
+bot_crouch_jump_vz                       : 100      : , "sv", "cheat"  : h16: the crouch-jump ducks once the upward speed falls below this (the apex)
+bot_cyber_air                            : 1        : , "sv", "cheat"  : r65: validate lattice glides (drop >= 128u) by a ballistic rollout of the cyber air physics; the executor flies the validated law
+bot_cyber_air_gen                        : 1        : , "sv", "cheat"  : r66: roll free flights off the ledges nearest the target when a lattice ends without a route; landings become air transfers
+bot_cyber_air_gen_rounds                 : 3        : , "sv", "cheat"  : r68: generation rounds per target (a round re-rolls only when its nearest ledge is >= 256u closer than the last round's)
+bot_cyber_air_log                        : 0        : , "sv", "cheat"  : r65: ev=cyberfly samples every 2 ticks while airborne with gravity in cyberspace
+bot_cyber_air_reject                     : 1        : , "sv", "cheat"  : r65: an infeasible glide landing is refused by the A* (0: logged only)
+bot_cyber_air_runout                     : 1        : , "sv", "cheat"  : r68: a generated landing faster than 300 u/s across its floor must still be supported where friction stops it (min(v/4, 512)u)
+bot_cyber_bake_fair                      : 1        : , "sv", "cheat"  : r56: in bake mode serve the target's background lattices least-CPU-first (equal shares) instead of round-robin
+bot_cyber_bake_full_s                    : 20       : , "sv", "cheat"  : r56: seconds of full-rate bake per target need
+bot_cyber_bake_ms                        : 2        : , "sv", "cheat"  : r50: per-tick lattice bake budget (ms) while no avatar is in cyberspace (<= 0.45: off)
+bot_cyber_bake_slow_ms                   : 0        : , "sv", "cheat"  : r53: per-tick bake budget (ms) once a bake need is older than bot_cyber_bake_full_s (r56: effective)
+bot_cyber_bake_stop_s                    : 60       : , "sv", "cheat"  : r56: after this many seconds of one target's need no bake mode (background window only)
+bot_cyber_body_half                      : 1        : , "sv", "cheat"  : c5: Cyber behaviour body_hurt exit only under half health (legacy r42 rule); 0 = any hit
+bot_cyber_body_hold                      : 1        : , "sv", "cheat"  : a nearly-done decker ignores the half-health body exit until the body is under 25% health / 15 hp
+bot_cyber_body_stay                      : 1        : , "sv", "cheat"  : r88: a nearly-done decker does not leave on body damage at all (the body died 0.3-4 s after 7 of 7 body_hurt exits)
+bot_cyber_break                          : 1        : , "sv", "cheat"  : r59b: the decker shoots objective breakables inside cyberspace (cyber rail)
+bot_cyber_brush_toggle                   : 1        : , "sv", "cheat"  : u6: lattice nodes near a func_brush whose solidity toggles are re-tested (0 = off)
+bot_cyber_cache                          : 1        : , "sv", "cheat"  : r66: load precomputed lattices from resource/botlattice/<map>_t<team>_<root>.blc
+bot_cyber_cache_grow                     : 12000    : , "sv", "cheat"  : lab/escort2: cells a cache-loaded lattice may add beyond its loaded size, past bot_cyber_grid_cap and the node budget (0 = off)
+bot_cyber_cache_save                     : cmd      :                  : bot_cyber_cache_save: write every lattice's geometry to <mod>/botlab_lattice_<map>_t<team>_<root>.blc (lab; install under resource/botlattice/).
+bot_cyber_cellcache                      : 1        : , "sv", "cheat"  : r50: cell occupancy cache + sweep-free edges between free cells
+bot_cyber_contact_drift                  : 0        : , "sv", "cheat"  : r68: a contact out of an unsupported fall may drift (u, across the fall) at most this x the fall + 64 (0 = off)
+bot_cyber_contact_fall                   : 448      : , "sv", "cheat"  : r67 (edit 156): longest unsupported fall (u) a contact transition may end (0 = off)
+bot_cyber_corner_graze                   : 1        : , "sv", "cheat"  : cb9: a contact probe that grazes a perpendicular cyber_floor face at its end slides the contact point 12u off that edge (0 = off)
+bot_cyber_diag_contact                   : 1        : , "sv", "cheat"  : r68: refuse gravity-on axis changes onto / off a diagonal cyber face (largest normal component < 0.9) (0 = allow)
+bot_cyber_diag_rise_cost                 : 512      : , "sv", "cheat"  : r74: search cost (u) of a diagonal step up into a gravity-off cell (0 = off)
+bot_cyber_dump                           : cmd      :                  : bot_cyber_dump <jip-entindex>: cached admission/live search and last 200 rejection records.
+bot_cyber_entry_ice_reach                : 320      : , "sv", "cheat"  : r83: a team-filter trigger within this many units of a JIP's cyber start hands its ICE to the entering team (planning; was 64)
+bot_cyber_escort                         : 1        : , "sv", "cheat"  : u3: cyber-only objectives - surplus meat bots push to the enemy JIP / its killable turret / the enemy decker body. 0 = off; 1 = live; 2 = shadow (log ev=util kind=escort, legacy decides). Independent of bot_util_goal.
+bot_cyber_escort_block                   : 40       : , "sv", "cheat"  : escort2: a teammate within this many units of my slot blocks it and I drop the push. 0 = off.
+bot_cyber_escort_block_s                 : 4        : , "sv", "cheat"  : escort2: seconds a blocked escort stays off the push.
+bot_cyber_escort_max                     : 2        : , "sv", "cheat"  : escort2: most escorts pushing to one anchor (lowest entindex keeps it). 0 = no cap (legacy).
+bot_cyber_escort_spread                  : 96       : , "sv", "cheat"  : escort2: radius of the per-escort slots around the push point, fanned on the home side. 0 = all share the point (legacy).
+bot_cyber_fall_contact                   : 1        : , "sv", "cheat"  : c9: a planned step straight along gravity onto a perpendicular cyber_floor is steered as a contact (toward the face), never as a convex wrap (0 = old)
+bot_cyber_fall_lead                      : 128      : , "sv", "cheat"  : c10: before a planned drop along gravity onto a perpendicular cyber_floor, aim the fall this many units (max) sideways at the touch pose, so the catch starts lined up with the face (0 = off)
+bot_cyber_fall_touch                     : 1        : , "sv", "cheat"  : cb22: airborne next to a planned face along our gravity (a fall contact), steer into it rather than holding 2u short (0 = off)
+bot_cyber_final_hack_margin              : 2        : , "sv", "cheat"  : c7: energy margin over a screen hack's real drain (DoCyber: remap(cpu 0..100 -> 0.5..4)/s for the program time, plus a 2 s press) when it is the jack-in's last job and no cyber enemy is near (<0 = the old 13 + one extra second reserve)
+bot_cyber_gap_fall                       : 0        : , "sv", "cheat"  : cb12: a step jump over a gap that falls 64u+ below its takeoff blocks that route point's next step proof for 10 s (0 = off)
+bot_cyber_goal_park_s                    : 90       : , "sv", "cheat"  : c5: seconds a route-parked cyber goal stays set aside
+bot_cyber_goal_park_wait                 : 40       : , "sv", "cheat"  : c5: seconds a decker waits at a JIP for a cyber goal (not a screen) route before the goal is set aside (0 = off)
+bot_cyber_goal_unpark                    : 1        : , "sv", "cheat"  : c5: a route-parked cyber goal is released as soon as a teleport / keypad / jump pad state or a grid route policy changes (0 = wait out bot_cyber_goal_park_s)
+bot_cyber_goalless_ms                    : 6        : , "sv", "cheat"  : r72: background lattice work per 5 s while the team's mission has had no cyber goal for 10 s (>= bot_cyber_window_ms: off)
+bot_cyber_goals                          : 1        : , "sv", "cheat"  : r51: the decker also works use / touch completers inside cyberspace
+bot_cyber_grid_cap                       : 16000    : , "sv", "cheat"  : r60n: nodes per lattice (every lattice that became ready had <= 5.1k)
+bot_cyber_jumppad                        : 1        : , "sv", "cheat"  : jump pads in the cyber lattice: a gravity-on cell on an enabled cyber_jumppad leads only to its predicted landing (and the launch column)
+bot_cyber_keypad                         : 1        : , "sv", "cheat"  : injection: bots solve dys_screen keypads (math_counter/logic_compare) that enable a lattice teleport: read the code, press digits 0.6 s apart, enter, take the teleport
+bot_cyber_linkdiag                       : cmd      :                  : bot_cyber_linkdiag <jip-entindex> <screen-entindex>: that grid's lattice points nearest the screen's use point and every blocker between them.
+bot_cyber_lip_wrap                       : 1        : , "sv", "cheat"  : c10: grounded on top of the planned contact face's brush (behind its plane, the point below us), walk off the lip and catch the face as a convex wrap instead of failing the support proof (0 = old)
+bot_cyber_node_budget                    : 120000   : , "sv", "cheat"  : r50: total lattice nodes over all grids
+bot_cyber_noprogress_s                   : 20       : , "sv", "cheat"  : a3: Cyber behaviour jacks out after this many seconds with no travel, press or hack progress (reason=no_progress)
+bot_cyber_pad_chord                      : 1        : , "sv", "cheat"  : cyber carrot/skip chords never cross an enabled jump pad that is not the route's planned launch (steps the carrot back)
+bot_cyber_pad_coast                      : 1        : , "sv", "cheat"  : r83: a jump-pad ride holds its horizontal speed toward the predicted landing (0 = the old speed-0 brake)
+bot_cyber_pad_entry_cost                 : 768      : , "sv", "cheat"  : r81: lattice cost of a gravity-on, non-rising step into a cyber_jumppad's trigger box (0 = off)
+bot_cyber_persist                        : 1        : , "sv", "cheat"  : r50: lattices persist (no lifetime work cap; every candidate JIP is prebuilt concurrently)
+bot_cyber_phase16                        : 1        : , "sv", "cheat"  : r50 fix 1D: the lattice root sits 16u off the start on every axis (hull faces 16u from 64-aligned walls); node 0 stays the start
+bot_cyber_phase_support                  : 1        : , "sv", "cheat"  : r62: drop the lattice phase along the start's up axis when the phased root has no support within 96u there but the unphased root has
+bot_cyber_pull                           : 0        : , "sv", "cheat"  : Cyber carrot string-pull corridor on floors (else the r42 first-leg cone).
+bot_cyber_recovery_escalate_s            : 3        : , "sv", "cheat"  : r82: seconds of lost route (fallback active) before the personal re-search gets bot_cyber_recovery_escalate_us every 2nd tick (0 = off)
+bot_cyber_recovery_escalate_us           : 300      : , "sv", "cheat"  : r82: the escalated re-search slot (microseconds, a floor over the shared cyber budget)
+bot_cyber_rekey                          : 1        : , "sv", "cheat"  : r74: re-key a lattice's build frontier by the new target on a target change
+bot_cyber_replan_hold                    : 0        : , "sv", "cheat"  : r72: after a lost route (stall / blocked-leg replan) hold still up to this many seconds while the personal re-search runs at the live budget, then the fallback (0 = off)
+bot_cyber_search_patience                : 25       : , "sv", "cheat"  : c5: seconds without progress a decker stays in cyberspace while the route search to its goal still runs (0 = old 10 s exit)
+bot_cyber_slope_flat_top                 : 1        : , "sv", "cheat"  : cb21: the cb10 slope walk also takes a ramp up to a flat route point (the point's normal is the gravity up) (0 = off)
+bot_cyber_slope_realize                  : 1        : , "sv", "cheat"  : cb10: a supported route point on a walkable slope (support normal . axis-true gravity >= 0.85) is realized when we stand on ground (0 = off)
+bot_cyber_splice                         : 1        : , "sv", "cheat"  : r81: a replan after a failed cyberspace leg re-searches only to the abandoned route's tail and splices it (0 = full re-search)
+bot_cyber_splice_hold                    : 0        : , "sv", "cheat"  : r81: extra seconds of replan hold (on top of bot_cyber_replan_hold) while a splice re-search runs
+bot_cyber_splice_window                  : 3        : , "sv", "cheat"  : r81: seconds a captured route tail stays usable for the next personal re-search
+bot_cyber_squeeze_pass                   : 1        : , "sv", "cheat"  : r47: when a lattice route search would end without a route, re-expand every blocked edge once with the flush-cell squeeze on everywhere (not only near ICE).
+bot_cyber_stall_nodes                    : 4000     : , "sv", "cheat"  : r62: a lattice stops building (admission=stalled) when its nearest node to the use point has not improved by 128u over this many added nodes (0 = off)
+bot_cyber_static_untargeted              : 1        : , "sv", "cheat"  : lab/escort2: a named, unparented static brush (func_brush/func_wall/func_detail/func_illusionary) that no entity output targets is static lattice structure (0 = any name counts dynamic)
+bot_cyber_step_carry                     : 1        : , "sv", "cheat"  : cb8: in a step jump, over a supported route point (24-96u above it, 24u across), aim at the next same-mode point (0 = off)
+bot_cyber_strafe                         : 0        : , "sv", "cheat"  : Bots strafe-run (45 degree view offset) on cyber floors.
+bot_cyber_tele_via                       : 0        : , "sv", "cheat"  : u5 (experimental, off): lattices head for a live teleport that lands much closer to the target; stalled lattices roll long drops toward it
+bot_cyber_teleport                       : 1        : , "sv", "cheat"  : injection: lattice teleport edges for mid-route trigger_teleport volumes (team filter, live enable state); a node inside a live teleport leads only to its destination
+bot_cyber_wait_bake_ms                   : 2        : , "sv", "cheat"  : h11: per-tick lattice bake budget (ms) while a decker waits at its JIP for the route (0 = bot_cyber_bake_slow_ms; A/B 2.0)
+bot_cyber_wait_floor_ms                  : 0        : , "sv", "cheat"  : r81b: per-tick lattice build/search floor (ms) for the lattice a decker waits on at its JIP (0: off)
+bot_cyber_window_ms                      : 20       : , "sv", "cheat"  : r56: background lattice work per 5 s while no avatar is live and no bake runs (was 40)
+bot_cyber_work_cap                       : 1800     : , "sv", "cheat"  : Milliseconds of grid work before a route search for a bot outside cyberspace gives up (work_limit). r47: 600 -> 1800 (dys_coast's obj-1 routes are 5000u+; 456 nodes at 600 ms; the work is sliced per tick, so this only lengthens the wait).
+bot_cyber_work_s                         : 90       : , "sv", "cheat"  : a3: Cyber behaviour work budget in seconds before it jacks out (reason=budget)
+bot_cyber_wrap_cells                     : 4        : , "sv", "cheat"  : r69: a convex wrap whose new face runs fewer cells along the fall is penalised (0 = off)
+bot_cyber_wrap_cost                      : 2048     : , "sv", "cheat"  : r69: search cost (u) per missing cell of a short convex wrap
+bot_deadlock_respawn                     : 10       : , "sv", "cheat"  : r68: seconds of gate deadlock (reason-7 refusal on the ground, under 32u of movement) - or r69 (edit 176) of a commanded move with under 24u of displacement - before an authorised respawn (0 = off)
+bot_deadlock_step                        : 1        : , "sv", "cheat"  : r68: seconds of continuous reason-7 (unproven) refusal on the ground before the at-rest backstep may take any Bot_TestMove-proved direction (0 = off)
+bot_deadly_memo                          : 1        : , "sv", "cheat"  : r62: republish a stored deadly table for a hurt / water state seen before
+bot_deadly_strip_transit                 : 1        : , "sv", "cheat"  : Routes and planned landings may cross deadly-table strip areas (narrow areas beside a deadly fall); goals and holds never use them.
+bot_debug                                : 0        : , "sv", "cheat"  : Log bot nav/AI state (area, path, goal) once/sec per bot.
+bot_deck                                 : cmd      :                  : bot_deck <name>: use a nearby JIP, then hover until the 20s timeout (requires a cyberdeck).
+bot_deck_admit_same_area                 : 1        : , "sv", "cheat"  : r86: a deck admission proof is not restarted when its goal point moves inside the same goal area
+bot_deck_door_near                       : 640      : , "sv", "cheat"  : silo-cyb: the decker's door-first press starts within this distance of the closed door (0 = anywhere on the path)
+bot_deck_enemy_spawn_jip                 : 1024     : , "sv", "cheat"  : h11: a JIP within this distance of an enabled enemy spawn point is ranked after the other JIPs of a cyber mission (0 = off; A/B 1024)
+bot_deck_escort_first                    : 1        : , "sv", "cheat"  : r85: escort-first entry - the decker holds back until a teammate is alive on its JIP stand's level / advanced (or bot_deck_escort_first_max s), and two attackers push to the stand first (0 = the old trail rule)
+bot_deck_escort_first_dist               : 2000     : , "sv", "cheat"  : r85: the escort-first band - the decker holds within this 2D distance of its JIP (the old trail: 1300)
+bot_deck_escort_first_max                : 30       : , "sv", "cheat"  : r85: seconds a life the escort-first hold lasts at most
+bot_deck_escort_first_room               : 1        : , "sv", "cheat"  : r88: escort-first ends only when a teammate is in the stand's room (450u, level) or at the cap - not when a lead is merely 300u ahead
+bot_deck_hot_clear                       : 0        : , "sv", "cheat"  : c21: the decker of a JIP at an enemy spawn waits back until a teammate holds the stand and it is quiet; the other attackers push to the stand (0 = off)
+bot_deck_hot_clear_calm                  : 6        : , "sv", "cheat"  : c21: seconds with no enemy seen near the stand after which the decker goes even if no teammate holds it (0 = held stand only)
+bot_deck_hot_clear_dist                  : 1800     : , "sv", "cheat"  : c21: the decker holds within this distance of a hot JIP's stand (and beyond 400u)
+bot_deck_hot_clear_max                   : 25       : , "sv", "cheat"  : c21: seconds a life the hot-JIP hold lasts at most
+bot_deck_hot_clear_quiet                 : 2        : , "sv", "cheat"  : c21: seconds the held stand must stay quiet before the decker goes
+bot_deck_hot_clear_radius                : 1100     : , "sv", "cheat"  : c21: an enemy a teammate saw within this distance of the stand makes it hot
+bot_deck_jip_refresh                     : 1        : , "sv", "cheat"  : r74: re-rank the deck mission's JIPs when a nearer JIP turns on
+bot_deck_jip_stuck_s                     : 10       : , "sv", "cheat"  : h19: the deck mission's owner within 300u of its JIP this many s with no approach / jack-in: mission reset, then a hand-off (0 = off)
+bot_deck_nav_no_pocket                   : 16       : , "sv", "cheat"  : h12: a JIP proof NO that expanded fewer areas than this is the decker's pocket, not the JIP (with bot_deck_nav_no_settle)
+bot_deck_nav_no_settle                   : 5        : , "sv", "cheat"  : h12: hold a decker's JIP nav_no during a forbidden rebuild, this many s after a publish / turret / door change, or for a pocket flood (0 = off; A/B 5)
+bot_deck_navno_presswait                 : 45       : , "sv", "cheat"  : sto: seconds after the decker's own cyber screen press during which a JIP nav NO re-proves instead of counting (doors still opening; 0 = off)
+bot_deck_navtimeout_proof                : 1        : , "sv", "cheat"  : r84: a decker's 25 s nav_timeout fallback counts from the start of the pending admission proof (0 = from when the JIP was chosen)
+bot_deck_prereq_hold                     : 1        : , "sv", "cheat"  : c14: a set-aside turret screen newly proven to gate the objective is un-banned and an approaching decker retargets to it (0: off)
+bot_deck_proof_no_excl                   : 1        : , "sv", "cheat"  : r84: a decker's JIP admission proof ignores the bot's own short failed-edge exclusions (0 = they refuse the proof too)
+bot_deck_reach_far                       : 1        : , "sv", "cheat"  : u4: when no JIP camera is within 20000 u of the cyber goal, every JIP is a candidate (0 = the 20000 cut stays)
+bot_deck_regroup                         : 0        : , "sv", "cheat"  : r87: escort-first with no teammate within 1000u - trail the nearest living teammate bot (any distance) instead of entering alone
+bot_deck_routefail_repeat                : 1800     : , "sv", "cheat"  : r88: seconds a cyber entry stays behind the others once its route to a target failed twice (r87: 600)
+bot_deck_routefail_twin                  : 1        : , "sv", "cheat"  : r88: a route failure also covers another JIP whose camera is within 128u of the failed one's (the same cyber entry) for the same target
+bot_deck_routefail_window                : 420      : , "sv", "cheat"  : r87: seconds a JIP whose cyber route to a target failed inside stays behind the others (first failure; 600 from the second; r80: 90)
+bot_deck_snap_deadend_clear              : 1        : , "sv", "cheat"  : c20: a proved deck stand refused only by one of the bot's own dead ends clears those dead ends and is set again (once per bot and JIP every 60 s) instead of an approach_fail why=snap (0 = off)
+bot_deck_sticky_far                      : 1500     : , "sv", "cheat"  : r86: distance (2D) from the JIP beyond which an approach stall is a route snag
+bot_deck_sticky_jip                      : 1        : , "sv", "cheat"  : r86: a decker's recovery / no-progress approach failure beyond bot_deck_sticky_far of its JIP counts against the JIP only every third time
+bot_deck_threat_patience                 : 8        : , "sv"           : r48: seconds a near enemy may hold a decker off its jack-in (approach gate and the hold at the JIP) before it commits anyway (bot_nofire: half).
+bot_deck_wait                            : 20       : , "sv", "cheat"  : r62: seconds after leaving its pad a decker waits in place for its team's deck mission to assign a JIP (0 = off)
+bot_decker_strand_respawn                : 30       : , "sv", "cheat"  : r70 (Mike): seconds of nav NO from every jack point of the deck mission (none YES or pending) before the owner's authorised respawn (0 = off). r74: decided by Bot_DeckStrandFlood - no jack point within reach of the nav links the owner stands on
+bot_door_ahead_back                      : 0        : , "sv", "cheat"  : h9: a recovering bot next to a closed door also checks this many path edges behind its path index for the door crossing (0 = off)
+bot_door_ahead_debug                     : 0        : , "sv", "cheat"  : h9 debug: log each closed door near a recovering bot and its next path points
+bot_door_cyber                           : 1        : , "sv", "cheat"  : cyd: the door scan also pairs dys_cyberscreen buttons (one logic_relay hop) with func_doors; an attacking decker hacks one while its closed door blocks the team (0 = off)
+bot_door_cyber_hold                      : 120      : , "sv", "cheat"  : cyd: seconds a door learned closed by a teammate counts as blocking the team
+bot_door_press_any                       : 1        : , "sv", "cheat"  : sdp: any attacker whose path crosses a closed screen-opened door presses its screen (nearest bot, no enemy in sight, per-door cooldown; 0 = off)
+bot_door_press_cool                      : 6        : , "sv", "cheat"  : sdp: seconds after a door-press pick before another bot may start one at the same door
+bot_door_screen_learn                    : 0        : , "sv", "cheat"  : h9: a bot that is not the decker on its jack approach learns a closed screen-opened door ahead as closed (re-plans) instead of pushing into it (0 = off)
+bot_door_screen_relay                    : 1        : , "sv", "cheat"  : h10: the door-screen scan follows a screen's logic_relay Trigger to the relay's OnTrigger doors (one hop; 0 = off)
+bot_drop_excl_dropedge                   : 1        : , "sv", "cheat"  : nst: a failed drop landing test refuses the drop edge itself, not the flat edge after it (0 = off)
+bot_drop_goal_noexcl                     : 1        : , "sv", "cheat"  : nst: a drop cancelled by a goal change does not refuse its edge (0 = off)
+bot_drop_hurt_floor_pad                  : 1        : , "sv", "cheat"  : r84: a drop forecast step that lands on / slides along a floor sweeps hurts without the 16u pad under the hull (0 = the old pad)
+bot_drop_navlink                         : 1        : , "sv", "cheat"  : nld: a nav-linked drop whose generic lip probes / forecast refuse it (a narrow crouch shaft: dys_silo vent 4440 -> 93, 384u through hatch vendoor) is planned as a straight duck-hull walk into a clear vertical shaft onto the linked landing area, when the fall is survivable (0 = off)
+bot_drop_navlink_min                     : 96       : , "sv", "cheat"  : nld: shallowest drop (units) the nav-link fallback plans
+bot_drop_navlink_speed                   : 110      : , "sv", "cheat"  : sto: walk-off speed of a nav-link drop (0 = 70; at 70 medium and heavy bots creep at ~5 u/s and time out on dys_silo 4440 -> 93)
+bot_drop_prop_sidestep                   : 1        : , "sv", "cheat"  : cb16: a ground-drop walk-up stalled against a physics prop slides its lip up to 56u along the edge to a clear line (0 = off)
+bot_drop_stairs_walk                     : 1        : , "sv", "cheat"  : nst: a nav link into or out of a STAIRS area that falls no more than bot_drop_stairs_walk_max is walked, not planned as a ground drop (dys_silo 4419 -> 4422: a 90u 'drop' between two sloped stair pieces, planned as a walk-off, missed its landing every time) (0 = off)
+bot_drop_stairs_walk_max                 : 192      : , "sv", "cheat"  : nst: deepest stair link (units) walked instead of dropped
+bot_edge_guard                           : 1        : , "sv", "cheat"  : r62: a walking bot's predicted stop must keep its centre over floor wherever the fall beyond would be deadly (deep water, hurt, deadly area, void)
+bot_escort_stack                         : 1        : , "sv", "cheat"  : sto: escorts stack at a staging point and push the defended JIP together, the decker behind them (0 = off)
+bot_escort_stack_defenders               : 2        : , "sv", "cheat"  : sto: live defenders within 1024u of the JIP that call for a stack (one lone defender: the ordinary escort)
+bot_escort_stack_dist                    : 1100     : , "sv", "cheat"  : sto: the staging point's distance from the JIP, toward the attackers' spawn
+bot_escort_stack_go                      : 25       : , "sv", "cheat"  : sto: seconds a released push lasts before the escorts stack again
+bot_escort_stack_lag                     : 3        : , "sv", "cheat"  : sto: seconds after the release before the decker moves up
+bot_escort_stack_max                     : 45       : , "sv", "cheat"  : sto: seconds a stack waits at most before it pushes anyway
+bot_escort_stack_min                     : 2        : , "sv", "cheat"  : sto: escorts within 450u of the staging point that release the push (fewer if fewer are alive)
+bot_escort_wait_max                      : 35       : , "sv", "cheat"  : r82 (was 6): seconds a life the decker waits (900-3000u from the objective) for a teammate to lead it in
+bot_fetch_crack_stage                    : 45       : , "sv", "cheat"  : c18: max seconds a carrier holds an ICE-cracking delivery until the decker is staged at its JIP with 90% energy; the decker stages there meanwhile (0 = off)
+bot_fetch_cyber_drain                    : 1        : , "sv", "cheat"  : cb1: a cyberspace objective whose screen is inside an enabled energy drain for our team: fetch any trigger_item for us regardless of distance and keep the decker out until the drain is off (0 = off)
+bot_fetch_deliver_spot                   : 1        : , "sv", "cheat"  : cb3: deliver a fetched item to a clear standing spot whose hull overlaps the trigger (not its centre, which can be inside a prop) (0 = off)
+bot_ffg_pad_max                          : 12       : , "sv", "cheat"  : bot_friendly_fire_guard: the largest cone pad (units) added to a team mate's box when bot_ffg_strict is 0.
+bot_ffg_range                            : 300      : , "sv", "cheat"  : bot_friendly_fire_guard: with bot_ffg_strict 0, only a mate this close to the shooter (units) holds fire; 0 = any range.
+bot_ffg_step_any                         : 1        : , "sv", "cheat"  : bot_friendly_fire_guard: 1 = a team mate in the shot line gets the side step even while the bot has a task/work/supply target; 0 = old exclusions.
+bot_ffg_strict                           : 0        : , "sv", "cheat"  : bot_friendly_fire_guard: 1 = the strict pad (6u + 1.41 x cone x range, no cap, any range); 0 = 4u + cone x range, capped at bot_ffg_pad_max, mates within bot_ffg_range.
+bot_ffg_tight_s                          : 0        : , "sv", "cheat"  : bot_friendly_fire_guard: with bot_ffg_strict 0, seconds of continuous hold after which only the mate's bare box (no cone pad) holds fire; < 0 = never.
+bot_flat_tolerant                        : 1        : , "sv", "cheat"  : r49 perf: the flat stop proof accepts world ground up to 8 deg (normal z >= 0.99) and 2u steps between 16u samples (8u in all), not only exactly level floor; 0 = exact level only (r45). The integrated forecast (78% of 2245 forecasts / 5 s, 196 ms) runs otherwise.
+bot_flip_respawn_human                   : 1        : , "sv", "cheat"  : Humanness: 1 = after an objective flip walk a reachable far defence instead of respawning, respawn an unreachable one only if still cut off 30 s later with under 400u gained; in an evacuation no instant respawn under a hot turret (true stuck only). 0 = old behaviour.
+bot_force_empty_fast                     : 1        : , "sv", "cheat"  : r76: skip the weapon inventory walk for an empty force-fire override (0: original path)
+bot_forecast_navproof                    : 1        : , "sv", "cheat"  : r56: an ordinary grounded stop that stays on connected, level, safe nav (one hull sweep, two floor probes) skips the full forecast simulation
+bot_forecast_prefix_fail                 : 1        : , "sv", "cheat"  : r76: an exact two-tick proof failing in iteration zero already proves the one-tick refusal (0: repeat original proof)
+bot_forecast_tolerant                    : 0        : , "sv", "cheat"  : r44: two-tick forecast certificates are proved with 3u wall/support margins and then cover any command within 5 deg / 5% (r45 review: default off, r44 measured 75-87% failing).
+bot_friendly_fire_guard                  : 0        : , "sv", "cheat"  : Humanness: 1 = hold fire (and sidestep) while a live team mate is in the shot line before the target; no lift. 0 = only the decker's body (old).
+bot_gate_steep_wall                      : 1        : , "sv", "cheat"  : 1: a forecast whose floor search lands on a steep face at or above the bot's own floor (a bevelled jamb it grazes) is a wall for the gate, not a drop. 2: also the carrot's corridor check probes the floor along its line for such a face.
+bot_gl_detonate_range                    : 220      : , "sv", "cheat"  : Legacy proximity range; bot launcher shots now use certified first-contact explosions.
+bot_hc                                   : 7679     : , "sv", "cheat"  : Human-like combat feature bits: 1 reaction (view cone, light, surprise), 2 aim error (tracking / speed / distance), 4 burst fire at range, 8 fight movement (ADAD, crouch-peek, surprise jump, reload in cover), 16 target choice (finish the weak, turn to the shooter), 32 view cone, 64 per-bot dodge reaction, 128 no blind fire + fight survives a short loss of sight, 256 view overshoot + tremor, 1024 human headshot rate (bot_hc_head_aim), 2048 first-shot discipline, 4096 crouch at cover + wider rifle crouch.
+bot_hc_aim_lag                           : 0        : , "sv", "cheat"  : h2: seconds the aim trails a steady target's sideways motion.
+bot_hc_aim_lagcap                        : 12       : , "sv", "cheat"  : h2: most the tracking lag moves the aim point (units; half a torso is ~10).
+bot_hc_aim_settle                        : 0        : , "sv", "cheat"  : h2: seconds on a target for the aim error to settle most of the way (to 30%).
+bot_hc_aim_sigma                         : 1        : , "sv", "cheat"  : h2: aim jitter sigma (degrees) at skill 0 (a third of it at skill 1).
+bot_hc_aim_track                         : 0        : , "sv", "cheat"  : h2: scale on the hand's direction-change lag (0.2 s at skill 0, 0.11 s at skill 1).
+bot_hc_blind_s                           : 0        : , "sv", "cheat"  : hc 128: stop firing this long after the target leaves sight.
+bot_hc_dodge_react_max                   : 0        : , "sv", "cheat"  : hc 64: max dodge reaction (s)
+bot_hc_dodge_react_min                   : 0        : , "sv", "cheat"  : hc 64: min dodge reaction (s)
+bot_hc_fight_hold                        : 1        : , "sv", "cheat"  : hc 128: keep a fight (aim at the last-seen spot, no fire) this long after the target leaves sight.
+bot_hc_first_auto                        : 1        : , "sv", "cheat"  : hc 2048: the opener discipline also for the machine pistols and the minigun.
+bot_hc_first_wait                        : 0        : , "sv", "cheat"  : hc 2048: longest a fight's first precision shot waits for the view to be on the body (s).
+bot_hc_fov                               : 60       : , "sv", "cheat"  : h5: half-angle (degrees) of a bot's view cone for noticing new enemies.
+bot_hc_head_aim                          : 0        : , "sv", "cheat"  : hc 1024: share of 0.6 s rifle bursts aimed at the head (skill 1, inside 500u; 40% of it at 2000u).
+bot_hc_head_err                          : 8        : , "sv", "cheat"  : hc 1024: the head is aimed for once the view is within this many degrees of the target point.
+bot_hc_head_share                        : 0        : , "sv", "cheat"  : h2: share of settled rifle bursts aimed at the head (skill 1).
+bot_hc_hear_range                        : 1800     : , "sv", "cheat"  : h5: gunfire within this range is heard from any direction.
+bot_hc_react_scale                       : 0        : , "sv", "cheat"  : h1: overall multiplier on the human reaction time.
+bot_hc_tremor                            : 7        : , "sv", "cheat"  : hc 256: view tremor sigma on the target (units) for the least skilled bot (half at skill 1).
+bot_human_only_fast                      : 1        : , "sv", "cheat"  : r76: skip AI table service with no CDYSBot; reset on departure and rebuild before the first later think (0: original path)
+bot_implants                             : 1        : , "sv"           : Bots use their active / toggle implants (TAC scan, thermal, stealth, sound suppressor, MediPlant, legboost sprint).
+bot_inj_r5_allmaps                       : 0        : , "sv", "cheat"  : 1 = the r84-r88 dys_injection changes (hatch / hatch line, hurt-floor pads, proof exclusions, nav-timeout proof, escort-first, OpenNoFilter doors, same-area admission, route-fail memory, turret set-aside, sticky JIP, regroup) on every map; 0 = dys_injection only
+bot_jack_cover_clear                     : 1        : , "sv", "cheat"  : c12: a turret covering a JIP stand is a JIP-lane turret (its disable screen is worked first), its death / disable / team change voids the JIP refusal memory, and switch_ready skips invincible-covered JIPs ahead of their turn (0 = off)
+bot_jack_invincible_cover                : 1        : , "sv", "cheat"  : c8: rank a JIP covered by an enemy turret that cannot be killed (invincible / >1000 hp) after all others and skip its lattice prebuild (0 = off)
+bot_jack_lane_early                      : 1        : , "sv", "cheat"  : c19: a JIP nav_no before that JIP's lattice is ready still scans the failed search's frontier lanes and registers killable enemy turrets as break blockers (once per JIP per 60 s; no JIP-lane note) (0 = off)
+bot_jack_lane_early_note                 : 1        : , "sv", "cheat"  : c20: c19's early frontier scan also notes the JIP-lane turrets (their disable screens are worked first) when the JIP has a lattice that is still building (0 = off)
+bot_jack_near_hold_s                     : 0        : , "sv", "cheat"  : c17: a decker within 1024u of its candidate JIP keeps waiting for that JIP's building lattice this long before switch_ready may send it to a ready JIP more than 512u farther away (0 = off)
+bot_jack_route_alt_s                     : 40       : , "sv", "cheat"  : c20: at its JIP, an objective decker falls through to the next candidate once after this long without a route (per JIP and target every 300 s; 0: off)
+bot_jack_route_flat_s                    : 60       : , "sv", "cheat"  : c15: at its JIP, an objective decker whose lattice adds no node and changes no route state this long falls through to the next candidate (0: off)
+bot_jack_route_lost_memo_s               : 300      : , "sv", "cheat"  : c21: seconds a JIP whose route to a target lost to another JIP (switch_ready / route_alt) gets no rank-1 build hold or near hold for that target (0 = off)
+bot_jack_route_stall_s                   : 40       : , "sv", "cheat"  : r81b: at its JIP, an objective decker whose lattice makes no progress this long falls through to the next candidate (one kick at half; 0: off)
+bot_jack_route_wait_s                    : 240      : , "sv", "cheat"  : r81b: at its JIP, an objective decker waits at most this long for the route in all (0: no limit)
+bot_kick                                 : cmd      :                  : Kick bots: bot_kick (one bot), bot_kick <name>, or bot_kick all. A positive bot_quota goes down with it.
+bot_lab                                  : 0        : , "sv"           : Log structured [botlab] bot AI telemetry with developer 1 (events + 0.5s samples). Not a cheat.
+bot_lab_edgediag                         : cmd      :                  : bot_lab_edgediag <areaID> [team]: why A* refuses each outgoing connection of a nav area (lab).
+bot_lab_fire                             : cmd      :                  : Lab: bot_lab_fire <targetname> [input] [value] - send an input to every entity with that name (rcon-safe ent_fire)
+bot_lab_floorgrid                        : cmd      :                  : bot_lab_floorgrid <x0> <y0> <x1> <y1> <step> <ztop> <zbot>: floor heights on a grid (lab nav surveys).
+bot_lab_goalreach                        : cmd      :                  : bot_lab_goalreach <entindex> <goalArea> [channel]: run the bot's own Bot_GoalReach A* to the area centre to completion and dump the search (lab).
+bot_lab_goto                             : cmd      :                  : bot_lab_goto <name|entindex|auto> <x> <y> <z> [<tx> <ty> <tz>]: lab movement test - after an optional teleport to t*, the point is the bot's goal for 60 s (auto: the first light/medium non-decker).
+bot_lab_input                            : cmd      :                  : bot_lab_input <targetname> <input> [value]: fire an entity input (lab soaks).
+bot_lab_jip_reachdiag                    : 0        : , "sv", "cheat"  : h8 lab: on a JIP nav_no limit, flood from the decker with its own A* cost functor and log the refused frontier (at most once a minute)
+bot_lab_moveprop                         : cmd      :                  : bot_lab_moveprop <x> <y> <z> <nx> <ny> <nz> [yaw]: lab - move the nearest prop_physics* within 160u of x,y,z to nx,ny,nz (stopped).
+bot_lab_obj_skip                         : cmd      :                  : Lab: bot_lab_obj_skip <n> - complete the next n primary objectives for the attacking team, a live attacker as activator
+bot_lab_reach                            : cmd      :                  : bot_lab_reach <startArea> <goalArea> [team]: BFS with the A* hard refusals; prints the refused frontier (lab).
+bot_lab_reachbot                         : cmd      :                  : bot_lab_reachbot <entindex> <goalArea>: BFS from the bot's area with the bot's own A* cost functor (+ blocked areas, seams, ledges, lifts); refusals by reason (lab).
+bot_lab_tattack                          : 0        : , "sv"           : Lab: log every player-on-player bullet trace (ev=tattack: raw / remapped hit group, hitbox, height).
+bot_lab_verbose                          : 0        : , "sv", "cheat"  : r53: 1 = every [botlab] detail line; 0 = level / hold / movement / gate detail lines at most one per 5 s per bot and kind.
+bot_ladder_align_hold                    : 1        : , "sv", "cheat"  : c6: a bot caught on an ascent near its foot gives no move input until its view faces up the ladder
+bot_ladder_behind_exit                   : 1        : , "sv", "cheat"  : l6: at a ladder top whose exit is behind the climber (top_behind area), jump off or step back onto it once the feet clear its floor
+bot_ladder_high_foot_hop                 : 40       : , "sv", "cheat"  : c5: hop onto an ascent whose foot is more than this far above the bot's feet as soon as it stands at the ladder plane (0 = off)
+bot_ladder_mount_lat                     : -1       : , "sv", "cheat"  : c16: a mount on the same ladder is kept while its offset from the ladder axis is at most this (< 0 = half the ladder width + 8; 14 = r46)
+bot_landing_hurt_floor_pad               : 1        : , "sv", "cheat"  : r84: a landing point found on a floor checks hurt margins without the 32u pad under the hull (a hurt under the floor cannot reach a bot standing on it; dys_injection JIP 417's ledge sits 8u over the pit hurt; 0 = the old pad)
+bot_laser_charge                         : 2        : , "sv", "cheat"  : Laser-rifle bots hold to charge this long (peak dmg ~3.0s) then release to fire.
+bot_level_idle_budget                    : 0        : , "sv", "cheat"  : r76: cold lattice CPU ms per 5 s, also during bake (0: original budgets; A/B: 6). Does not cap grids classified hot or synchronous cache imports
+bot_loadout_human                        : 1        : , "sv", "cheat"  : Humanness: 1 = class / spawn weapon draw weighted toward the human kill mix (fewer heavies, more lights, bolt gun / assault / an even heavy spread) with a per-bot taste; forces the situational draw (bot_util_loadout 1) when that is 0. 0 = off.
+bot_logic_hatch                          : 1        : , "sv", "cheat"  : r84: a map-logic floor hatch (flat func_door) blocks A* edges that drop through it while it is closed (dys_injection obj2_unlocker over JIP 417; its patched drop link)
+bot_logic_hatch_line                     : 1        : , "sv", "cheat"  : r85: a closed hatch refuses only drop edges whose centre line crosses it in plan view (0 = any drop into an area overlapping it)
+bot_logic_opennofilter                   : 1        : , "sv", "cheat"  : r86: an OpenNoFilter output (a trigger / button) makes a func_door player-opened, not a logic door
+bot_margin_chamfer                       : 1        : , "sv", "cheat"  : h13: the stop margin's barrier rule also accepts an unstandable static incline (0.2 < n.z < 0.7) that the step cannot get onto (a bevelled jamb): a wall, not an unproved obstacle
+bot_margin_tilted                        : 1        : , "sv", "cheat"  : r68: the stop margin's barrier rule accepts a wall tilted up to |n.z| 0.2 and an unstandable chamfer (|n.z| < 0.7) at its foot (0: vertical walls only)
+bot_max_climb                            : 57       : , "sv", "cheat"  : Tallest rise (units) across the shared edge of two nav areas that a bot will path up; higher links are treated as impassable so it routes around instead of jump-spamming a wall. Stairs areas are exempt.
+bot_max_drop                             : 1200     : , "sv", "cheat"  : Deepest drop (units) bots will path down or walk off (a hurt bot that a fall could kill: only falls under the safe landing speed).
+bot_melee_range                          : 110      : , "sv", "cheat"  : Bots draw melee when an enemy is inside this range.
+bot_move_break_prop                      : 1        : , "sv", "cheat"  : cb20: a bot stalled against a light breakable prop_physics* in its way (no enemy seen for 1 s) shoots / clubs it out of the way (0 = off)
+bot_move_break_prop_mass                 : 100      : , "sv", "cheat"  : cb20: bot_move_break_prop: the heaviest prop (kg) it breaks
+bot_move_door_floor                      : 1        : , "sv", "cheat"  : cb12: support traces stand on a func_door that is parked (fully open or closed) (0 = off)
+bot_move_push_mass                       : 100      : , "sv", "cheat"  : c6: moveable prop_physics* at or under this mass (kg) are ignored by the bots' movement traces - the hull pushes them (0 = off)
+bot_nav_nomemo                           : 5        : , "sv", "cheat"  : r74: seconds a completed exhaustive A* NO answers later yes/no reachability questions (hold / work stands, roam picks) from inside the areas it reached (0: off)
+bot_nav_seams                            : 1        : , "sv", "cheat"  : Bot-only links across short unlinked nav seams and missing reverse floor links (validated crossings, never saved; built after each nav load).
+bot_navcost                              : 0        : , "sv"           : n1: 1 = add the lab-learned per-area path cost (resource/botcost/<map>.txt + live deaths / stuck areas). Penalty only, never refuses a path. 0 = off (default).
+bot_navcost_scale                        : 4        : , "sv", "cheat"  : n1: weight of the nav cost layer per unit of distance at risk 1.0.
+bot_nofire                               : 0        : , "sv", "cheat"  : Functional test: bots never engage enemies (objective work, tasks and movement stay on).
+bot_obj_meat_work                        : 1        : , "sv", "cheat"  : u2: an objective marker with no nav within 256u is meatspace when its resolved work is all meatspace; hold at the work floor
+bot_open_ramp_climb                      : 1        : , "sv", "cheat"  : cb2: an edge through an open fold-down logic door (dys_broadcast fire_escape) is a ramp: no climb refusal (0 = off)
+bot_opening_cap_s                        : 75       : , "sv", "cheat"  : bot_opening_human: the opening ends this long after the spawn.
+bot_opening_engage_mul                   : 3        : , "sv", "cheat"  : bot_opening_human: attackers' task threat radius multiplier in the opening life.
+bot_opening_human                        : 0        : , "sv", "cheat"  : 1 = human opening: defenders contest a forward point, attackers clear contact on the way (first life of a round).
+bot_pair_wait                            : 60       : , "sv", "cheat"  : r69: seconds a bot keeps pressing a paired use screen while a teammate works its partner (0 = off)
+bot_path_narrow_portal                   : 1        : , "sv", "cheat"  : c7: a floor portal under 50u wide is steered on its midline, nudged to where a standing hull passes through (0: Valve's portal point)
+bot_path_variety                         : 0        : , "sv", "cheat"  : Per-bot random detour tolerance (0 = all bots take the identical shortest route).
+bot_perf_detail                          : 0        : , "sv", "cheat"  : r76: exclusive-domain attribution within each perfsub scope (bot_lab only)
+bot_projectile_list_cache                : 1        : , "sv", "cheat"  : r76: reuse splash projectile membership between entity lifecycle notifications (0: original per-tick scans)
+bot_quota                                : 0        : , "sv"           : Desired total bots (0-16). Positive quota owns population; changing to 0 removes all bots. bot_add adds manual bots with quota off and raises the quota with it on.
+bot_quota_nohuman                        : 0        : , "sv"           : Allow quota bots with no connected humans while the server is awake (LAN/test servers; use sv_hibernate_when_empty 0).
+bot_reserve_slots                        : 1        : , "sv"           : Normal client slots kept free for humans, including connecting clients and TV/Replay occupancy.
+bot_retreat_cert                         : 1        : , "sv", "cheat"  : r68: a committed retreat is proved with the two-tick certificate (as the requested command); the next tick's identical retreat reuses it once
+bot_rng_own                              : 1        : , "sv", "cheat"  : 1: bot rolls use their own random stream per bot. 0: the shared engine stream (old behaviour).
+bot_rocket_guide_guard                   : 1        : , "sv", "cheat"  : c2: dumbfire a guided rocket whose dot is near the bot; no detonate press inside the splash radius.
+bot_rocket_guide_lock_s                  : 0        : , "sv", "cheat"  : c2: hold the launch view this long after a rocket launch (0 = off).
+bot_route_human                          : 0        : , "sv", "cheat"  : Humanness: 1 = each bot life picks its own lane - a stable cost noise per 768u map cell (whole corridors cheaper or dearer), so team mates spread over lanes instead of single-filing one path. Costs only, never a refusal.
+bot_route_human_bias                     : 1        : , "sv", "cheat"  : bot_route_human: the largest extra cost of a cell, as a fraction of the step distance.
+bot_route_keep_partial                   : 1        : , "sv", "cheat"  : r74: the 1 s refresh keeps a partial route (its search a complete exhaustive NO) like a complete one: same goal / policy / revisions, standing on it, at most 6 s (0: off)
+bot_skill_attack_max                     : -1       : , "sv"           :
+bot_skill_attack_min                     : -1       : , "sv"           : Skill range for bots on the team attacking the active objective (-1: off).
+bot_skill_defend_max                     : -1       : , "sv"           :
+bot_skill_defend_min                     : -1       : , "sv"           : Skill range for bots on the defending team (-1: off).
+bot_skill_max                            : 1        : , "sv"           : Highest bot skill (0-1).
+bot_skill_min                            : 0        : , "sv"           : Lowest bot skill (0-1): aim error, turn speed, reaction time.
+bot_spawn_rect_escape                    : 1        : , "sv", "cheat"  : lab/escort2: a bot stranded in a flipped spawn's forbidden nav rectangle outside its 288u sphere may step out (0 = old refusal)
+bot_spawn_zone_floor                     : 1        : , "sv", "cheat"  : h8: an enemy spawn zone covers only nav areas within 80u (z) of the spawn point - not the floor below or above it (0 = 3D sphere)
+bot_stack_nudge_s                        : 1        : , "sv", "cheat"  : c3: still-stack age before an early-returning DeStack side-steps (0 = off).
+bot_status                               : cmd      :                  : Show the last once-per-second population snapshot (no scans).
+bot_stuck_respawn                        : 0        : , "sv", "cheat"  : r70: seconds of unbroken physical stall (commanded, blockage episode open, under 32u moved, 4+ recoveries) before an authorised respawn (0 = off)
+bot_supply_ban_s                         : 60       : , "sv", "cheat"  : c7: a dispenser dropped for no progress / timeout is skipped by that bot for this long
+bot_supply_progress_s                    : 8        : , "sv", "cheat"  : c7: a resupply trip that gets no 64u closer to its dispenser for this long is dropped (0 = off: only the 30 / 75 s timeout)
+bot_support_door_step                    : 1        : , "sv", "cheat"  : u3: a forecast support probe embedded in a func_door re-runs from one step up (0 = refuse)
+bot_task_hurt_divert_s                   : 3        : , "sv", "cheat"  : c1: a task bot hurt within this many seconds fights the enemy that hurt it (any distance) or any seen enemy within 2x bot_task_threat_radius (0 = off).
+bot_task_threat_radius                   : 500      : , "sv", "cheat"  : Enemies farther than this never divert a bot from its objective task.
+bot_think_hold_div                       : 4        : , "sv"           : r56: full-decision rate divisor for an idle holding bot (no enemy for 1 s, not moving, no work, not cyber); 1 = off (r62: 2 -> 4, 7.5 Hz)
+bot_think_hz                             : 30       : , "sv"           : Full bot decisions per second, per bot (10-66, staggered across bots); between them a bot carries its last decision on, aiming and firing every tick.
+bot_trace_budget                         : 64       : , "sv"           : Traces per server tick for all bots together (a soft budget: admission - a full decision due once it's spent waits a tick, 0.1s at most; one let in runs to completion).
+bot_trap_suicide                         : 0        : , "sv", "cheat"  : Debug only: a bot trapped in an inescapable spot (a pit) for ~12s suicides to respawn. Off by default - the playtest gate is zero bot suicides.
+bot_trapdoor_floor                       : 1        : , "sv", "cheat"  : u1: a trap door no thicker than 16u is a floor: it blocks A* edges while not fully closed (open = pit), not while closed
+bot_turn_rate                            : 270      : , "sv"           : Bot max turn rate (deg/s) while navigating.
+bot_turn_rate_fight                      : 720      : , "sv"           : Bot max turn rate (deg/s) while fighting (aim tracking).
+bot_turret_fail_aside                    : 1        : , "sv", "cheat"  : a turret screen that does not gate the objective is set aside after one failed cyber route to it (240 / 600 / 3600 s)
+bot_turret_fail_aside_s                  : 1800     : , "sv", "cheat"  : r88: seconds the first route-fail set-aside of a non-gating turret screen lasts (r82: 240; then 600 / 3600)
+bot_use_mappaths                         : 0        : , "sv", "cheat"  : Bots follow the authored map-path waypoints (which encode drops/jumps/objective order) toward objectives.
+bot_util_goal                            : 0        : , "sv", "cheat"  : u2: goal choice (roam candidates, map-path waypoint, cyber screen). 0 = legacy; 1 = utility selector decides; 2 = shadow (compute both, log ev=util agreement, legacy decides).
+bot_util_loadout                         : 0        : , "sv", "cheat"  : u2: class / spawn weapon draw at join and respawn. 0 = legacy uniform draw; 1 = situational draw (objective openness, deck, medic, TAC, heavy needs); 2 = shadow (log the situational draw, legacy decides).
+bot_util_weapon                          : 0        : , "sv", "cheat"  : u1: weapon choice. 0 = legacy cascade; 1 = utility selector decides; 2 = shadow (compute both, log ev=util agreement, legacy decides).
+bot_voice                                : 1        : , "sv"           : Bots use voice commands (taunts, incoming, MediPlant requests, objective calls, thanks, gg).
+bot_voice_scale                          : 0        : , "sv", "cheat"  : Scale on every bot voice / chat chance (1 = the designed chances; 0.5 about matches the old shared-stream rate).
+bot_work_ammo_hold                       : 1        : , "sv", "cheat"  : h18: near a large breakable our team shoots that is below bot_work_ammo_hold_frac health, no resupply trip while a primary / sidearm has ammo (a melee within 600u)
+bot_work_ammo_hold_frac                  : 0        : , "sv", "cheat"  : h18: bot_work_ammo_hold's health fraction
+bot_work_break_focus                     : 1        : , "sv"           : Objective break-work on a large breakable with a hitscan primary: open fire from up to bot_work_break_range (8x its face) and keep walking the route to the stand while firing instead of strafing in place 300-400u out. 0 = legacy 400u gate + strafe.
+bot_work_break_range                     : 900      : , "sv"           : bot_work_break_focus: the longest off-stand range a large breakable is shot from (never below 400).
+bot_work_cap_long                        : 150      : , "sv", "cheat"  : u3: work approach cap ceiling in s (twice the route time + 10 s, clamped 15..this; <=60 = old 60 s)
+bot_work_cap_route                       : 1        : , "sv", "cheat"  : c11: the objective-work approach allowance is taken from a route only once it ends at the work goal, and never below the straight-line allowance (0 = old: any current path, which could be the previous goal's)
+bot_work_converge                        : 1        : , "sv", "cheat"  : h18: free attackers within bot_work_converge_range of a teammate shooting a large breakable go to cover him, bot_work_converge_back u behind him
+bot_work_converge_back                   : 275      : , "sv", "cheat"  : h18: bot_work_converge's cover point, back from the shooter toward the bot
+bot_work_converge_range                  : 3500     : , "sv", "cheat"  : h18: bot_work_converge's reach
+bot_work_door_effect                     : 1        : , "sv", "cheat"  : u3: a func_door hint effect is on while the door is open / opening (0 = m_bDisabled)
+bot_work_gate_subobj                     : 1        : , "sv", "cheat"  : broadcast: a same-stage secondary objective whose screen / button also opens a logic door (through one filter TestActivator or relay Trigger) is attacker work; a logic door's state change voids the decker's JIP refusal memory
+bot_work_progress_hp                     : 8        : , "sv", "cheat"  : h19: a breakable work target that lost hp (to anyone) in the last this many s counts as progress for the work budget (0 = off: own think's loss only)
+bot_work_proof_route                     : 1        : , "sv", "cheat"  : h14 (lab): an objective-work goal takes its route from the channel-4 reach proof that admitted the stand (rebased onto the bot's area, every edge re-costed) instead of waiting for a fresh route search.
+bot_work_skip_diag                       : 0        : , "sv", "cheat"  : u4: lab log - why Bot_PickWork skips a meat use screen work (every 10 s per work)
+bot_work_stand_los                       : 0        : , "sv", "cheat"  : f2: line-test hint stands at selection (stand_reject) and retire a stand with no aim line for 1.5 s (stand_noshot). Off until it beats master in a paired soak; test with bot_work_stand_strict 0.
+bot_work_stand_strict                    : 1        : , "sv"           : Objective break-work: arrive within the stand radius (40u 2D / 48u z) before shooting and keep walking to the stand when the aim line is blocked. 0 = legacy 120u arrival (use 0 with bot_work_stand_los 1: a blocked line is then retired as stand_noshot instead).
+bot_work_steady_stand                    : 1        : , "sv", "cheat"  : h18: a breakable's shooter on its stand stands still (crouched when that still sees the aim point) instead of the side-step
+bot_work_threat_close                    : 250      : , "sv", "cheat"  : c9: bot_work_threat_only - an enemy this close always diverts a working bot
+bot_work_threat_face_deg                 : 15       : , "sv", "cheat"  : c9: bot_work_threat_only - a seen enemy aiming within this many degrees of the bot diverts it
+bot_work_threat_hurt_s                   : 1        : , "sv", "cheat"  : c9: bot_work_threat_only - an enemy that hurt the bot this recently diverts it
+bot_work_threat_only                     : 1        : , "sv", "cheat"  : c9: a bot actively shooting / using its work target diverts only for an immediate threat (0: any enemy inside bot_task_threat_radius)
+bot_work_use_crouch                      : 1        : , "sv", "cheat"  : u4: a bot at its use position whose standing eye is 80-100u from the screen crouches to use it (0 = reposition / nousepos)
 breakable_disable_gib_limit              : 0        : , "sv"           :
 breakable_multiplayer                    : 1        : , "sv"           :
 buddha                                   : cmd      :                  : Toggle.  Player takes damage but won't die. (Shows red cross when health is zero)
@@ -225,14 +585,29 @@ dys_allimplantsoff                       : cmd      :                  : Turn of
 dys_cap_obj                              : cmd      :                  : captures current objective
 dys_log_stat_events                      : 1        : , "sv", "prot"   : Log dystopia stat events
 dys_melee_only                           : 0        : , "sv", "nf"     : Melee weapons only
+dys_min_client_version                   : 0        : , "sv", "nf"     : Reject clients reporting a build below this number (cl_dys_build). 0 = no minimum (public play).
+dys_minigun_knockback_scale              : 0        : , "sv", "nf", "rep" : Multiplier on the Minigun's legacy knockback against players (1 = legacy 3x bullet knockback, 0.5 = half, 0.333 = same as other guns)
+dys_public_listing                       : 1        : , "sv", "nf"     : List this server on the public server browser (Steam master server). 0 = unlisted: players join by LAN discovery, Steam friends or connect <ip:port>.
+dys_smartlock_paint_mode                 : 1        : , "sv", "nf", "rep" : SmartLock trackers: 1 = hold right-click to paint targets (tracker fires when crosshair passes a valid enemy), 0 = classic right-click tracker shots
+dys_smartlock_scan_cone                  : 0        : , "sv", "nf", "rep" : SmartLock scan loop: aim-dot at/above which an enemy hears full range (1=must be dead-on, 0=front hemisphere)
+dys_smartlock_scan_prox                  : 200      : , "sv", "nf", "rep" : SmartLock scan loop: proximity floor (units) an enemy hears the paint tone when aimed away/perpendicular
+dys_smartlock_scan_range                 : 990      : , "sv", "nf", "rep" : SmartLock scan loop: max range (units) an enemy hears the paint tone when aimed dead-on (default 990 = 1500*0.66)
+dys_smartlock_scan_supp_scale            : 0        : , "sv", "nf", "rep" : SmartLock scan loop: enemy-audible range multiplier while the SHOOTER's Sound Suppressor is active (0=fully muted, 1=no cut)
+dys_smartlock_scan_swt_range             : 990      : , "sv", "nf", "rep" : SmartLock scan loop: omni range (units) at which a LISTENER running SWT detects the paint tone, bypassing aim direction and the shooter's suppressor
 dys_snd_cyberpain_maxdmg                 : 15       : , "sv", "cheat"  :
 dys_snd_cyberpain_maxvol                 : 1        : , "sv", "cheat"  :
 dys_snd_cyberpain_mindmg                 : 5        : , "sv", "cheat"  :
 dys_snd_cyberpain_minvol                 : 0        : , "sv", "cheat"  :
+dys_spawntime_per_player                 : 0        : , "sv", "nf"     : Seconds added to the respawn wave interval per connected player (additive: wave = 15s base + this * players; per-class delays unchanged). Negative values reduce spawn time with population; effective wave time never drops below 1s (e.g. -0.25 with 24 players = 6s faster waves). 0 = stock behavior
 dys_stat_local_port                      : 27055    : , "sv", "prot"   : Local port for stat database server connection
 dys_stat_reconnect                       : cmd      :                  : reconnect to the stats database
-dys_stats_enabled                        : 1        : , "sv", "prot"   : Participate in the dystopia global stats system
+dys_stat_token                           : 0        : , "sv", "prot"   : Per-server stats API token - generate one at <dys_stat_url>/servers
+dys_stat_url                             : 0        : , "sv", "prot"   : Base URL of the Dystopia stats HTTP API
+dys_stat_use_steamhttp                   : 0        : , "sv", "prot"   : Use the ISteamHTTP transport instead of libcurl (fallback; requires Steam gameserver logon).
+dys_stats_enabled                        : 1        : , "sv", "prot"   : Participate in the dystopia global stats system. Applies instantly: 0 closes open stints/game row and goes quiet; 1 re-inits the session (begins a new stats round)
+dys_stats_restart                        : cmd      :                  : Cleanly restart the stats emitter: closes open stints (player/leave) and the game row (game/end), re-inits the session, sends game/start and re-sends player/join for all connected players. Begins a new stats round - a mid-round restart splits that round's stats across two rounds.
 dys_stats_retries_allowed                : 5        : , "sv", "prot"   : How many times to try connecting to stats before giving up
+dys_vehicle_respawntime                  : 60       : , "sv", "cheat"  : Seconds after a vehicle is destroyed before it respawns at its map entity position
 dys_voicecomm_delay                      : 2        : , "sv", "cheat"  : Delay between voicecomms
 dys_voicecomm_delay5                     : 20       : , "sv", "cheat"  : Can't do more than 5 voicecomms in this timespan
 dys_weap_lightningdmgmax                 : 200      : , "sv", "cheat"  :
@@ -310,6 +685,7 @@ forcespec                                : cmd      :                  : Forces 
 fov                                      : cmd      :                  : Change players FOV
 fps_max                                  : 300      :                  : Frame rate limiter, cannot be set while connected to a server.
 free_pass_peek_debug                     : 0        : , "sv"           :
+fs_case_insensitive_fallback             : 1        :                  : Linux: when a loose file fails to open because its on-disk case differs from the requested case, resolve the path case-insensitively (component by component). 0 to disable.
 fs_monitor_read_from_pack                : 0        :                  : 0:Off, 1:Any, 2:Sync only
 fs_printopenfiles                        : cmd      :                  : Show all files currently opened by the engine.
 fs_report_sync_opens                     : 0        :                  : 0:Off, 1:Blocking only, 2:All
@@ -342,7 +718,6 @@ hammer_update_entity                     : cmd      :                  : Updates
 hammer_update_safe_entities              : cmd      :                  : Updates entities in the map that can safely be updated (don't have parents or are affected by constraints). Also excludes entities mentioned in any hammer_updateignorelist objects in this map.
 heartbeat                                : cmd      :                  : Force heartbeat of master servers
 help                                     : cmd      :                  : Find help about a convar/concommand.
-hitbeep                                  : 1        : , "a", "sv", "user" :
 hl2_episodic                             : 0        : , "sv", "rep"    :
 host_bind_version                        : 0        : , "a"            : This is used to determine if the host has launched the game since a new keybind was added. So we can set a bind from code.
 host_flush_threshold                     : 20       :                  : Memory threshold below which the host should flush caches between server instances
@@ -585,6 +960,158 @@ mp_weaponstay                            : 0        : , "sv", "nf"     :
 multvar                                  : cmd      :                  : Multiply specified convar value.
 name                                     : 0        : , "a", "user", "print", "server_can_execute" : Current user name
 namelockid                               : cmd      :                  : Prevent name changes for this userID.
+nav_add_to_selected_set                  : cmd      :                  : Add current area to the selected set.
+nav_add_to_selected_set_by_id            : cmd      :                  : Add specified area id to the selected set.
+nav_analyze                              : cmd      :                  : Re-analyze the current Navigation Mesh and save it to disk.
+nav_area_bgcolor                         : 0        : , "sv", "cheat"  : RGBA color to draw as the background color for nav areas while editing.
+nav_area_max_size                        : 50       : , "sv", "cheat"  : Max area size created in nav generation
+nav_avoid                                : cmd      :                  : Toggles the 'avoid this area when possible' flag used by the AI system.
+nav_begin_area                           : cmd      :                  : Defines a corner of a new Area or Ladder. To complete the Area or Ladder, drag the opposite corner to the desired location and issue a 'nav_end_area' command.
+nav_begin_deselecting                    : cmd      :                  : Start continuously removing from the selected set.
+nav_begin_drag_deselecting               : cmd      :                  : Start dragging a selection area.
+nav_begin_drag_selecting                 : cmd      :                  : Start dragging a selection area.
+nav_begin_selecting                      : cmd      :                  : Start continuously adding to the selected set.
+nav_begin_shift_xy                       : cmd      :                  : Begin shifting the Selected Set.
+nav_build_ladder                         : cmd      :                  : Attempts to build a nav ladder on the climbable surface under the cursor.
+nav_check_file_consistency               : cmd      :                  : Scans the maps directory and reports any missing/out-of-date navigation files.
+nav_check_floor                          : cmd      :                  : Updates the blocked/unblocked status for every nav area.
+nav_check_stairs                         : cmd      :                  : Update the nav mesh STAIRS attribute
+nav_chop_selected                        : cmd      :                  : Chops all selected areas into their component 1x1 areas
+nav_clear_attribute                      : cmd      :                  : Remove given nav attribute from all areas in the selected set.
+nav_clear_selected_set                   : cmd      :                  : Clear the selected set.
+nav_clear_walkable_marks                 : cmd      :                  : Erase any previously placed walkable positions.
+nav_compress_id                          : cmd      :                  : Re-orders area and ladder ID's so they are continuous.
+nav_connect                              : cmd      :                  : To connect two Areas, mark the first Area, highlight the second Area, then invoke the connect command. Note that this creates a ONE-WAY connection from the first to the second Area. To make a two-way connection, also connect the second area to the first.
+nav_coplanar_slope_limit                 : 0        : , "sv", "cheat"  :
+nav_coplanar_slope_limit_displacement    : 0        : , "sv", "cheat"  :
+nav_corner_adjust_adjacent               : 18       : , "sv", "cheat"  : radius used to raise/lower corners in nearby areas when raising/lowering corners.
+nav_corner_lower                         : cmd      :                  : Lower the selected corner of the currently marked Area.
+nav_corner_place_on_ground               : cmd      :                  : Places the selected corner of the currently marked Area on the ground.
+nav_corner_raise                         : cmd      :                  : Raise the selected corner of the currently marked Area.
+nav_corner_select                        : cmd      :                  : Select a corner of the currently marked Area. Use multiple times to access all four corners.
+nav_create_area_at_feet                  : 0        : , "sv", "cheat"  : Anchor nav_begin_area Z to editing player's feet
+nav_create_place_on_ground               : 0        : , "sv", "cheat"  : If true, nav areas will be placed flush with the ground when created by hand.
+nav_crouch                               : cmd      :                  : Toggles the 'must crouch in this area' flag used by the AI system.
+nav_debug_blocked                        : 0        : , "sv", "cheat"  :
+nav_delete                               : cmd      :                  : Deletes the currently highlighted Area.
+nav_delete_marked                        : cmd      :                  : Deletes the currently marked Area (if any).
+nav_disconnect                           : cmd      :                  : To disconnect two Areas, mark an Area, highlight a second Area, then invoke the disconnect command. This will remove all connections between the two Areas.
+nav_disconnect_outgoing_oneways          : cmd      :                  : For each area in the selected set, disconnect all outgoing one-way connections.
+nav_displacement_test                    : 10000    : , "sv", "cheat"  : Checks for nodes embedded in displacements (useful for in-development maps)
+nav_dont_hide                            : cmd      :                  : Toggles the 'area is not suitable for hiding spots' flag used by the AI system.
+nav_drag_selection_volume_zmax_offset    : 32       : , "sv", "rep"    : The offset of the nav drag volume top from center
+nav_drag_selection_volume_zmin_offset    : 32       : , "sv", "rep"    : The offset of the nav drag volume bottom from center
+nav_draw_limit                           : 500      : , "sv", "cheat"  : The maximum number of areas to draw in edit mode
+nav_dump_selected_set_positions          : cmd      :                  : Write the (x,y,z) coordinates of the centers of all selected nav areas to a file.
+nav_edit                                 : 0        : , "sv", "cheat"  : Set to one to interactively edit the Navigation Mesh. Set to zero to leave edit mode.
+nav_end_area                             : cmd      :                  : Defines the second corner of a new Area or Ladder and creates it.
+nav_end_deselecting                      : cmd      :                  : Stop continuously removing from the selected set.
+nav_end_drag_deselecting                 : cmd      :                  : Stop dragging a selection area.
+nav_end_drag_selecting                   : cmd      :                  : Stop dragging a selection area.
+nav_end_selecting                        : cmd      :                  : Stop continuously adding to the selected set.
+nav_end_shift_xy                         : cmd      :                  : Finish shifting the Selected Set.
+nav_flood_select                         : cmd      :                  : Selects the current Area and all Areas connected to it, recursively. To clear a selection, use this command again.
+nav_gen_cliffs_approx                    : cmd      :                  : Mark cliff areas, post-processing approximation
+nav_generate                             : cmd      :                  : Generate a Navigation Mesh for the current map and save it to disk.
+nav_generate_fencetops                   : 1        : , "sv", "cheat"  : Autogenerate nav areas on fence and obstacle tops
+nav_generate_fixup_jump_areas            : 1        : , "sv", "cheat"  : Convert obsolete jump areas into 2-way connections
+nav_generate_incremental                 : cmd      :                  : Generate a Navigation Mesh for the current map and save it to disk.
+nav_generate_incremental_range           : 2000     : , "sv", "cheat"  :
+nav_generate_incremental_tolerance       : 0        : , "sv", "cheat"  : Z tolerance for adding new nav areas.
+nav_generate_jump_connections            : 1        : , "sv", "cheat"  : If disabled, don't generate jump connections from jump areas
+nav_jump                                 : cmd      :                  : Toggles the 'traverse this area by jumping' flag used by the AI system.
+nav_ladder_flip                          : cmd      :                  : Flips the selected ladder's direction.
+nav_load                                 : cmd      :                  : Loads the Navigation Mesh for the current map.
+nav_lower_drag_volume_max                : cmd      :                  : Lower the top of the drag select volume.
+nav_lower_drag_volume_min                : cmd      :                  : Lower the bottom of the drag select volume.
+nav_make_sniper_spots                    : cmd      :                  : Chops the marked area into disconnected sub-areas suitable for sniper spots.
+nav_mark                                 : cmd      :                  : Marks the Area or Ladder under the cursor for manipulation by subsequent editing commands.
+nav_mark_attribute                       : cmd      :                  : Set nav attribute for all areas in the selected set.
+nav_mark_unnamed                         : cmd      :                  : Mark an Area with no Place name. Useful for finding stray areas missed when Place Painting.
+nav_mark_walkable                        : cmd      :                  : Mark the current location as a walkable position. These positions are used as seed locations when sampling the map to generate a Navigation Mesh.
+nav_max_view_distance                    : 6000     : , "sv", "cheat"  : Maximum range for precomputed nav mesh visibility (0 = default 1500 units)
+nav_max_vis_delta_list_length            : 64       : , "sv", "cheat"  :
+nav_merge                                : cmd      :                  : To merge two Areas into one, mark the first Area, highlight the second by pointing your cursor at it, and invoke the merge command.
+nav_merge_mesh                           : cmd      :                  : Merges a saved selected set into the current mesh.
+nav_no_hostages                          : cmd      :                  : Toggles the 'hostages cannot use this area' flag used by the AI system.
+nav_no_jump                              : cmd      :                  : Toggles the 'dont jump in this area' flag used by the AI system.
+nav_place_floodfill                      : cmd      :                  : Sets the Place of the Area under the cursor to the curent Place, and 'flood-fills' the Place to all adjacent Areas. Flood-filling stops when it hits an Area with the same Place, or a different Place than that of the initial Area.
+nav_place_list                           : cmd      :                  : Lists all place names used in the map.
+nav_place_pick                           : cmd      :                  : Sets the current Place to the Place of the Area under the cursor.
+nav_place_replace                        : cmd      :                  : Replaces all instances of the first place with the second place.
+nav_place_set                            : cmd      :                  : Sets the Place of all selected areas to the current Place.
+nav_potentially_visible_dot_tolerance    : 0        : , "sv", "cheat"  :
+nav_precise                              : cmd      :                  : Toggles the 'dont avoid obstacles' flag used by the AI system.
+nav_quicksave                            : 1        : , "sv", "cheat"  : Set to one to skip the time consuming phases of the analysis.  Useful for data collection and testing.
+nav_raise_drag_volume_max                : cmd      :                  : Raise the top of the drag select volume.
+nav_raise_drag_volume_min                : cmd      :                  : Raise the bottom of the drag select volume.
+nav_recall_selected_set                  : cmd      :                  : Re-selects the stored selected set.
+nav_remove_from_selected_set             : cmd      :                  : Remove current area from the selected set.
+nav_remove_jump_areas                    : cmd      :                  : Removes legacy jump areas, replacing them with connections.
+nav_run                                  : cmd      :                  : Toggles the 'traverse this area by running' flag used by the AI system.
+nav_save                                 : cmd      :                  : Saves the current Navigation Mesh to disk.
+nav_save_selected                        : cmd      :                  : Writes the selected set to disk for merging into another mesh via nav_merge_mesh.
+nav_select_blocked_areas                 : cmd      :                  : Adds all blocked areas to the selected set
+nav_select_damaging_areas                : cmd      :                  : Adds all damaging areas to the selected set
+nav_select_half_space                    : cmd      :                  : Selects any areas that intersect the given half-space.
+nav_select_invalid_areas                 : cmd      :                  : Adds all invalid areas to the Selected Set.
+nav_select_larger_than                   : cmd      :                  : Select nav areas where both dimensions are larger than the given size.
+nav_select_obstructed_areas              : cmd      :                  : Adds all obstructed areas to the selected set
+nav_select_orphans                       : cmd      :                  : Adds all orphan areas to the selected set (highlight a valid area first).
+nav_select_overlapping                   : cmd      :                  : Selects nav areas that are overlapping others.
+nav_select_radius                        : cmd      :                  : Adds all areas in a radius to the selection set
+nav_select_stairs                        : cmd      :                  : Adds all stairway areas to the selected set
+nav_selected_set_border_color            : 100      : , "sv", "cheat"  : Color used to draw the selected set borders while editing.
+nav_selected_set_color                   : 255      : , "sv", "cheat"  : Color used to draw the selected set background while editing.
+nav_set_place_mode                       : cmd      :                  : Sets the editor into or out of Place mode. Place mode allows labelling of Area with Place names.
+nav_shift                                : cmd      :                  : Shifts the selected areas by the specified amount
+nav_show_approach_points                 : 0        : , "sv", "cheat"  : Show Approach Points in the Navigation Mesh.
+nav_show_area_info                       : 0        : , "sv", "cheat"  : Duration in seconds to show nav area ID and attributes while editing
+nav_show_compass                         : 0        : , "sv", "cheat"  :
+nav_show_continguous                     : 0        : , "sv", "cheat"  : Highlight non-contiguous connections
+nav_show_danger                          : 0        : , "sv", "cheat"  : Show current 'danger' levels.
+nav_show_dumped_positions                : cmd      :                  : Show the (x,y,z) coordinate positions of the given dump file.
+nav_show_func_nav_avoid                  : 0        : , "sv", "cheat"  : Show areas of designer-placed bot avoidance due to func_nav_avoid entities
+nav_show_func_nav_prefer                 : 0        : , "sv", "cheat"  : Show areas of designer-placed bot preference due to func_nav_prefer entities
+nav_show_func_nav_prerequisite           : 0        : , "sv", "cheat"  : Show areas of designer-placed bot preference due to func_nav_prerequisite entities
+nav_show_light_intensity                 : 0        : , "sv", "cheat"  :
+nav_show_node_grid                       : 0        : , "sv", "cheat"  :
+nav_show_node_id                         : 0        : , "sv", "cheat"  :
+nav_show_nodes                           : 0        : , "sv", "cheat"  :
+nav_show_player_counts                   : 0        : , "sv", "cheat"  : Show current player counts in each area.
+nav_show_potentially_visible             : 0        : , "sv", "cheat"  : Show areas that are potentially visible from the current nav area
+nav_simplify_selected                    : cmd      :                  : Chops all selected areas into their component 1x1 areas and re-merges them together into larger areas
+nav_slope_limit                          : 0        : , "sv", "cheat"  : The ground unit normal's Z component must be greater than this for nav areas to be generated.
+nav_slope_tolerance                      : 0        : , "sv", "cheat"  : The ground unit normal's Z component must be this close to the nav area's Z component to be generated.
+nav_snap_to_grid                         : 0        : , "sv", "cheat"  : Snap to the nav generation grid when creating new nav areas
+nav_solid_props                          : 0        : , "sv", "cheat"  : Make props solid to nav generation/editing
+nav_splice                               : cmd      :                  : To splice, mark an area, highlight a second area, then invoke the splice command to create a new, connected area between them.
+nav_split                                : cmd      :                  : To split an Area into two, align the split line using your cursor and invoke the split command.
+nav_split_place_on_ground                : 0        : , "sv", "cheat"  : If true, nav areas will be placed flush with the ground when split.
+nav_stand                                : cmd      :                  : Toggles the 'stand while hiding' flag used by the AI system.
+nav_stop                                 : cmd      :                  : Toggles the 'must stop when entering this area' flag used by the AI system.
+nav_store_selected_set                   : cmd      :                  : Stores the current selected set for later retrieval.
+nav_strip                                : cmd      :                  : Strips all Hiding Spots, Approach Points, and Encounter Spots from the current Area.
+nav_subdivide                            : cmd      :                  : Subdivides all selected areas.
+nav_test_node                            : 0        : , "sv", "cheat"  :
+nav_test_node_crouch                     : 0        : , "sv", "cheat"  :
+nav_test_node_crouch_dir                 : 4        : , "sv", "cheat"  :
+nav_test_stairs                          : cmd      :                  : Test the selected set for being on stairs
+nav_toggle_deselecting                   : cmd      :                  : Start or stop continuously removing from the selected set.
+nav_toggle_in_selected_set               : cmd      :                  : Remove current area from the selected set.
+nav_toggle_place_mode                    : cmd      :                  : Toggle the editor into and out of Place mode. Place mode allows labelling of Area with Place names.
+nav_toggle_place_painting                : cmd      :                  : Toggles Place Painting mode. When Place Painting, pointing at an Area will 'paint' it with the current Place.
+nav_toggle_selected_set                  : cmd      :                  : Toggles all areas into/out of the selected set.
+nav_toggle_selecting                     : cmd      :                  : Start or stop continuously adding to the selected set.
+nav_transient                            : cmd      :                  : Toggles the 'area is transient and may become blocked' flag used by the AI system.
+nav_unmark                               : cmd      :                  : Clears the marked Area or Ladder.
+nav_update_blocked                       : cmd      :                  : Updates the blocked/unblocked status for every nav area.
+nav_update_lighting                      : cmd      :                  : Recomputes lighting values
+nav_update_visibility_on_edit            : 0        : , "sv", "cheat"  : If nonzero editing the mesh will incrementally recompue visibility
+nav_use_place                            : cmd      :                  : If used without arguments, all available Places will be listed. If a Place argument is given, the current Place is set.
+nav_walk                                 : cmd      :                  : Toggles the 'traverse this area by walking' flag used by the AI system.
+nav_warp_to_mark                         : cmd      :                  : Warps the player to the marked area.
+nav_world_center                         : cmd      :                  : Centers the nav mesh in the world
 nb_last_area_update_tolerance            : 4        : , "sv", "cheat"  : Distance a character needs to travel in order to invalidate cached area
 net_blockmsg                             : 0        : , "cheat"        : Discards incoming message: <0|1|name>
 net_channels                             : cmd      :                  : Shows net channel info
@@ -671,6 +1198,7 @@ particle_test_stop                       : cmd      :                  : Stops a
 password                                 : 0        : , "a", "norecord" : Current server access password
 path                                     : cmd      :                  : Show the engine filesystem path.
 pause                                    : cmd      :                  : Toggle the server pause state.
+pb_ball_reset_time                       : 2        : , "sv", "nf"     : Seconds the phist_ball may sit inside solid or outside the map before it is put back at its spawn point (0 = never)
 pb_balldmgmulti                          : 7        : , "sv", "cheat", "nf" :
 pb_pushmulti                             : 1        : , "sv"           :
 PerfMark                                 : cmd      :                  : inserts a telemetry marker into the stream. If args are provided, they will be included.
@@ -779,6 +1307,7 @@ r_lightcachemodel                        : -1       : , "cheat"        :
 r_lightinterp                            : 5        : , "cheat"        : Controls the speed of light interpolation, 0 turns off interpolation
 r_lightmap                               : -1       : , "cheat"        :
 r_lightstyle                             : -1       : , "cheat"        :
+r_lightwarpidentity                      : 0        : , "cheat"        :
 r_lockpvs                                : 0        : , "cheat"        : Lock the PVS so you can fly around and inspect what is being drawn.
 r_lod                                    : -1       :                  :
 r_maxmodeldecal                          : 50       :                  :
@@ -803,6 +1332,7 @@ r_proplightingpooling                    : -1       : , "cheat"        : 0 - off
 r_queued_decals                          : 0        :                  : Offloads a bit of decal rendering setup work to the material system queue when enabled.
 r_randomflex                             : 0        : , "cheat"        :
 r_renderoverlayfragment                  : 1        :                  :
+r_rimlight                               : 1        :                  :
 r_rootlod                                : 0        : , "a"            : Root LOD
 r_shadowrendertotexture                  : 0        : , "a"            :
 r_showenvcubemap                         : 0        : , "cheat"        :
@@ -957,6 +1487,7 @@ sv_footsteps                             : 1        : , "sv", "nf", "rep" : Play
 sv_forcepreload                          : 0        : , "a"            : Force server side preloading.
 sv_friction                              : 4        : , "sv", "nf", "rep" : World friction.
 sv_gravity                               : 600      : , "sv", "nf", "rep" : World gravity.
+sv_hibernate_when_empty                  : 1        :                  : Puts the server into extremely low CPU usage mode when no clients connected (bots are punted). 0 keeps it awake and keeps bots.
 sv_hudhint_sound                         : 1        : , "sv", "rep"    :
 sv_idlekick                              : 1        : , "a", "sv", "nf", "rep" : Should idle players be kicked? 0 = no idlekicking, 1 = kick idle non-spectators, 2 = kick any idle players, even spectators
 sv_idlekick_timer                        : 300      : , "a", "sv", "nf", "rep" : How many seconds a player can be idle before being kicked.
@@ -984,27 +1515,30 @@ sv_max_queries_sec                       : 3        :                  : Maximum
 sv_max_queries_sec_global                : 3000     :                  : Maximum queries per second to respond to from anywhere.
 sv_max_queries_window                    : 30       :                  : Window over which to average queries per second averages.
 sv_max_usercmd_move_magnitude            : 1000     : , "sv"           : Maximum move magnitude that can be requested by client.
-sv_maxcmdrate                            : 66       : , "rep"          : (If sv_mincmdrate is > 0), this sets the maximum value for cl_cmdrate.
+sv_maxcmdrate                            : 64       : , "rep"          : (If sv_mincmdrate is > 0), this sets the maximum value for cl_cmdrate.
 sv_maxrate                               : 35000    : , "rep"          : Max bandwidth rate allowed on server, 0 == unlimited
 sv_maxreplay                             : 0        :                  : Maximum replay time in seconds
 sv_maxroutable                           : 1260     :                  : Server upper bound on net_maxroutable that a client can use.
 sv_maxspeed                              : 320      : , "sv", "nf", "rep" :
-sv_maxupdaterate                         : 66       : , "rep"          : Maximum updates per second that the server will allow
+sv_maxupdaterate                         : 64       : , "rep"          : Maximum updates per second that the server will allow
 sv_maxuptimelimit                        : 0        :                  : If set, whenever a game ends, if the server uptime exceeds this number of hours, the server will exit.
 sv_maxusrcmdprocessticks                 : 24       : , "sv", "nf"     : Maximum number of client-issued usrcmd ticks that can be replayed in packet loss conditions, 0 to allow no restrictions
 sv_maxusrcmdprocessticks_holdaim         : 1        : , "sv", "cheat"  : Hold client aim for multiple server sim ticks when client-issued usrcmd contains multiple actions (0: off; 1: hold this server tick; 2+: hold multiple ticks)
 sv_maxusrcmdprocessticks_warning         : -1       : , "sv"           : Print a warning when user commands get dropped due to insufficient usrcmd ticks allocated, number of seconds to throttle, negative disabled
 sv_maxvelocity                           : 3500     : , "sv", "rep"    : Maximum speed any ballistically moving object is allowed to attain per axis.
 sv_memlimit                              : 0        :                  : If set, whenever a game ends, if the total memory used by the server is greater than this # of megabytes, the server will exit.
-sv_mincmdrate                            : 30       : , "rep"          : This sets the minimum value for cl_cmdrate. 0 == unlimited.
+sv_mincmdrate                            : 64       : , "rep"          : This sets the minimum value for cl_cmdrate. 0 == unlimited.
 sv_minrate                               : 10000    : , "rep"          : Min bandwidth rate allowed on server, 0 == unlimited
-sv_minupdaterate                         : 30       : , "rep"          : Minimum updates per second that the server will allow
+sv_minupdaterate                         : 64       : , "rep"          : Minimum updates per second that the server will allow
 sv_minuptimelimit                        : 0        :                  : If set, whenever a game ends, if the server uptime is less than this number of hours, the server will continue running regardless of sv_memlimit.
 sv_namechange_cooldown_seconds           : 30       :                  : When a client name change is received, wait N seconds before allowing another name change
 sv_netspike                              : cmd      :                  : Write network trace if amount of data sent to client exceeds N bytes.  Use zero to disable tracing. Note that having this enabled, even if never triggered, impacts performance.  Set to zero when not in use. For compatibility reasons, this command can be initialized on the command line with the -netspike option.
 sv_netspike_on_reliable_snapshot_overflow : 0        :                  : If nonzero, the server will dump a netspike trace if a client is dropped due to reliable snapshot overflow
 sv_netspike_output                       : 1        :                  : Where the netspike data be written?  Sum of the following values: 1=netspike.txt, 2=ordinary server log
 sv_netspike_sendtime_ms                  : 0        :                  : If nonzero, the server will dump a netspike trace if it takes more than N ms to prepare a snapshot to a single client.  This feature does take some CPU cycles, so it should be left off when not in use.
+sv_newbalance                            : 0        : , "a", "sv", "nf", "rep" : Experimental balance tweaks: legboost sprint drains 2/s instead of 3, boost jumps cost at least 2 energy, more reserve ammo on spawn. Pair with sv_accelerate 15.
+sv_newheavy                              : 0        : , "a", "sv", "nf", "rep" : Should we use new heavy changes (more armor, skipping spawn queue, etc.)
+sv_newmovement                           : 0        : , "a", "sv", "nf", "rep" : Should we use new movement (no bunnyhop, no wall sliding, etc.)
 sv_noclipaccelerate                      : 5        : , "a", "sv", "nf", "rep" :
 sv_noclipduringpause                     : 0        : , "sv", "cheat", "rep" : If cheats are enabled, then you can noclip with the game paused (for doing screenshots, etc.).
 sv_noclipspeed                           : 5        : , "a", "sv", "nf", "rep" :
@@ -1026,6 +1560,7 @@ sv_pure_trace                            : 0        :                  : If set 
 sv_pvsskipanimation                      : 1        : , "a", "sv"      : Skips SetupBones when npc's are outside the PVS
 sv_querycache_stats                      : cmd      :                  : Display status of the query cache (client only)
 sv_quota_stringcmdspersecond             : 40       :                  : How many string commands per second clients are allowed to submit, 0 to disallow all string commands
+sv_rate_bounds_follow_tickrate           : 1        :                  : Derive sv_min/maxupdaterate and sv_min/maxcmdrate from the server's tickrate at map load. Leave this on and just set -tickrate; set it to 0 only to hand-manage those four bounds.
 sv_rcon_banpenalty                       : 0        :                  : Number of minutes to ban users who fail rcon authentication
 sv_rcon_log                              : 1        :                  : Enable/disable rcon logging.
 sv_rcon_maxfailures                      : 10       :                  : Max number of times a user can fail rcon authentication before being banned
@@ -1101,6 +1636,7 @@ testscript_debug                         : 0        :                  : Debug t
 tf_escort_score_rate                     : 1        : , "sv", "cheat"  : Score for escorting the train, in points per second
 think_limit                              : 0        : , "sv", "rep"    : Maximum think time in milliseconds, warning is printed if this is exceeded.
 threadpool_affinity                      : 1        :                  : Enable setting affinity
+tickrate                                 : cmd      :                  : Report the tickrate in effect and the update/command rates derived from it.
 timetobeat                               : cmd      :                  : Set the time to beat for final objective. Usage: 'timetobeat <MM>:<SS>' or 'timetobeat <MMSS>' (minutes,seconds)
 toggle                                   : cmd      :                  : Toggles a convar on or off, or cycles through a set of values.
 trace_report                             : 0        : , "sv"           :
@@ -1199,6 +1735,7 @@ wc_destroy                               : cmd      :                  : When in
 wc_destroy_undo                          : cmd      :                  : When in WC edit mode restores the last deleted node
 wc_link_edit                             : cmd      :                  :
 weapon_showproficiency                   : 0        : , "sv"           :
+wipe_nav_attributes                      : cmd      :                  : Clear all nav attributes of selected area.
 writeid                                  : cmd      :                  : Writes a list of permanently-banned user IDs to banned_user.cfg.
 writeip                                  : cmd      :                  : Save the ban list to banned_ip.cfg.
 xbox_autothrottle                        : 1        : , "a", "sv"      :
@@ -1207,4 +1744,4 @@ xbox_throttlebias                        : 100      : , "a", "sv"      :
 xbox_throttlespoof                       : 200      : , "a", "sv"      :
 xc_crouch_debounce                       : 0        : , "sv"           :
 --------------
-1206 total convars/concommands
+1743 total convars/concommands
