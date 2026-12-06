@@ -82,7 +82,12 @@ ai_shot_stats                            : 0        : , "sv"           :
 ai_shot_stats_term                       : 1000     : , "sv"           :
 ai_show_connect                          : cmd      :                  : Displays the allowed connections between each node for the currently selected hull type.  Hulls are color code as follows:  Green  - ground movement   Blue  - jumping movement  Cyan  - flying movement  Magenta - climbing movement  Red  - connection disabled
 ai_show_connect_fly                      : cmd      :                  : Displays the allowed connections between each node for the currently selected hull type.  Hulls are color code as follows:  Green  - ground movement   Blue  - jumping movement  Cyan  - flying movement  Magenta - climbing movement  Red  - connection disabled
-ai_show_connect_jump                     : cmd      :                  : Displays the allowed connections between each node for the currently selected hull type.  Hulls are color code as follows:  Green  - ground movement   Blue  - jumping movement  Cyan  - flying movement  Magenta - climbing movement  Red  - connection disabled
+ai_show_connect_jump                     : cmd
+==> /data/log/script/emserver-script.log <==
+Dec 06 06:17:28.662 emserver: SEND: INFO: LinuxGSM version: v26.6.0
+
+==> /data/log/console/emserver-console.log <==
+:                  : Displays the allowed connections between each node for the currently selected hull type.  Hulls are color code as follows:  Green  - ground movement   Blue  - jumping movement  Cyan  - flying movement  Magenta - climbing movement  Red  - connection disabled
 ai_show_graph_connect                    : cmd      :                  : Toggles graph connection display for the node that the player is looking at.  Nodes that are connected to the selected node by the net graph will be drawn in red with magenta lines connecting to the selected node.  Nodes that are not connected via the net graph from the selected node will be drawn in blue.
 ai_show_grid                             : cmd      :                  : Draw a grid on the floor where looking.
 ai_show_hints                            : cmd      :                  : Displays all hints as small boxes  Blue  - hint is available for use  Red  - hint is currently being used by an NPC  Orange  - hint not being used by timed out  Grey  - hint has been disabled
@@ -695,6 +700,11 @@ mp_show_voice_icons                      : 1        : , "sv", "rep"    : Show ov
 mp_teamlist                              : 0        : , "sv", "nf"     :
 mp_teamoverride                          : 1        : , "sv"           :
 mp_teamplay                              : 0        : , "sv", "nf"     :
+
+==> /data/log/script/emserver-script.log <==
+Dec 06 06:17:28.668 emserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/emserver-console.log <==
 mp_teams_unbalance_limit                 : 1        : , "sv", "rep"    : Teams are unbalanced when one team has this many more players than the other team. (0 disables check)
 mp_timelimit                             : 90       : , "sv", "nf", "rep" : game time per map in minutes
 mp_waitingforplayers_cancel              : 0        : , "sv"           : Set to 1 to end the WaitingForPlayers period.
