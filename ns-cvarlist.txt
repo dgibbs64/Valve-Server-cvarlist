@@ -38,11 +38,6 @@ max_queries_window :       60, sv
 motdfile        :        0
 mp_allowmonsters :        0, sv
 mp_allowspectators :        1, sv
-
-==> /data/log/script/nsserver-script.log <==
-Dec 06 02:35:11.665 nsserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/nsserver-console.log <==
 mp_autoconcede  :        4, sv
 mp_autocrosshair :        0, sv
 mp_blockscripts :        0, sv
@@ -193,17 +188,12 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 02:35:11.782 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:35:11.815 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:35:31.183 nsserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 06:53:20.768 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 06:53:20.771 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 06:53:40.872 nsserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/nsserver-console.log <==
 cvarlist
-
-==> /data/log/script/nsserver-script.log <==
-Dec 06 02:35:32.257 nsserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/nsserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -394,19 +384,14 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 02:35:32.269 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:35:32.273 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:35:52.761 nsserver: CORE: PASS: Using cached IP as public IP address
-Dec 06 02:35:52.378 nsserver: CORE: PASS: Using cached IP as public IP address
-Dec 06 02:35:52.935 nsserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 06:53:41.944 nsserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 06:53:41.955 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 06:53:41.959 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 06:54:02.610 nsserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 06:54:02.680 nsserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/nsserver-console.log <==
 cvarlist
-
-==> /data/log/script/nsserver-script.log <==
-Dec 06 02:35:53.461 nsserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/nsserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -430,6 +415,11 @@ host_killtime   :        0
 host_limitlocal :        0
 host_profile    :        0
 host_speeds     :        0
+
+==> /data/log/script/nsserver-script.log <==
+Dec 06 06:54:03.131 nsserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/nsserver-console.log <==
 HostMap         :        0
 hostname        :        0
 hostport        :    27015
@@ -597,30 +587,31 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 02:35:53.474 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:35:53.477 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:35:54.980 nsserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 02:35:56.607 nsserver: MONITOR: INFO: Checking session: CHECKING
-Dec 06 02:35:56.825 nsserver: MONITOR: PASS: Checking session: OK
-Dec 06 02:35:58.441 nsserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 06 06:54:03.143 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 06:54:03.146 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 06:54:03.536 nsserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 06:54:05.459 nsserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 06:54:07.856 nsserver: MONITOR: INFO: Checking session: CHECKING
+Dec 06 06:54:07.303 nsserver: MONITOR: PASS: Checking session: OK
+Dec 06 06:54:08.918 nsserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
 
 ==> /data/log/console/nsserver-console.log <==
 [S_API FAIL] Tried to access Steam interface SteamNetworkingUtils004 before SteamAPI_Init succeeded.
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 02:35:58.873 nsserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Dec 06 02:35:58.877 nsserver: MONITOR: INFO: Server name: LinuxGSM
-Dec 06 02:35:58.880 nsserver: MONITOR: INFO: Players: 0/16
-Dec 06 02:35:58.884 nsserver: MONITOR: INFO: Map: ns_hera
-Dec 06 02:35:58.895 nsserver: MONITOR: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:35:58.899 nsserver: MONITOR: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:36:13.581 nsserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 06:54:09.339 nsserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 06 06:54:09.343 nsserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 06 06:54:09.347 nsserver: MONITOR: INFO: Players: 0/16
+Dec 06 06:54:09.350 nsserver: MONITOR: INFO: Map: ns_hera
+Dec 06 06:54:09.362 nsserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 06 06:54:09.365 nsserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 06 06:54:23.245 nsserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/nsserver-console.log <==
 cvarlist
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 02:36:14.658 nsserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 06:54:24.317 nsserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/nsserver-console.log <==
 CVar List
@@ -813,9 +804,9 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 02:36:14.671 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:36:14.674 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:36:34.778 nsserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 06:54:24.328 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 06:54:24.331 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 06:54:44.432 nsserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/nsserver-console.log <==
 cvarlist
@@ -997,6 +988,11 @@ sv_waterfriction :        1, sv
 sv_zmax         :    10000
 sys_ticrate     :      100
 ui_cmd_on_connect :        0
+
+==> /data/log/script/nsserver-script.log <==
+Dec 06 06:54:45.501 nsserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/nsserver-console.log <==
 violence_ablood :        1, a
 violence_agibs  :        0, a
 violence_hblood :        1, a
@@ -1009,6 +1005,5 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 02:36:35.857 nsserver: SEND: PASS: Command "cvarlist" sent to console
-Dec 06 02:36:35.869 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:36:35.872 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 06:54:45.513 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 06:54:45.516 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
