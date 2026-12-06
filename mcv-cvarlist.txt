@@ -1,5 +1,10 @@
 cvar list
 --------------
+
+==> /data/log/script/mcvserver-script.log <==
+Dec 06 07:03:15.116 mcvserver: SEND: INFO: LinuxGSM version: v26.6.0
+
+==> /data/log/console/mcvserver-console.log <==
 _resetgamestats                          : cmd      :                  : Erases current game stats and writes out a blank stats file
 _restart                                 : cmd      :                  : Shutdown and restart the engine.
 achievement_debug                        : 0        : , "sv", "cheat", "rep" : Turn on achievement debug msgs.
@@ -828,7 +833,12 @@ mp_limit_gunner_slots_big                : 99       : , "sv", "rep"    : If play
 mp_limit_gunner_slots_medium             : 99       : , "sv", "rep"    : If player count is lower than 24 then limit gunner slots to this value.
 mp_limit_gunner_slots_small              : 99       : , "sv", "rep"    : If player count is lower than 12 then limit gunner slots to this value.
 mp_limit_medic_slots_big                 : 99       : , "sv", "rep"    : If player count is bigger than 24 then limit medic slots to this value.
-mp_limit_medic_slots_medium              : 99       : , "sv", "rep"    : If player count is lower than 24 then limit medic slots to this value.
+mp_limit_medic_slots_medium              : 99       : , "sv", "rep"    : If player count is lower than 24 then limit medic
+==> /data/log/script/mcvserver-script.log <==
+Dec 06 07:03:15.120 mcvserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/mcvserver-console.log <==
+ slots to this value.
 mp_limit_medic_slots_small               : 99       : , "sv", "rep"    : If player count is lower than 12 then limit medic slots to this value.
 mp_limit_radioman_slots_big              : 2        : , "sv", "rep"    : If player count bigger than 24 then limit radioman slots to this value.
 mp_limit_radioman_slots_medium           : 1        : , "sv", "rep"    : If player count is lower than 24 then limit radioman slots to this value.
@@ -1900,6 +1910,9 @@ sv_usercmd_custom_random_seed            : 0        : , "sv"           : When en
 sv_validate_edict_change_infos           : 0        :                  : Verify that edict changeinfos are being calculated properly (used to debug local network backdoor mode).
 sv_vehicle_autoaim_scale                 : 8        : , "sv"           :
 sv_velocitymod_dmgtype_burn              : 0        : , "sv", "rep"    : Sets the players speed modifier when hit by Damagetype DMG_BURN
+sv_vietnam_api_log_requests              : 0        : , "a", "sv"      : 1 = API requests will be logged to console, 2 = API requests that are sensitive will also be logged to console (DANGER! Only se
+sv_vietnam_api_reauthenticate            : cmd      :                  : Reauth with HTTP API.
+sv_vietnam_api_url                       : 0        : , "sv"           : URL of the Vietnam api (e.g. http://localhost:3000)
 sv_visiblemaxplayers                     : -1       :                  : Overrides the max players reported to prospective clients
 sv_voice_proximity                       : -1       : , "sv", "rep"    :
 sv_voice_proximity_enemy                 : 0        : , "sv", "rep"    : If enabled, enemy voice chat will be positional
@@ -2072,9 +2085,6 @@ vietnam_allowdual_secondary              : 1        : , "sv"           :
 vietnam_ammobox_mountedgun_refill_scale  : 0        : , "sv", "rep"    : Refill certain percentage of total ammo of mounteg gun.
 vietnam_ammobox_refill_scale_zm          : 0        : , "sv", "rep"    : Refill certain percentage of total ammo in Zombie Mode.
 vietnam_ammobox_regen                    : 1        : , "sv", "rep"    : If ammo boxes should regenerate or not. 0 = Off. 1 = On.
-vietnam_api_log_requests                 : 0        : , "a", "sv"      : 1 = API requests will be logged to console, 2 = API requests that are sensitive will also be logged to console (DANGER! Only se
-vietnam_api_reauthenticate               : cmd      :                  : Reauth with HTTP API.
-vietnam_api_url                          : 0        : , "sv"           : URL of the Vietnam api (e.g. http://localhost:3000)
 vietnam_ballistics_approximation_segments : 3        : , "sv", "cheat", "rep" : How accurate will be bullet trajectory approximation
 vietnam_ballistics_enabled               : 0        : , "sv", "rep"    : Turn on bullet ballistic system.
 vietnam_ballistics_first_segment_always_accurate : 1        : , "sv", "cheat", "rep" : Disable bullet drop for first segment in order to reduce total number of segments
@@ -2115,6 +2125,11 @@ vietnam_kc_pickup_cooldown               : 1        : , "sv"           : Cooldow
 vietnam_killconfirmed_maxscore           : 50       : , "sv", "nf", "rep" : Set max score to win the match
 vietnam_lms_respawntime                  : 5        : , "sv", "nf", "rep" : Set respawn time in seconds for Last Man Standing
 vietnam_loadout_file_name                : 0        : , "sv", "nf", "rep" : Usage: vietnam_loadout_file_name vietnam_loadout.txt
+vietnam_loadout_random_glasses_chance    : 0        : , "sv"           : Chance that randomly generated customization has glasses
+vietnam_loadout_random_gloves_chance     : 0        : , "sv"           : Chance that randomly generated customization has gloves other than the default ones
+vietnam_loadout_random_hairstyles_chance : 0        : , "sv"           : Chance that randomly generated customization has a hairstyle
+vietnam_loadout_random_jackets_chance    : 0        : , "sv"           : Chance that randomly generated customization has a jacket (cloth_top) other than the default one
+vietnam_loadout_random_pants_chance      : 0        : , "sv"           : Chance that randomly generated customization has pants (cloth_bottom) other than the default ones
 vietnam_lts_respawntime                  : 5        : , "sv", "nf", "rep" : Set respawn time in seconds for Last Team Standing
 vietnam_m134_ammo                        : 500      : , "sv", "rep"    : Ammo of this turret.
 vietnam_m134_damage                      : 55       : , "sv", "rep"    : Base bullet damage.
@@ -2180,13 +2195,15 @@ vietnam_spg9_spread                      : 0        : , "sv", "rep"    : Spray i
 vietnam_spg9_velocity_shoot_rocket       : 2500     : , "sv", "rep"    : Velocity of shoot rocket for recoilless rifles turrets.
 vietnam_spotting                         : 1        : , "sv", "rep"    : Enables spotting for radio callouts and flare guns. 0 = Off. 1 = On. 2 = Flare guns only.
 vietnam_spotting_outline                 : 1        : , "sv", "rep"    : An outline appears when spotting a player from long range. 0 = Off. 1 = On.
-vietnam_wave_challenge_frequency         : 0        : , "sv", "nf", "rep" : Defines the frequency of challenge waves (i.e. defines x, where every x wave is a challenge wave)
 vietnam_zombies_allow_player_bots        : 0        : , "sv", "rep"    : Allow player bots to spawn in Zombie Mode.
 vietnam_zombies_assist_reward            : 30       : , "sv", "nf", "rep" : Credits earned for assist kill to another player.
+vietnam_zombies_boss_burning_hound_amt   : 2        : , "sv", "rep"    : How many burning hounds spawn during the boss wave.
+vietnam_zombies_boss_spawn_period        : 30       : , "sv", "rep"    : Spawn special boss zombies every X seconds.
 vietnam_zombies_currency_bonus_headshot  : 0        : , "sv", "nf", "rep" : Gives a currency bonus for a headshot.
 vietnam_zombies_currency_win_wave        : 0        : , "sv", "nf", "rep" : Provide currency income to all players at the end of each waves, the value will increase with each wave.
-vietnam_zombies_default_carry_weight     : 15       : , "sv", "nf", "rep" : Default weapon carry weight for players in Zombie Mode. They can extend it using special items.
-vietnam_zombies_difficulty_mode          : 1        : , "sv", "rep"    : Switch between four (0-3) difficulty modes.
+vietnam_zombies_default_carry_weight     : 19       : , "sv", "nf", "rep" : Default weapon carry weight for players in Zombie Mode. They can extend it using special items.
+vietnam_zombies_default_nades_amount     : 5        : , "sv", "nf", "rep" : Default grenades amount in Zombie Mode.
+vietnam_zombies_difficulty_mode          : 1        : , "sv", "rep"    : Switch between four (0-4) difficulty modes.
 vietnam_zombies_extramagazine_price      : 3000     : , "sv", "nf", "rep" : Cost of extra magazine perk in zombie mode.
 vietnam_zombies_extramagazine_ratio      : 0        : , "sv", "rep"    : Certain percentage of total ammo per extra magazine perk level.
 vietnam_zombies_extranades_price         : 500      : , "sv", "nf", "rep" : Cost of extra nades perk in zombie mode.
@@ -2196,29 +2213,45 @@ vietnam_zombies_giveammo_reward          : 250      : , "sv", "nf", "rep" : Cred
 vietnam_zombies_givehealth_reward        : 250      : , "sv", "nf", "rep" : Credits earned for healing another player.
 vietnam_zombies_interim_time             : 60       : , "sv", "nf", "rep" : Duration of interim period in for Zombie Mode
 vietnam_zombies_item_money_value         : 50       : , "sv", "nf", "rep" : Amount of picking and throwing money value.
-vietnam_zombies_max_props                : 5        : , "sv", "nf", "rep" : Max of placed props.
+vietnam_zombies_max_props                : 9        : , "sv", "nf", "rep" : Max of placed props.
 vietnam_zombies_parachute_price          : 2000     : , "sv", "nf", "rep" : Cost of parachute perk in zombie mode.
 vietnam_zombies_perk_multiplier          : 2        : , "sv", "nf", "rep" : Base for perk price scaling in zombie mode. a in a^x, where x is perk level.
+vietnam_zombies_scaling_boss_multiplier_health_coop_brutal : 1        : , "sv", "nf"     : Increase zombie boss health by this percentage based on amount of players.
+vietnam_zombies_scaling_boss_multiplier_health_coop_easy : 0        : , "sv", "nf"     : Increase zombie boss health by this percentage based on amount of players.
+vietnam_zombies_scaling_boss_multiplier_health_coop_hard : 0        : , "sv", "nf"     : Increase zombie boss health by this percentage based on amount of players.
+vietnam_zombies_scaling_boss_multiplier_health_coop_normal : 0        : , "sv", "nf"     : Increase zombie boss health by this percentage based on amount of players.
+vietnam_zombies_scaling_boss_multiplier_health_coop_vietnam : 1        : , "sv", "nf"     : Increase zombie boss health by this percentage based on amount of players.
+vietnam_zombies_scaling_boss_multiplier_health_solo_brutal : 1        : , "sv", "nf"     : Increase zombie boss health by this percentage when playing solo brutal mode.
+vietnam_zombies_scaling_boss_multiplier_health_solo_easy : 0        : , "sv", "nf"     : Increase zombie boss health by this percentage when playing solo easy mode.
+vietnam_zombies_scaling_boss_multiplier_health_solo_hard : 1        : , "sv", "nf"     : Increase zombie boss health by this percentage when playing solo hard mode.
+vietnam_zombies_scaling_boss_multiplier_health_solo_normal : 1        : , "sv", "nf"     : Increase zombie boss health by this percentage when playing solo normal mode.
+vietnam_zombies_scaling_boss_multiplier_health_solo_vietnam : 1        : , "sv", "nf"     : Increase zombie boss health by this percentage when playing solo vietnam mode.
+vietnam_zombies_scaling_multiplier_count_coop_brutal : 2        : , "sv", "nf"     : Increase zombie count by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_count_coop_easy : 1        : , "sv", "nf"     : Increase zombie count by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_count_coop_hard : 2        : , "sv", "nf"     : Increase zombie count by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_count_coop_normal : 1        : , "sv", "nf"     : Increase zombie count by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_count_coop_vietnam : 2        : , "sv", "nf"     : Increase zombie count by this percentage based on amount of players.
+vietnam_zombies_scaling_multiplier_count_solo_brutal : 1        : , "sv", "nf"     : Increase zombie count by this percentage when playing solo brutal mode.
 vietnam_zombies_scaling_multiplier_count_solo_easy : 0        : , "sv", "nf"     : Increase zombie count by this percentage when playing solo easy mode.
 vietnam_zombies_scaling_multiplier_count_solo_hard : 1        : , "sv", "nf"     : Increase zombie count by this percentage when playing solo hard mode.
 vietnam_zombies_scaling_multiplier_count_solo_normal : 1        : , "sv", "nf"     : Increase zombie count by this percentage when playing solo normal mode.
 vietnam_zombies_scaling_multiplier_count_solo_vietnam : 1        : , "sv", "nf"     : Increase zombie count by this percentage when playing solo vietnam mode.
+vietnam_zombies_scaling_multiplier_damage_coop_brutal : 1        : , "sv", "nf"     : Increase zombie damage by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_damage_coop_easy : 1        : , "sv", "nf"     : Increase zombie damage by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_damage_coop_hard : 1        : , "sv", "nf"     : Increase zombie damage by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_damage_coop_normal : 1        : , "sv", "nf"     : Increase zombie damage by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_damage_coop_vietnam : 1        : , "sv", "nf"     : Increase zombie damage by this percentage based on amount of players.
+vietnam_zombies_scaling_multiplier_damage_solo_brutal : 1        : , "sv", "nf"     : Increase zombie damage by this percentage when playing solo brutal mode.
 vietnam_zombies_scaling_multiplier_damage_solo_easy : 1        : , "sv", "nf"     : Increase zombie damage by this percentage when playing solo easy mode.
 vietnam_zombies_scaling_multiplier_damage_solo_hard : 1        : , "sv", "nf"     : Increase zombie damage by this percentage when playing solo hard mode.
 vietnam_zombies_scaling_multiplier_damage_solo_normal : 1        : , "sv", "nf"     : Increase zombie damage by this percentage when playing solo normal mode.
 vietnam_zombies_scaling_multiplier_damage_solo_vietnam : 1        : , "sv", "nf"     : Increase zombie damage by this percentage when playing solo vietnam mode.
+vietnam_zombies_scaling_multiplier_health_coop_brutal : 1        : , "sv", "nf"     : Increase zombie health by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_health_coop_easy : 1        : , "sv", "nf"     : Increase zombie health by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_health_coop_hard : 1        : , "sv", "nf"     : Increase zombie health by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_health_coop_normal : 1        : , "sv", "nf"     : Increase zombie health by this percentage based on amount of players.
 vietnam_zombies_scaling_multiplier_health_coop_vietnam : 1        : , "sv", "nf"     : Increase zombie health by this percentage based on amount of players.
+vietnam_zombies_scaling_multiplier_health_solo_brutal : 1        : , "sv", "nf"     : Increase zombie health by this percentage when playing solo brutal mode.
 vietnam_zombies_scaling_multiplier_health_solo_easy : 1        : , "sv", "nf"     : Increase zombie health by this percentage when playing solo easy mode.
 vietnam_zombies_scaling_multiplier_health_solo_hard : 1        : , "sv", "nf"     : Increase zombie health by this percentage when playing solo hard mode.
 vietnam_zombies_scaling_multiplier_health_solo_normal : 1        : , "sv", "nf"     : Increase zombie health by this percentage when playing solo normal mode.
@@ -2386,7 +2419,6 @@ zombie_bomber_damage                     : 100      : , "sv"           :
 zombie_bomber_radius                     : 70       : , "sv"           :
 zombie_bomber_run_speed                  : 170      : , "sv"           :
 zombie_bomber_walk_speed                 : 40       : , "sv"           :
-zombie_buffalo_attack_bleeding_rate      : 1        : , "sv"           :
 zombie_buffalo_attack_damage             : 50       : , "sv"           :
 zombie_buffalo_attack_melee_range        : 108      : , "sv"           :
 zombie_buffalo_attack_range              : 40       : , "sv"           :
@@ -2475,6 +2507,7 @@ zombie_killgore_attack_damage            : 75       : , "sv"           :
 zombie_killgore_attack_melee_range       : 80       : , "sv"           :
 zombie_killgore_attack_range             : 40       : , "sv"           :
 zombie_killgore_cash_reward              : 0        : , "sv"           :
+zombie_killgore_charge_cooldown_time     : 10       : , "sv"           :
 zombie_killgore_flame_damage             : 1        : , "sv"           :
 zombie_killgore_flame_damage_interval    : 0        : , "sv"           :
 zombie_killgore_health_regeneration      : 20       : , "sv"           :
@@ -2551,4 +2584,4 @@ zombie_step_height                       : 18       : , "sv"           :
 zombie_walk_speed                        : 40       : , "sv"           :
 zombie_walk_speed_buffalo                : 40       : , "sv"           :
 --------------
-2550 total convars/concommands
+2573 total convars/concommands
