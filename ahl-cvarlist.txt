@@ -65,7 +65,7 @@ mp_teamkills                 :                3, sv
 mp_teamlist                  : hgrunt;scientist, sv
 mp_teamoverride              :                1
 mp_teamplay                  :                0, sv
-mp_timeleft                  :             1082, sv
+mp_timeleft                  :             1085, sv
 mp_timelimit                 :               20, sv
 mp_tkbantime                 :                5, sv
 mp_tkdeal                    :                2, sv
@@ -84,7 +84,7 @@ net_showpackets              :                0
 pausable                     :                0, sv
 port                         :            27015
 r_cachestudio                :                1
-rcon_password                :    adminVaYJpM9L
+rcon_password                :    adminxPe6MktX
 servercfgfile                :    ahlserver.cfg
 sk_12mm_bullet1              :                8
 sk_12mm_bullet2              :               10
@@ -468,983 +468,11 @@ voice_serverdebug            :                0
 CvarList ? for syntax
 
 ==> /data/log/script/ahlserver-script.log <==
-Dec 06 01:23:36.232 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 01:23:36.234 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 01:23:53.970 ahlserver: CORE: PASS: Using cached IP as public IP address
-Dec 06 01:23:54.768 ahlserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 01:23:56.685 ahlserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 01:23:56.317 ahlserver: CORE: PASS: Using cached IP as public IP address
-
-==> /data/log/console/ahlserver-console.log <==
-cvarlist
-
-==> /data/log/script/ahlserver-script.log <==
-Dec 06 01:23:57.292 ahlserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/ahlserver-console.log <==
-CVar List
---------------
-bannedcfgfile                :       banned.cfg
-bot_snipe                    :                1
-bot_wp_edit                  :                0
-clientport                   :            27005
-clockwindow                  :              0.5
-console                      :              1.0, a
-coop                         :                0, sv
-deathmatch                   :                1, sv
-decalfrequency               :               30, sv
-developer                    :                0
-displaysoundlist             :                0
-edgefriction                 :                2, sv
-fakelag                      :              0.0
-fakeloss                     :              0.0
-fps_max                      :            100.0, a
-fps_override                 :                0
-host_framerate               :                0
-host_killtime                :              0.0
-host_limitlocal              :                0
-host_profile                 :                0
-host_speeds                  :                0
-HostMap                      :        ahl_hydro
-hostname                     :         LinuxGSM
-hostport                     :            27015
-hpk_maxsize                  :                4, a
-ip                           :          0.0.0.0
-ip_clientport                :                0
-ip_hostport                  :                0
-listipcfgfile                :       listip.cfg
-logsdir                      :             logs
-lservercfgfile               : listenserver.cfg
-mapchangecfgfile             :
-mapcyclefile                 :     mapcycle.txt
-max_queries_sec              :              3.0, sv
-max_queries_sec_global       :               30, sv
-max_queries_window           :               60, sv
-motdfile                     :         motd.txt
-mp_allowmonsters             :                0, sv
-mp_allowpractice             :                1, sv
-mp_allowspectators           :              1.0, sv
-mp_autocrosshair             :                1, sv
-mp_balanceteams              :                1, sv
-mp_bots                      :                0, sv
-mp_chasecam                  :                1, sv
-mp_chattime                  :               10, sv
-mp_consistency               :                1, sv
-mp_defaultteam               :                0
-mp_falldamage                :                0, sv
-mp_flashlight                :                0, sv
-mp_footsteps                 :                1, sv
-mp_forcebalance              :                1, sv
-mp_forcerespawn              :                1, sv
-mp_fraglimit                 :               50, sv
-mp_fragsleft                 :               50, sv
-mp_friendlyfire              :                0, sv
-mp_gametype                  :                5, sv
-mp_lives                     :                1, sv
-mp_logecho                   :                1
-mp_logfile                   :                1, sv
-mp_nogoals                   :                0, sv
-mp_roundtimelimit            :                3, sv
-mp_teamkills                 :                3, sv
-mp_teamlist                  : hgrunt;scientist, sv
-mp_teamoverride              :                1
-mp_teamplay                  :                0, sv
-mp_timeleft                  :             1061, sv
-mp_timelimit                 :               20, sv
-mp_tkbantime                 :                5, sv
-mp_tkdeal                    :                2, sv
-mp_weaponstay                :                0, sv
-multicastport                :            27025
-net_address                  :    0.0.0.0:27015
-net_chokeloop                :                0
-net_drawslider               :                0
-net_graph                    :                0, a
-net_graphpos                 :                1, a
-net_graphwidth               :              150
-net_log                      :                0
-net_scale                    :                5, a
-net_showdrop                 :                0
-net_showpackets              :                0
-pausable                     :                0, sv
-port                         :            27015
-r_cachestudio                :                1
-rcon_password                :    adminVaYJpM9L
-servercfgfile                :    ahlserver.cfg
-sk_12mm_bullet1              :                8
-sk_12mm_bullet2              :               10
-sk_12mm_bullet3              :               10
-sk_9mm_bullet1               :                5
-sk_9mm_bullet2               :                5
-sk_9mm_bullet3               :                8
-sk_9mmAR_bullet1             :                3
-sk_9mmAR_bullet2             :                4
-sk_9mmAR_bullet3             :                5
-sk_agrunt_dmg_punch1         :               10
-sk_agrunt_dmg_punch2         :               20
-sk_agrunt_dmg_punch3         :               20
-sk_agrunt_health1            :               60
-sk_agrunt_health2            :               90
-sk_agrunt_health3            :              120
-sk_apache_health1            :              150
-sk_apache_health2            :              250
-sk_apache_health3            :              400
-sk_barney_health1            :               35
-sk_barney_health2            :               35
-sk_barney_health3            :               35
-sk_battery1                  :               15
-sk_battery2                  :               15
-sk_battery3                  :               10
-sk_bigmomma_dmg_blast1       :              100
-sk_bigmomma_dmg_blast2       :              120
-sk_bigmomma_dmg_blast3       :              160
-sk_bigmomma_dmg_slash1       :               50
-sk_bigmomma_dmg_slash2       :               60
-sk_bigmomma_dmg_slash3       :               70
-sk_bigmomma_health_factor1   :              1.0
-sk_bigmomma_health_factor2   :              1.5
-sk_bigmomma_health_factor3   :                2
-sk_bigmomma_radius_blast1    :              250
-sk_bigmomma_radius_blast2    :              250
-sk_bigmomma_radius_blast3    :              275
-sk_bullsquid_dmg_bite1       :               15
-sk_bullsquid_dmg_bite2       :               25
-sk_bullsquid_dmg_bite3       :               25
-sk_bullsquid_dmg_spit1       :               10
-sk_bullsquid_dmg_spit2       :               10
-sk_bullsquid_dmg_spit3       :               15
-sk_bullsquid_dmg_whip1       :               25
-sk_bullsquid_dmg_whip2       :               35
-sk_bullsquid_dmg_whip3       :               35
-sk_bullsquid_health1         :               40
-sk_bullsquid_health2         :               40
-sk_bullsquid_health3         :              120
-sk_controller_dmgball1       :                3
-sk_controller_dmgball2       :                4
-sk_controller_dmgball3       :                5
-sk_controller_dmgzap1        :               15
-sk_controller_dmgzap2        :               25
-sk_controller_dmgzap3        :               35
-sk_controller_health1        :               60
-sk_controller_health2        :               60
-sk_controller_health3        :              100
-sk_controller_speedball1     :              650
-sk_controller_speedball2     :              800
-sk_controller_speedball3     :             1000
-sk_gargantua_dmg_fire1       :                3
-sk_gargantua_dmg_fire2       :                5
-sk_gargantua_dmg_fire3       :                5
-sk_gargantua_dmg_slash1      :               10
-sk_gargantua_dmg_slash2      :               30
-sk_gargantua_dmg_slash3      :               30
-sk_gargantua_dmg_stomp1      :               50
-sk_gargantua_dmg_stomp2      :              100
-sk_gargantua_dmg_stomp3      :              100
-sk_gargantua_health1         :              800
-sk_gargantua_health2         :              800
-sk_gargantua_health3         :             1000
-sk_hassassin_health1         :               30
-sk_hassassin_health2         :               50
-sk_hassassin_health3         :               50
-sk_headcrab_dmg_bite1        :                5
-sk_headcrab_dmg_bite2        :               10
-sk_headcrab_dmg_bite3        :               10
-sk_headcrab_health1          :               10
-sk_headcrab_health2          :               10
-sk_headcrab_health3          :               20
-sk_healthcharger1            :               50
-sk_healthcharger2            :               40
-sk_healthcharger3            :               25
-sk_healthkit1                :               15
-sk_healthkit2                :               15
-sk_healthkit3                :               10
-sk_hgrunt_gspeed1            :              400
-sk_hgrunt_gspeed2            :              600
-sk_hgrunt_gspeed3            :              800
-sk_hgrunt_health1            :               50
-sk_hgrunt_health2            :               50
-sk_hgrunt_health3            :               80
-sk_hgrunt_kick1              :                5
-sk_hgrunt_kick2              :               10
-sk_hgrunt_kick3              :               10
-sk_hgrunt_pellets1           :                3
-sk_hgrunt_pellets2           :                5
-sk_hgrunt_pellets3           :                6
-sk_hornet_dmg1               :                4
-sk_hornet_dmg2               :                5
-sk_hornet_dmg3               :                8
-sk_houndeye_dmg_blast1       :               10
-sk_houndeye_dmg_blast2       :               15
-sk_houndeye_dmg_blast3       :               15
-sk_houndeye_health1          :               20
-sk_houndeye_health2          :               20
-sk_houndeye_health3          :               30
-sk_ichthyosaur_health1       :              200
-sk_ichthyosaur_health2       :              200
-sk_ichthyosaur_health3       :              400
-sk_ichthyosaur_shake1        :               20
-sk_ichthyosaur_shake2        :               35
-sk_ichthyosaur_shake3        :               50
-sk_islave_dmg_claw1          :                8
-sk_islave_dmg_claw2          :               10
-sk_islave_dmg_claw3          :               10
-sk_islave_dmg_clawrake1      :               25
-sk_islave_dmg_clawrake2      :               25
-sk_islave_dmg_clawrake3      :               25
-sk_islave_dmg_zap1           :               10
-sk_islave_dmg_zap2           :               10
-sk_islave_dmg_zap3           :               15
-sk_islave_health1            :               30
-sk_islave_health2            :               30
-sk_islave_health3            :               60
-sk_leech_dmg_bite1           :                2
-sk_leech_dmg_bite2           :                2
-sk_leech_dmg_bite3           :                2
-sk_leech_health1             :                2
-sk_leech_health2             :                2
-sk_leech_health3             :                2
-sk_miniturret_health1        :               40
-sk_miniturret_health2        :               40
-sk_miniturret_health3        :               50
-sk_monster_arm1              :                1
-sk_monster_arm2              :                1
-sk_monster_arm3              :                1
-sk_monster_chest1            :                1
-sk_monster_chest2            :                1
-sk_monster_chest3            :                1
-sk_monster_head1             :                3
-sk_monster_head2             :                3
-sk_monster_head3             :                3
-sk_monster_leg1              :                1
-sk_monster_leg2              :                1
-sk_monster_leg3              :                1
-sk_monster_stomach1          :                1
-sk_monster_stomach2          :                1
-sk_monster_stomach3          :                1
-sk_nihilanth_health1         :              800
-sk_nihilanth_health2         :              800
-sk_nihilanth_health3         :             1000
-sk_nihilanth_zap1            :               30
-sk_nihilanth_zap2            :               30
-sk_nihilanth_zap3            :               50
-sk_player_arm1               :                1
-sk_player_arm2               :                1
-sk_player_arm3               :                1
-sk_player_chest1             :                1
-sk_player_chest2             :                1
-sk_player_chest3             :                1
-sk_player_head1              :                3
-sk_player_head2              :                3
-sk_player_head3              :                3
-sk_player_leg1               :                1
-sk_player_leg2               :                1
-sk_player_leg3               :                1
-sk_player_stomach1           :                1
-sk_player_stomach2           :                1
-sk_player_stomach3           :                1
-sk_plr_357_bullet1           :               40
-sk_plr_357_bullet2           :               40
-sk_plr_357_bullet3           :               40
-sk_plr_9mm_bullet1           :                8
-sk_plr_9mm_bullet2           :                8
-sk_plr_9mm_bullet3           :                8
-sk_plr_9mmAR_bullet1         :                5
-sk_plr_9mmAR_bullet2         :                5
-sk_plr_9mmAR_bullet3         :                5
-sk_plr_9mmAR_grenade1        :              100
-sk_plr_9mmAR_grenade2        :              100
-sk_plr_9mmAR_grenade3        :              100
-sk_plr_buckshot1             :                5
-sk_plr_buckshot2             :                5
-sk_plr_buckshot3             :                5
-sk_plr_crowbar1              :               10
-sk_plr_crowbar2              :               10
-sk_plr_crowbar3              :               10
-sk_plr_egon_narrow1          :                6
-sk_plr_egon_narrow2          :                6
-sk_plr_egon_narrow3          :                6
-sk_plr_egon_wide1            :               14
-sk_plr_egon_wide2            :               14
-sk_plr_egon_wide3            :               14
-sk_plr_gauss1                :               20
-sk_plr_gauss2                :               20
-sk_plr_gauss3                :               20
-sk_plr_hand_grenade1         :              100
-sk_plr_hand_grenade2         :              100
-sk_plr_hand_grenade3         :              100
-sk_plr_rpg1                  :              100
-sk_plr_rpg2                  :              100
-sk_plr_rpg3                  :              100
-sk_plr_satchel1              :              150
-sk_plr_satchel2              :              150
-sk_plr_satchel3              :              150
-sk_plr_tripmine1             :              150
-sk_plr_tripmine2             :              150
-sk_plr_tripmine3             :              150
-sk_plr_xbow_bolt_client1     :               10
-sk_plr_xbow_bolt_client2     :               10
-sk_plr_xbow_bolt_client3     :               10
-sk_plr_xbow_bolt_monster1    :               50
-sk_plr_xbow_bolt_monster2    :               50
-sk_plr_xbow_bolt_monster3    :               50
-sk_scientist_heal1           :               25
-sk_scientist_heal2           :               25
-sk_scientist_heal3           :               25
-sk_scientist_health1         :               20
-sk_scientist_health2         :               20
-sk_scientist_health3         :               20
-sk_sentry_health1            :               40
-sk_sentry_health2            :               40
-sk_sentry_health3            :               50
-sk_snark_dmg_bite1           :               10
-sk_snark_dmg_bite2           :               10
-sk_snark_dmg_bite3           :               10
-sk_snark_dmg_pop1            :                5
-sk_snark_dmg_pop2            :                5
-sk_snark_dmg_pop3            :                5
-sk_snark_health1             :                2
-sk_snark_health2             :                2
-sk_snark_health3             :                2
-sk_suitcharger1              :               75
-sk_suitcharger2              :               50
-sk_suitcharger3              :               35
-sk_turret_health1            :               50
-sk_turret_health2            :               50
-sk_turret_health3            :               60
-sk_zombie_dmg_both_slash1    :               25
-sk_zombie_dmg_both_slash2    :               40
-sk_zombie_dmg_both_slash3    :               40
-sk_zombie_dmg_one_slash1     :               10
-sk_zombie_dmg_one_slash2     :               20
-sk_zombie_dmg_one_slash3     :               20
-sk_zombie_health1            :               50
-sk_zombie_health2            :               50
-sk_zombie_health3            :              100
-skill                        :                1
-suitvolume                   :             0.25, a
-sv_accelerate                :               10, sv
-sv_aim                       :                0, a, sv
-sv_airaccelerate             :               10, sv
-sv_allow_autoaim             :                1, a, sv
-sv_allow_dlfile              :                1
-sv_allowdownload             :                1
-sv_allowupload               :                1, sv
-sv_auto_precache_sounds_in_models :                0
-sv_bounce                    :                1, sv
-sv_cheats                    :                0, sv
-sv_clienttrace               :              3.5, sv
-sv_contact                   :                 , sv
-sv_delayed_spray_upload      :                0
-sv_downloadurl               :
-sv_echo_unknown_cmd          :                0
-sv_enableoldqueries          :                0
-sv_failuretime               :              0.5
-sv_filetransfercompression   :                1
-sv_filetransfermaxsize       :         10485760
-sv_filterban                 :                1
-sv_floodcount                :               25, sv
-sv_floodtime                 :               30, sv
-sv_force_ent_intersection    :                0
-sv_friction                  :                4, sv
-sv_gravity                   :              800, sv
-sv_instancedbaseline         :                1
-sv_lan                       :                0
-sv_lan_rate                  :          20000.0
-sv_log_onefile               :                0
-sv_log_singleplayer          :                0
-sv_logbans                   :                0
-sv_logblocks                 :                0, sv
-sv_logchat                   :              1.0, sv
-sv_logdamage                 :              1.0, sv
-sv_logrelay                  :                0
-sv_logsecret                 :                0
-sv_maxrate                   :                0, sv
-sv_maxspeed                  :              270, sv
-sv_maxunlag                  :              0.5
-sv_maxupdaterate             :             30.0
-sv_maxvelocity               :             2000
-sv_minrate                   :                0, sv
-sv_minupdaterate             :             10.0
-sv_net_incoming_decompression :                1
-sv_net_incoming_decompression_max_failures :               10
-sv_net_incoming_decompression_max_ratio :             80.0
-sv_net_incoming_decompression_max_size :            65536
-sv_net_incoming_decompression_min_failures :                4
-sv_net_incoming_decompression_min_failuretime :              0.1
-sv_net_incoming_decompression_punish :               -1
-sv_newunit                   :                0
-sv_outofdatetime             :             1800
-sv_password                  :                 , sv
-sv_proxies                   :                1, sv
-sv_rcon_banpenalty           :                0
-sv_rcon_condebug             :                1
-sv_rcon_maxfailures          :               10
-sv_rcon_minfailures          :                5
-sv_rcon_minfailuretime       :               30
-sv_rehlds_allow_large_sprays :                1
-sv_rehlds_attachedentities_playeranimationspeed_fix :                0
-sv_rehlds_force_dlmax        :                0
-sv_rehlds_hull_centering     :                0
-sv_rehlds_local_gametime     :                0
-sv_rehlds_maxclients_from_single_ip :                5
-sv_rehlds_movecmd_clamp_interp :                1
-sv_rehlds_movecmd_max_null_streak :                0
-sv_rehlds_movecmd_max_ticks  :               24
-sv_rehlds_movecmdrate_avg_punish :                5
-sv_rehlds_movecmdrate_burst_punish :                5
-sv_rehlds_movecmdrate_max_avg :             1800
-sv_rehlds_movecmdrate_max_burst :             5500
-sv_rehlds_movecmdtime_max_error :              300
-sv_rehlds_movecmdtime_max_scale :              3.0
-sv_rehlds_movecmdtime_max_warnings :               -1
-sv_rehlds_movecmdtime_min_scale :              0.5
-sv_rehlds_movecmdtime_punish :               -1
-sv_rehlds_movecmdtime_samples :              120
-sv_rehlds_send_mapcycle      :                0
-sv_rehlds_stringcmdrate_avg_punish :                5
-sv_rehlds_stringcmdrate_burst_punish :                5
-sv_rehlds_stringcmdrate_max_avg :              250
-sv_rehlds_stringcmdrate_max_burst :              500
-sv_rehlds_userinfo_transmitted_fields :
-sv_rollangle                 :              0.0
-sv_rollspeed                 :              0.0
-sv_roundrestart              :                0, sv
-sv_send_logos                :                1
-sv_send_resources            :                1
-sv_skycolor_b                :              147
-sv_skycolor_g                :              266
-sv_skycolor_r                :              369
-sv_skyname                   :           staff2
-sv_skyvec_x                  :         0.344827
-sv_skyvec_y                  :         0.853477
-sv_skyvec_z                  :        -0.390731
-sv_spectatormaxspeed         :              500
-sv_stats                     :                1
-sv_stepsize                  :               18, sv
-sv_stopspeed                 :              100, sv
-sv_tags                      :
-sv_timeout                   :               60
-sv_unlag                     :                1
-sv_unlagpush                 :              0.0
-sv_unlagsamples              :                1
-sv_uploadmax                 :              0.5, sv
-sv_use_entity_file           :                0
-sv_usercmd_custom_random_seed :                0
-sv_version                   : 1.1.2.2/Stdio,48,4419, sv
-sv_visiblemaxplayers         :               -1
-sv_voiceenable               :                1, a, sv
-sv_wateraccelerate           :               10, sv
-sv_wateramp                  :                0
-sv_waterfriction             :                1, sv
-sv_wpedit                    :              0.0, sv
-sv_zmax                      :             4984
-sys_ticrate                  :            100.0
-sys_timescale                :              1.0
-syserror_logfile             :    sys_error.log
-violence_ablood              :                1
-violence_agibs               :                1
-violence_hblood              :                1
-violence_hgibs               :                1
-voice_inputfromfile          :                0
-voice_recordtofile           :                0
-voice_serverdebug            :                0
---------------
-463 Total CVars
-CvarList ? for syntax
-
-==> /data/log/script/ahlserver-script.log <==
-Dec 06 01:23:57.302 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 01:23:57.305 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 01:23:57.689 ahlserver: MONITOR: INFO: Checking session: CHECKING
-Dec 06 01:23:57.904 ahlserver: MONITOR: PASS: Checking session: OK
-Dec 06 01:23:59.518 ahlserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
-Dec 06 01:23:59.901 ahlserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Dec 06 01:23:59.904 ahlserver: MONITOR: INFO: Server name: LinuxGSM
-Dec 06 01:23:59.907 ahlserver: MONITOR: INFO: Players: 0/16
-Dec 06 01:23:59.910 ahlserver: MONITOR: INFO: Map: ahl_hydro
-Dec 06 01:23:59.920 ahlserver: MONITOR: INFO: LinuxGSM version: v26.6.0
-Dec 06 01:23:59.922 ahlserver: MONITOR: PASS: core_exit.sh exiting with code: 0
-Dec 06 01:24:17.389 ahlserver: CORE: PASS: Using cached IP as public IP address
-
-==> /data/log/console/ahlserver-console.log <==
-cvarlist
-
-==> /data/log/script/ahlserver-script.log <==
-Dec 06 01:24:18.361 ahlserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/ahlserver-console.log <==
-CVar List
---------------
-bannedcfgfile                :       banned.cfg
-bot_snipe                    :                1
-bot_wp_edit                  :                0
-clientport                   :            27005
-clockwindow                  :              0.5
-console                      :              1.0, a
-coop                         :                0, sv
-deathmatch                   :                1, sv
-decalfrequency               :               30, sv
-developer                    :                0
-displaysoundlist             :                0
-edgefriction                 :                2, sv
-fakelag                      :              0.0
-fakeloss                     :              0.0
-fps_max                      :            100.0, a
-fps_override                 :                0
-host_framerate               :                0
-host_killtime                :              0.0
-host_limitlocal              :                0
-host_profile                 :                0
-host_speeds                  :                0
-HostMap                      :        ahl_hydro
-hostname                     :         LinuxGSM
-hostport                     :            27015
-hpk_maxsize                  :                4, a
-ip                           :          0.0.0.0
-ip_clientport                :                0
-ip_hostport                  :                0
-listipcfgfile                :       listip.cfg
-logsdir                      :             logs
-lservercfgfile               : listenserver.cfg
-mapchangecfgfile             :
-mapcyclefile                 :     mapcycle.txt
-max_queries_sec              :              3.0, sv
-max_queries_sec_global       :               30, sv
-max_queries_window           :               60, sv
-motdfile                     :         motd.txt
-mp_allowmonsters             :                0, sv
-mp_allowpractice             :                1, sv
-mp_allowspectators           :              1.0, sv
-mp_autocrosshair             :                1, sv
-mp_balanceteams              :                1, sv
-mp_bots                      :                0, sv
-mp_chasecam                  :                1, sv
-mp_chattime                  :               10, sv
-mp_consistency               :                1, sv
-mp_defaultteam               :                0
-mp_falldamage                :                0, sv
-mp_flashlight                :                0, sv
-mp_footsteps                 :                1, sv
-mp_forcebalance              :                1, sv
-mp_forcerespawn              :                1, sv
-mp_fraglimit                 :               50, sv
-mp_fragsleft                 :               50, sv
-mp_friendlyfire              :                0, sv
-mp_gametype                  :                5, sv
-mp_lives                     :                1, sv
-mp_logecho                   :                1
-mp_logfile                   :                1, sv
-mp_nogoals                   :                0, sv
-mp_roundtimelimit            :                3, sv
-mp_teamkills                 :                3, sv
-mp_teamlist                  : hgrunt;scientist, sv
-mp_teamoverride              :                1
-mp_teamplay                  :                0, sv
-mp_timeleft                  :             1040, sv
-mp_timelimit                 :               20, sv
-mp_tkbantime                 :                5, sv
-mp_tkdeal                    :                2, sv
-mp_weaponstay                :                0, sv
-multicastport                :            27025
-net_address                  :    0.0.0.0:27015
-net_chokeloop                :                0
-net_drawslider               :                0
-net_graph                    :                0, a
-net_graphpos                 :                1, a
-net_graphwidth               :              150
-net_log                      :                0
-net_scale                    :                5, a
-net_showdrop                 :                0
-net_showpackets              :                0
-pausable                     :                0, sv
-port                         :            27015
-r_cachestudio                :                1
-rcon_password                :    adminVaYJpM9L
-servercfgfile                :    ahlserver.cfg
-sk_12mm_bullet1              :                8
-sk_12mm_bullet2              :               10
-sk_12mm_bullet3              :               10
-sk_9mm_bullet1               :                5
-sk_9mm_bullet2               :                5
-sk_9mm_bullet3               :                8
-sk_9mmAR_bullet1             :                3
-sk_9mmAR_bullet2             :                4
-sk_9mmAR_bullet3             :                5
-sk_agrunt_dmg_punch1         :               10
-sk_agrunt_dmg_punch2         :               20
-sk_agrunt_dmg_punch3         :               20
-sk_agrunt_health1            :               60
-sk_agrunt_health2            :               90
-sk_agrunt_health3            :              120
-sk_apache_health1            :              150
-sk_apache_health2            :              250
-sk_apache_health3            :              400
-sk_barney_health1            :               35
-sk_barney_health2            :               35
-sk_barney_health3            :               35
-sk_battery1                  :               15
-sk_battery2                  :               15
-sk_battery3                  :               10
-sk_bigmomma_dmg_blast1       :              100
-sk_bigmomma_dmg_blast2       :              120
-sk_bigmomma_dmg_blast3       :              160
-sk_bigmomma_dmg_slash1       :               50
-sk_bigmomma_dmg_slash2       :               60
-sk_bigmomma_dmg_slash3       :               70
-sk_bigmomma_health_factor1   :              1.0
-sk_bigmomma_health_factor2   :              1.5
-sk_bigmomma_health_factor3   :                2
-sk_bigmomma_radius_blast1    :              250
-sk_bigmomma_radius_blast2    :              250
-sk_bigmomma_radius_blast3    :              275
-sk_bullsquid_dmg_bite1       :               15
-sk_bullsquid_dmg_bite2       :               25
-sk_bullsquid_dmg_bite3       :               25
-sk_bullsquid_dmg_spit1       :               10
-sk_bullsquid_dmg_spit2       :               10
-sk_bullsquid_dmg_spit3       :               15
-sk_bullsquid_dmg_whip1       :               25
-sk_bullsquid_dmg_whip2       :               35
-sk_bullsquid_dmg_whip3       :               35
-sk_bullsquid_health1         :               40
-sk_bullsquid_health2         :               40
-sk_bullsquid_health3         :              120
-sk_controller_dmgball1       :                3
-sk_controller_dmgball2       :                4
-sk_controller_dmgball3       :                5
-sk_controller_dmgzap1        :               15
-sk_controller_dmgzap2        :               25
-sk_controller_dmgzap3        :               35
-sk_controller_health1        :               60
-sk_controller_health2        :               60
-sk_controller_health3        :              100
-sk_controller_speedball1     :              650
-sk_controller_speedball2     :              800
-sk_controller_speedball3     :             1000
-sk_gargantua_dmg_fire1       :                3
-sk_gargantua_dmg_fire2       :                5
-sk_gargantua_dmg_fire3       :                5
-sk_gargantua_dmg_slash1      :               10
-sk_gargantua_dmg_slash2      :               30
-sk_gargantua_dmg_slash3      :               30
-sk_gargantua_dmg_stomp1      :               50
-sk_gargantua_dmg_stomp2      :              100
-sk_gargantua_dmg_stomp3      :              100
-sk_gargantua_health1         :              800
-sk_gargantua_health2         :              800
-sk_gargantua_health3         :             1000
-sk_hassassin_health1         :               30
-sk_hassassin_health2         :               50
-sk_hassassin_health3         :               50
-sk_headcrab_dmg_bite1        :                5
-sk_headcrab_dmg_bite2        :               10
-sk_headcrab_dmg_bite3        :               10
-sk_headcrab_health1          :               10
-sk_headcrab_health2          :               10
-sk_headcrab_health3          :               20
-sk_healthcharger1            :               50
-sk_healthcharger2            :               40
-sk_healthcharger3            :               25
-sk_healthkit1                :               15
-sk_healthkit2                :               15
-sk_healthkit3                :               10
-sk_hgrunt_gspeed1            :              400
-sk_hgrunt_gspeed2            :              600
-sk_hgrunt_gspeed3            :              800
-sk_hgrunt_health1            :               50
-sk_hgrunt_health2            :               50
-sk_hgrunt_health3            :               80
-sk_hgrunt_kick1              :                5
-sk_hgrunt_kick2              :               10
-sk_hgrunt_kick3              :               10
-sk_hgrunt_pellets1           :                3
-sk_hgrunt_pellets2           :                5
-sk_hgrunt_pellets3           :                6
-sk_hornet_dmg1               :                4
-sk_hornet_dmg2               :                5
-sk_hornet_dmg3               :                8
-sk_houndeye_dmg_blast1       :               10
-sk_houndeye_dmg_blast2       :               15
-sk_houndeye_dmg_blast3       :               15
-sk_houndeye_health1          :               20
-sk_houndeye_health2          :               20
-sk_houndeye_health3          :               30
-sk_ichthyosaur_health1       :              200
-sk_ichthyosaur_health2       :              200
-sk_ichthyosaur_health3       :              400
-sk_ichthyosaur_shake1        :               20
-sk_ichthyosaur_shake2        :               35
-sk_ichthyosaur_shake3        :               50
-sk_islave_dmg_claw1          :                8
-sk_islave_dmg_claw2          :               10
-sk_islave_dmg_claw3          :               10
-sk_islave_dmg_clawrake1      :               25
-sk_islave_dmg_clawrake2      :               25
-sk_islave_dmg_clawrake3      :               25
-sk_islave_dmg_zap1           :               10
-sk_islave_dmg_zap2           :               10
-sk_islave_dmg_zap3           :               15
-sk_islave_health1            :               30
-sk_islave_health2            :               30
-sk_islave_health3            :               60
-sk_leech_dmg_bite1           :                2
-sk_leech_dmg_bite2           :                2
-sk_leech_dmg_bite3           :                2
-sk_leech_health1             :                2
-sk_leech_health2             :                2
-sk_leech_health3             :                2
-sk_miniturret_health1        :               40
-sk_miniturret_health2        :               40
-sk_miniturret_health3        :               50
-sk_monster_arm1              :                1
-sk_monster_arm2              :                1
-sk_monster_arm3              :                1
-sk_monster_chest1            :                1
-sk_monster_chest2            :                1
-sk_monster_chest3            :                1
-sk_monster_head1             :                3
-sk_monster_head2             :                3
-sk_monster_head3             :                3
-sk_monster_leg1              :                1
-sk_monster_leg2              :                1
-sk_monster_leg3              :                1
-sk_monster_stomach1          :                1
-sk_monster_stomach2          :                1
-sk_monster_stomach3          :                1
-sk_nihilanth_health1         :              800
-sk_nihilanth_health2         :              800
-sk_nihilanth_health3         :             1000
-sk_nihilanth_zap1            :               30
-sk_nihilanth_zap2            :               30
-sk_nihilanth_zap3            :               50
-sk_player_arm1               :                1
-sk_player_arm2               :                1
-sk_player_arm3               :                1
-sk_player_chest1             :                1
-sk_player_chest2             :                1
-sk_player_chest3             :                1
-sk_player_head1              :                3
-sk_player_head2              :                3
-sk_player_head3              :                3
-sk_player_leg1               :                1
-sk_player_leg2               :                1
-sk_player_leg3               :                1
-sk_player_stomach1           :                1
-sk_player_stomach2           :                1
-sk_player_stomach3           :                1
-sk_plr_357_bullet1           :               40
-sk_plr_357_bullet2           :               40
-sk_plr_357_bullet3           :               40
-sk_plr_9mm_bullet1           :                8
-sk_plr_9mm_bullet2           :                8
-sk_plr_9mm_bullet3           :                8
-sk_plr_9mmAR_bullet1         :                5
-sk_plr_9mmAR_bullet2         :                5
-sk_plr_9mmAR_bullet3         :                5
-sk_plr_9mmAR_grenade1        :              100
-sk_plr_9mmAR_grenade2        :              100
-sk_plr_9mmAR_grenade3        :              100
-sk_plr_buckshot1             :                5
-sk_plr_buckshot2             :                5
-sk_plr_buckshot3             :                5
-sk_plr_crowbar1              :               10
-sk_plr_crowbar2              :               10
-sk_plr_crowbar3              :               10
-sk_plr_egon_narrow1          :                6
-sk_plr_egon_narrow2          :                6
-sk_plr_egon_narrow3          :                6
-sk_plr_egon_wide1            :               14
-sk_plr_egon_wide2            :               14
-sk_plr_egon_wide3            :               14
-sk_plr_gauss1                :               20
-sk_plr_gauss2                :               20
-sk_plr_gauss3                :               20
-sk_plr_hand_grenade1         :              100
-sk_plr_hand_grenade2         :              100
-sk_plr_hand_grenade3         :              100
-sk_plr_rpg1                  :              100
-sk_plr_rpg2                  :              100
-sk_plr_rpg3                  :              100
-sk_plr_satchel1              :              150
-sk_plr_satchel2              :              150
-sk_plr_satchel3              :              150
-sk_plr_tripmine1             :              150
-sk_plr_tripmine2             :              150
-sk_plr_tripmine3             :              150
-sk_plr_xbow_bolt_client1     :               10
-sk_plr_xbow_bolt_client2     :               10
-sk_plr_xbow_bolt_client3     :               10
-sk_plr_xbow_bolt_monster1    :               50
-sk_plr_xbow_bolt_monster2    :               50
-sk_plr_xbow_bolt_monster3    :               50
-sk_scientist_heal1           :               25
-sk_scientist_heal2           :               25
-sk_scientist_heal3           :               25
-sk_scientist_health1         :               20
-sk_scientist_health2         :               20
-sk_scientist_health3         :               20
-sk_sentry_health1            :               40
-sk_sentry_health2            :               40
-sk_sentry_health3            :               50
-sk_snark_dmg_bite1           :               10
-sk_snark_dmg_bite2           :               10
-sk_snark_dmg_bite3           :               10
-sk_snark_dmg_pop1            :                5
-sk_snark_dmg_pop2            :                5
-sk_snark_dmg_pop3            :                5
-sk_snark_health1             :                2
-sk_snark_health2             :                2
-sk_snark_health3             :                2
-sk_suitcharger1              :               75
-sk_suitcharger2              :               50
-sk_suitcharger3              :               35
-sk_turret_health1            :               50
-sk_turret_health2            :               50
-sk_turret_health3            :               60
-sk_zombie_dmg_both_slash1    :               25
-sk_zombie_dmg_both_slash2    :               40
-sk_zombie_dmg_both_slash3    :               40
-sk_zombie_dmg_one_slash1     :               10
-sk_zombie_dmg_one_slash2     :               20
-sk_zombie_dmg_one_slash3     :               20
-sk_zombie_health1            :               50
-sk_zombie_health2            :               50
-sk_zombie_health3            :              100
-skill                        :                1
-suitvolume                   :             0.25, a
-sv_accelerate                :               10, sv
-sv_aim                       :                0, a, sv
-sv_airaccelerate             :               10, sv
-sv_allow_autoaim             :                1, a, sv
-sv_allow_dlfile              :                1
-sv_allowdownload             :                1
-sv_allowupload               :                1, sv
-sv_auto_precache_sounds_in_models :                0
-sv_bounce                    :                1, sv
-sv_cheats                    :                0, sv
-sv_clienttrace               :              3.5, sv
-sv_contact                   :                 , sv
-sv_delayed_spray_upload      :                0
-sv_downloadurl               :
-sv_echo_unknown_cmd          :                0
-sv_enableoldqueries          :                0
-sv_failuretime               :              0.5
-sv_filetransfercompression   :                1
-sv_filetransfermaxsize       :         10485760
-sv_filterban                 :                1
-sv_floodcount                :               25, sv
-sv_floodtime                 :               30, sv
-sv_force_ent_intersection    :                0
-sv_friction                  :                4, sv
-sv_gravity                   :              800, sv
-sv_instancedbaseline         :                1
-sv_lan                       :                0
-sv_lan_rate                  :          20000.0
-sv_log_onefile               :                0
-sv_log_singleplayer          :                0
-sv_logbans                   :                0
-sv_logblocks                 :                0, sv
-sv_logchat                   :              1.0, sv
-sv_logdamage                 :              1.0, sv
-sv_logrelay                  :                0
-sv_logsecret                 :                0
-sv_maxrate                   :                0, sv
-sv_maxspeed                  :              270, sv
-sv_maxunlag                  :              0.5
-sv_maxupdaterate             :             30.0
-sv_maxvelocity               :             2000
-sv_minrate                   :                0, sv
-sv_minupdaterate             :             10.0
-sv_net_incoming_decompression :                1
-sv_net_incoming_decompression_max_failures :               10
-sv_net_incoming_decompression_max_ratio :             80.0
-sv_net_incoming_decompression_max_size :            65536
-sv_net_incoming_decompression_min_failures :                4
-sv_net_incoming_decompression_min_failuretime :              0.1
-sv_net_incoming_decompression_punish :               -1
-sv_newunit                   :                0
-sv_outofdatetime             :             1800
-sv_password                  :                 , sv
-sv_proxies                   :                1, sv
-sv_rcon_banpenalty           :                0
-sv_rcon_condebug             :                1
-sv_rcon_maxfailures          :               10
-sv_rcon_minfailures          :                5
-sv_rcon_minfailuretime       :               30
-sv_rehlds_allow_large_sprays :                1
-sv_rehlds_attachedentities_playeranimationspeed_fix :                0
-sv_rehlds_force_dlmax        :                0
-sv_rehlds_hull_centering     :                0
-sv_rehlds_local_gametime     :                0
-sv_rehlds_maxclients_from_single_ip :                5
-sv_rehlds_movecmd_clamp_interp :                1
-sv_rehlds_movecmd_max_null_streak :                0
-sv_rehlds_movecmd_max_ticks  :               24
-sv_rehlds_movecmdrate_avg_punish :                5
-sv_rehlds_movecmdrate_burst_punish :                5
-sv_rehlds_movecmdrate_max_avg :             1800
-sv_rehlds_movecmdrate_max_burst :             5500
-sv_rehlds_movecmdtime_max_error :              300
-sv_rehlds_movecmdtime_max_scale :              3.0
-sv_rehlds_movecmdtime_max_warnings :               -1
-sv_rehlds_movecmdtime_min_scale :              0.5
-sv_rehlds_movecmdtime_punish :               -1
-sv_rehlds_movecmdtime_samples :              120
-sv_rehlds_send_mapcycle      :                0
-sv_rehlds_stringcmdrate_avg_punish :                5
-sv_rehlds_stringcmdrate_burst_punish :                5
-sv_rehlds_stringcmdrate_max_avg :              250
-sv_rehlds_stringcmdrate_max_burst :              500
-sv_rehlds_userinfo_transmitted_fields :
-sv_rollangle                 :              0.0
-sv_rollspeed                 :              0.0
-sv_roundrestart              :                0, sv
-sv_send_logos                :                1
-sv_send_resources            :                1
-sv_skycolor_b                :              147
-sv_skycolor_g                :              266
-sv_skycolor_r                :              369
-sv_skyname                   :           staff2
-sv_skyvec_x                  :         0.344827
-sv_skyvec_y                  :         0.853477
-sv_skyvec_z                  :        -0.390731
-sv_spectatormaxspeed         :              500
-sv_stats                     :                1
-sv_stepsize                  :               18, sv
-sv_stopspeed                 :              100, sv
-sv_tags                      :
-sv_timeout                   :               60
-sv_unlag                     :                1
-sv_unlagpush                 :              0.0
-sv_unlagsamples              :                1
-sv_uploadmax                 :              0.5, sv
-sv_use_entity_file           :                0
-sv_usercmd_custom_random_seed :                0
-sv_version                   : 1.1.2.2/Stdio,48,4419, sv
-sv_visiblemaxplayers         :               -1
-sv_voiceenable               :                1, a, sv
-sv_wateraccelerate           :               10, sv
-sv_wateramp                  :                0
-sv_waterfriction             :                1, sv
-sv_wpedit                    :              0.0, sv
-sv_zmax                      :             4984
-sys_ticrate                  :            100.0
-sys_timescale                :              1.0
-syserror_logfile             :    sys_error.log
-violence_ablood              :                1
-violence_agibs               :                1
-violence_hblood              :                1
-violence_hgibs               :                1
-voice_inputfromfile          :                0
-voice_recordtofile           :                0
-voice_serverdebug            :                0
---------------
-463 Total CVars
-CvarList ? for syntax
-
-==> /data/log/script/ahlserver-script.log <==
-Dec 06 01:24:18.371 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 01:24:18.374 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 01:24:38.458 ahlserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 05:37:04.839 ahlserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 05:37:04.852 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 05:37:04.855 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 05:37:24.961 ahlserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 05:37:25.616 ahlserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/ahlserver-console.log <==
 cvarlist
@@ -1515,7 +543,7 @@ mp_teamkills                 :                3, sv
 mp_teamlist                  : hgrunt;scientist, sv
 mp_teamoverride              :                1
 mp_teamplay                  :                0, sv
-mp_timeleft                  :             1019, sv
+mp_timeleft                  :             1064, sv
 mp_timelimit                 :               20, sv
 mp_tkbantime                 :                5, sv
 mp_tkdeal                    :                2, sv
@@ -1534,7 +562,7 @@ net_showpackets              :                0
 pausable                     :                0, sv
 port                         :            27015
 r_cachestudio                :                1
-rcon_password                :    adminVaYJpM9L
+rcon_password                :    adminxPe6MktX
 servercfgfile                :    ahlserver.cfg
 sk_12mm_bullet1              :                8
 sk_12mm_bullet2              :               10
@@ -1918,17 +946,989 @@ voice_serverdebug            :                0
 CvarList ? for syntax
 
 ==> /data/log/script/ahlserver-script.log <==
-Dec 06 01:24:39.430 ahlserver: SEND: PASS: Command "cvarlist" sent to console
-Dec 06 01:24:39.440 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 01:24:39.443 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 01:24:59.527 ahlserver: CORE: PASS: Using cached IP as public IP address
-Dec 06 01:24:59.988 ahlserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 05:37:26.375 ahlserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 05:37:26.500 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 05:37:26.537 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 05:37:26.467 ahlserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 05:37:28.307 ahlserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 05:37:29.934 ahlserver: MONITOR: INFO: Checking session: CHECKING
+Dec 06 05:37:30.153 ahlserver: MONITOR: PASS: Checking session: OK
+Dec 06 05:37:31.768 ahlserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 06 05:37:32.207 ahlserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 06 05:37:32.211 ahlserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 06 05:37:32.215 ahlserver: MONITOR: INFO: Players: 0/16
+Dec 06 05:37:32.218 ahlserver: MONITOR: INFO: Map: ahl_hydro
+Dec 06 05:37:32.230 ahlserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 06 05:37:32.234 ahlserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 06 05:37:46.160 ahlserver: CORE: PASS: Using cached IP as public IP address
+
+==> /data/log/console/ahlserver-console.log <==
+cvarlist
+CVar List
+--------------
+bannedcfgfile                :       banned.cfg
+bot_snipe                    :                1
+bot_wp_edit                  :                0
+clientport                   :            27005
+clockwindow                  :              0.5
+console                      :              1.0, a
+coop                         :                0, sv
+deathmatch                   :                1, sv
+decalfrequency               :               30, sv
+developer                    :                0
+displaysoundlist             :                0
+edgefriction                 :                2, sv
+fakelag                      :              0.0
+fakeloss                     :              0.0
+fps_max                      :            100.0, a
+fps_override                 :                0
+host_framerate               :                0
+host_killtime                :              0.0
+host_limitlocal              :                0
+host_profile                 :                0
+host_speeds                  :                0
+HostMap                      :        ahl_hydro
+hostname                     :         LinuxGSM
+hostport                     :            27015
+hpk_maxsize                  :                4, a
+ip                           :          0.0.0.0
+ip_clientport                :                0
+ip_hostport                  :                0
+listipcfgfile                :       listip.cfg
+logsdir                      :             logs
+lservercfgfile               : listenserver.cfg
+mapchangecfgfile             :
+mapcyclefile                 :     mapcycle.txt
+max_queries_sec              :              3.0, sv
+max_queries_sec_global       :               30, sv
+max_queries_window           :               60, sv
+motdfile                     :         motd.txt
+mp_allowmonsters             :                0, sv
+mp_allowpractice             :                1, sv
+mp_allowspectators           :              1.0, sv
+mp_autocrosshair             :                1, sv
+mp_balanceteams              :                1, sv
+mp_bots                      :                0, sv
+mp_chasecam                  :                1, sv
+mp_chattime                  :               10, sv
+mp_consistency               :                1, sv
+mp_defaultteam               :                0
+mp_falldamage                :                0, sv
+mp_flashlight                :                0, sv
+mp_footsteps                 :                1, sv
+mp_forcebalance              :                1, sv
+mp_forcerespawn              :                1, sv
+mp_fraglimit                 :               50, sv
+mp_fragsleft                 :               50, sv
+mp_friendlyfire              :                0, sv
+mp_gametype                  :                5, sv
+mp_lives                     :                1, sv
+mp_logecho                   :                1
+mp_logfile                   :                1, sv
+mp_nogoals                   :                0, sv
+mp_roundtimelimit            :                3, sv
+mp_teamkills                 :                3, sv
+mp_teamlist                  : hgrunt;scientist, sv
+mp_teamoverride              :                1
+mp_teamplay                  :                0, sv
+mp_timeleft                  :             1042, sv
+mp_timelimit                 :               20, sv
+mp_tkbantime                 :                5, sv
+mp_tkdeal                    :                2, sv
+mp_weaponstay                :                0, sv
+multicastport                :            27025
+net_address                  :    0.0.0.0:27015
+net_chokeloop                :                0
+net_drawslider               :                0
+net_graph                    :                0, a
+net_graphpos                 :                1, a
+net_graphwidth               :              150
+net_log                      :                0
+net_scale                    :                5, a
+net_showdrop                 :                0
+net_showpackets              :                0
+pausable                     :                0, sv
+port                         :            27015
+r_cachestudio                :                1
+rcon_password                :    adminxPe6MktX
+servercfgfile                :    ahlserver.cfg
+sk_12mm_bullet1              :                8
+sk_12mm_bullet2              :               10
+sk_12mm_bullet3              :               10
+sk_9mm_bullet1               :                5
+sk_9mm_bullet2               :                5
+sk_9mm_bullet3               :                8
+sk_9mmAR_bullet1             :                3
+sk_9mmAR_bullet2             :                4
+sk_9mmAR_bullet3             :                5
+sk_agrunt_dmg_punch1         :               10
+sk_agrunt_dmg_punch2         :               20
+sk_agrunt_dmg_punch3         :               20
+sk_agrunt_health1            :               60
+sk_agrunt_health2            :               90
+sk_agrunt_health3            :              120
+sk_apache_health1            :              150
+sk_apache_health2            :              250
+sk_apache_health3            :              400
+sk_barney_health1            :               35
+sk_barney_health2            :               35
+sk_barney_health3            :               35
+sk_battery1                  :               15
+sk_battery2                  :               15
+sk_battery3                  :               10
+sk_bigmomma_dmg_blast1       :              100
+sk_bigmomma_dmg_blast2       :              120
+sk_bigmomma_dmg_blast3       :              160
+sk_bigmomma_dmg_slash1       :               50
+sk_bigmomma_dmg_slash2       :               60
+sk_bigmomma_dmg_slash3       :               70
+sk_bigmomma_health_factor1   :              1.0
+sk_bigmomma_health_factor2   :              1.5
+sk_bigmomma_health_factor3   :                2
+sk_bigmomma_radius_blast1    :              250
+sk_bigmomma_radius_blast2    :              250
+sk_bigmomma_radius_blast3    :              275
+sk_bullsquid_dmg_bite1       :               15
+sk_bullsquid_dmg_bite2       :               25
+sk_bullsquid_dmg_bite3       :               25
+sk_bullsquid_dmg_spit1       :               10
+sk_bullsquid_dmg_spit2       :               10
+sk_bullsquid_dmg_spit3       :               15
+sk_bullsquid_dmg_whip1       :               25
+sk_bullsquid_dmg_whip2       :               35
+sk_bullsquid_dmg_whip3       :               35
+sk_bullsquid_health1         :               40
+sk_bullsquid_health2         :               40
+sk_bullsquid_health3         :              120
+sk_controller_dmgball1       :                3
+sk_controller_dmgball2       :                4
+sk_controller_dmgball3       :                5
+sk_controller_dmgzap1        :               15
+sk_controller_dmgzap2        :               25
+sk_controller_dmgzap3        :               35
+sk_controller_health1        :               60
+sk_controller_health2        :               60
+sk_controller_health3        :              100
+sk_controller_speedball1     :              650
+sk_controller_speedball2     :              800
+sk_controller_speedball3     :             1000
+sk_gargantua_dmg_fire1       :                3
+sk_gargantua_dmg_fire2       :                5
+sk_gargantua_dmg_fire3       :                5
+sk_gargantua_dmg_slash1      :               10
+sk_gargantua_dmg_slash2      :               30
+sk_gargantua_dmg_slash3      :               30
+sk_gargantua_dmg_stomp1      :               50
+sk_gargantua_dmg_stomp2      :              100
+sk_gargantua_dmg_stomp3      :              100
+sk_gargantua_health1         :              800
+sk_gargantua_health2         :              800
+sk_gargantua_health3         :             1000
+sk_hassassin_health1         :               30
+sk_hassassin_health2         :               50
+sk_hassassin_health3         :               50
+sk_headcrab_dmg_bite1        :                5
+sk_headcrab_dmg_bite2        :               10
+sk_headcrab_dmg_bite3        :               10
+sk_headcrab_health1          :               10
+sk_headcrab_health2          :               10
+sk_headcrab_health3          :               20
+sk_healthcharger1            :               50
+sk_healthcharger2            :               40
+sk_healthcharger3            :               25
+sk_healthkit1                :               15
+sk_healthkit2                :               15
+sk_healthkit3                :               10
+sk_hgrunt_gspeed1            :              400
+sk_hgrunt_gspeed2            :              600
+sk_hgrunt_gspeed3            :              800
+sk_hgrunt_health1            :               50
+sk_hgrunt_health2            :               50
+sk_hgrunt_health3            :               80
+sk_hgrunt_kick1              :                5
+sk_hgrunt_kick2              :               10
+sk_hgrunt_kick3              :               10
+sk_hgrunt_pellets1           :                3
+sk_hgrunt_pellets2           :                5
+sk_hgrunt_pellets3           :                6
+sk_hornet_dmg1               :                4
+sk_hornet_dmg2               :                5
+sk_hornet_dmg3               :                8
+sk_houndeye_dmg_blast1       :               10
+sk_houndeye_dmg_blast2       :               15
+sk_houndeye_dmg_blast3       :               15
+sk_houndeye_health1          :               20
+sk_houndeye_health2          :               20
+sk_houndeye_health3          :               30
+sk_ichthyosaur_health1       :              200
+sk_ichthyosaur_health2       :              200
+sk_ichthyosaur_health3       :              400
+sk_ichthyosaur_shake1        :               20
+sk_ichthyosaur_shake2        :               35
+sk_ichthyosaur_shake3        :               50
+sk_islave_dmg_claw1          :                8
+sk_islave_dmg_claw2          :               10
+sk_islave_dmg_claw3          :               10
+sk_islave_dmg_clawrake1      :               25
+sk_islave_dmg_clawrake2      :               25
+sk_islave_dmg_clawrake3      :               25
+sk_islave_dmg_zap1           :               10
+sk_islave_dmg_zap2           :               10
+sk_islave_dmg_zap3           :               15
+sk_islave_health1            :               30
+sk_islave_health2            :               30
+sk_islave_health3            :               60
+sk_leech_dmg_bite1           :                2
+sk_leech_dmg_bite2           :                2
+sk_leech_dmg_bite3           :                2
+sk_leech_health1             :                2
+sk_leech_health2             :                2
+sk_leech_health3             :                2
+sk_miniturret_health1        :               40
+sk_miniturret_health2        :               40
+sk_miniturret_health3        :               50
+sk_monster_arm1              :                1
+sk_monster_arm2              :                1
+sk_monster_arm3              :                1
+sk_monster_chest1            :                1
+sk_monster_chest2            :                1
+sk_monster_chest3            :                1
+sk_monster_head1             :                3
+sk_monster_head2             :                3
+sk_monster_head3             :                3
+sk_monster_leg1              :                1
+sk_monster_leg2              :                1
+sk_monster_leg3              :                1
+sk_monster_stomach1          :                1
+sk_monster_stomach2          :                1
+sk_monster_stomach3          :                1
+sk_nihilanth_health1         :              800
+sk_nihilanth_health2         :              800
+sk_nihilanth_health3         :             1000
+sk_nihilanth_zap1            :               30
+sk_nihilanth_zap2            :               30
+sk_nihilanth_zap3            :               50
+sk_player_arm1               :                1
+sk_player_arm2               :                1
+sk_player_arm3               :                1
+sk_player_chest1             :                1
+sk_player_chest2             :                1
+sk_player_chest3             :                1
+sk_player_head1              :                3
+sk_player_head2              :                3
+sk_player_head3              :                3
+sk_player_leg1               :                1
+sk_player_leg2               :                1
+sk_player_leg3               :                1
+sk_player_stomach1           :                1
+sk_player_stomach2           :                1
+sk_player_stomach3           :                1
+sk_plr_357_bullet1           :               40
+sk_plr_357_bullet2           :               40
+sk_plr_357_bullet3           :               40
+sk_plr_9mm_bullet1           :                8
+sk_plr_9mm_bullet2           :                8
+sk_plr_9mm_bullet3           :                8
+sk_plr_9mmAR_bullet1         :                5
+sk_plr_9mmAR_bullet2         :                5
+sk_plr_9mmAR_bullet3         :                5
+sk_plr_9mmAR_grenade1        :              100
+sk_plr_9mmAR_grenade2        :              100
+sk_plr_9mmAR_grenade3        :              100
+sk_plr_buckshot1             :                5
+sk_plr_buckshot2             :                5
+sk_plr_buckshot3             :                5
+sk_plr_crowbar1              :               10
+sk_plr_crowbar2              :               10
+sk_plr_crowbar3              :               10
+sk_plr_egon_narrow1          :                6
+sk_plr_egon_narrow2          :                6
+sk_plr_egon_narrow3          :                6
+sk_plr_egon_wide1            :               14
+sk_plr_egon_wide2            :               14
+sk_plr_egon_wide3            :               14
+sk_plr_gauss1                :               20
+sk_plr_gauss2                :               20
+sk_plr_gauss3                :               20
+sk_plr_hand_grenade1         :              100
+sk_plr_hand_grenade2         :              100
+sk_plr_hand_grenade3         :              100
+sk_plr_rpg1                  :              100
+sk_plr_rpg2                  :              100
+sk_plr_rpg3                  :              100
+sk_plr_satchel1              :              150
+sk_plr_satchel2              :              150
+sk_plr_satchel3              :              150
+sk_plr_tripmine1             :              150
+sk_plr_tripmine2             :              150
+sk_plr_tripmine3             :              150
+sk_plr_xbow_bolt_client1     :               10
+sk_plr_xbow_bolt_client2     :               10
+sk_plr_xbow_bolt_client3     :               10
+sk_plr_xbow_bolt_monster1    :               50
+sk_plr_xbow_bolt_monster2    :               50
+sk_plr_xbow_bolt_monster3    :               50
+sk_scientist_heal1           :               25
+sk_scientist_heal2           :               25
+sk_scientist_heal3           :               25
+sk_scientist_health1         :               20
+sk_scientist_health2         :               20
+sk_scientist_health3         :               20
+sk_sentry_health1            :               40
+sk_sentry_health2            :               40
+sk_sentry_health3            :               50
+sk_snark_dmg_bite1           :               10
+sk_snark_dmg_bite2           :               10
+sk_snark_dmg_bite3           :               10
+sk_snark_dmg_pop1            :                5
+sk_snark_dmg_pop2            :                5
+sk_snark_dmg_pop3            :                5
+sk_snark_health1             :                2
+sk_snark_health2             :                2
+sk_snark_health3             :                2
+sk_suitcharger1              :               75
+sk_suitcharger2              :               50
+sk_suitcharger3              :               35
+sk_turret_health1            :               50
+sk_turret_health2            :               50
+sk_turret_health3            :               60
+sk_zombie_dmg_both_slash1    :               25
+sk_zombie_dmg_both_slash2    :               40
+sk_zombie_dmg_both_slash3    :               40
+sk_zombie_dmg_one_slash1     :               10
+sk_zombie_dmg_one_slash2     :               20
+sk_zombie_dmg_one_slash3     :               20
+sk_zombie_health1            :               50
+sk_zombie_health2            :               50
+sk_zombie_health3            :              100
+skill                        :                1
+suitvolume                   :             0.25, a
+sv_accelerate                :               10, sv
+sv_aim                       :                0, a, sv
+sv_airaccelerate             :               10, sv
+sv_allow_autoaim             :                1, a, sv
+sv_allow_dlfile              :                1
+sv_allowdownload             :                1
+sv_allowupload               :                1, sv
+sv_auto_precache_sounds_in_models :                0
+sv_bounce                    :                1, sv
+sv_cheats                    :                0, sv
+sv_clienttrace               :              3.5, sv
+sv_contact                   :                 , sv
+sv_delayed_spray_upload      :                0
+sv_downloadurl               :
+sv_echo_unknown_cmd          :                0
+sv_enableoldqueries          :                0
+sv_failuretime               :              0.5
+sv_filetransfercompression   :                1
+sv_filetransfermaxsize       :         10485760
+sv_filterban                 :                1
+sv_floodcount                :               25, sv
+sv_floodtime                 :               30, sv
+sv_force_ent_intersection    :                0
+sv_friction                  :                4, sv
+sv_gravity                   :              800, sv
+sv_instancedbaseline         :                1
+sv_lan                       :                0
+sv_lan_rate                  :          20000.0
+sv_log_onefile               :                0
+sv_log_singleplayer          :                0
+sv_logbans                   :                0
+sv_logblocks                 :                0, sv
+sv_logchat                   :              1.0, sv
+sv_logdamage                 :              1.0, sv
+sv_logrelay                  :                0
+sv_logsecret                 :                0
+sv_maxrate                   :                0, sv
+sv_maxspeed                  :              270, sv
+sv_maxunlag                  :              0.5
+sv_maxupdaterate             :             30.0
+sv_maxvelocity               :             2000
+sv_minrate                   :                0, sv
+sv_minupdaterate             :             10.0
+sv_net_incoming_decompression :                1
+sv_net_incoming_decompression_max_failures :               10
+
+==> /data/log/script/ahlserver-script.log <==
+Dec 06 05:37:47.234 ahlserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/ahlserver-console.log <==
+sv_net_incoming_decompression_max_ratio :             80.0
+sv_net_incoming_decompression_max_size :            65536
+sv_net_incoming_decompression_min_failures :                4
+sv_net_incoming_decompression_min_failuretime :              0.1
+sv_net_incoming_decompression_punish :               -1
+sv_newunit                   :                0
+sv_outofdatetime             :             1800
+sv_password                  :                 , sv
+sv_proxies                   :                1, sv
+sv_rcon_banpenalty           :                0
+sv_rcon_condebug             :                1
+sv_rcon_maxfailures          :               10
+sv_rcon_minfailures          :                5
+sv_rcon_minfailuretime       :               30
+sv_rehlds_allow_large_sprays :                1
+sv_rehlds_attachedentities_playeranimationspeed_fix :                0
+sv_rehlds_force_dlmax        :                0
+sv_rehlds_hull_centering     :                0
+sv_rehlds_local_gametime     :                0
+sv_rehlds_maxclients_from_single_ip :                5
+sv_rehlds_movecmd_clamp_interp :                1
+sv_rehlds_movecmd_max_null_streak :                0
+sv_rehlds_movecmd_max_ticks  :               24
+sv_rehlds_movecmdrate_avg_punish :                5
+sv_rehlds_movecmdrate_burst_punish :                5
+sv_rehlds_movecmdrate_max_avg :             1800
+sv_rehlds_movecmdrate_max_burst :             5500
+sv_rehlds_movecmdtime_max_error :              300
+sv_rehlds_movecmdtime_max_scale :              3.0
+sv_rehlds_movecmdtime_max_warnings :               -1
+sv_rehlds_movecmdtime_min_scale :              0.5
+sv_rehlds_movecmdtime_punish :               -1
+sv_rehlds_movecmdtime_samples :              120
+sv_rehlds_send_mapcycle      :                0
+sv_rehlds_stringcmdrate_avg_punish :                5
+sv_rehlds_stringcmdrate_burst_punish :                5
+sv_rehlds_stringcmdrate_max_avg :              250
+sv_rehlds_stringcmdrate_max_burst :              500
+sv_rehlds_userinfo_transmitted_fields :
+sv_rollangle                 :              0.0
+sv_rollspeed                 :              0.0
+sv_roundrestart              :                0, sv
+sv_send_logos                :                1
+sv_send_resources            :                1
+sv_skycolor_b                :              147
+sv_skycolor_g                :              266
+sv_skycolor_r                :              369
+sv_skyname                   :           staff2
+sv_skyvec_x                  :         0.344827
+sv_skyvec_y                  :         0.853477
+sv_skyvec_z                  :        -0.390731
+sv_spectatormaxspeed         :              500
+sv_stats                     :                1
+sv_stepsize                  :               18, sv
+sv_stopspeed                 :              100, sv
+sv_tags                      :
+sv_timeout                   :               60
+sv_unlag                     :                1
+sv_unlagpush                 :              0.0
+sv_unlagsamples              :                1
+sv_uploadmax                 :              0.5, sv
+sv_use_entity_file           :                0
+sv_usercmd_custom_random_seed :                0
+sv_version                   : 1.1.2.2/Stdio,48,4419, sv
+sv_visiblemaxplayers         :               -1
+sv_voiceenable               :                1, a, sv
+sv_wateraccelerate           :               10, sv
+sv_wateramp                  :                0
+sv_waterfriction             :                1, sv
+sv_wpedit                    :              0.0, sv
+sv_zmax                      :             4984
+sys_ticrate                  :            100.0
+sys_timescale                :              1.0
+syserror_logfile             :    sys_error.log
+violence_ablood              :                1
+violence_agibs               :                1
+violence_hblood              :                1
+violence_hgibs               :                1
+voice_inputfromfile          :                0
+voice_recordtofile           :                0
+voice_serverdebug            :                0
+--------------
+463 Total CVars
+CvarList ? for syntax
+
+==> /data/log/script/ahlserver-script.log <==
+Dec 06 05:37:47.248 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 05:37:47.252 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 05:38:07.355 ahlserver: CORE: PASS: Using cached IP as public IP address
+
+==> /data/log/console/ahlserver-console.log <==
+cvarlist
+CVar List
+--------------
+bannedcfgfile                :       banned.cfg
+bot_snipe                    :                1
+bot_wp_edit                  :                0
+clientport                   :            27005
+clockwindow                  :              0.5
+console                      :              1.0, a
+coop                         :                0, sv
+deathmatch                   :                1, sv
+decalfrequency               :               30, sv
+developer                    :                0
+displaysoundlist             :                0
+edgefriction                 :                2, sv
+fakelag                      :              0.0
+fakeloss                     :              0.0
+fps_max                      :            100.0, a
+fps_override                 :                0
+host_framerate               :                0
+host_killtime                :              0.0
+host_limitlocal              :                0
+host_profile                 :                0
+host_speeds                  :                0
+HostMap                      :        ahl_hydro
+hostname                     :         LinuxGSM
+hostport                     :            27015
+hpk_maxsize                  :                4, a
+ip                           :          0.0.0.0
+ip_clientport                :                0
+ip_hostport                  :                0
+listipcfgfile                :       listip.cfg
+logsdir                      :             logs
+lservercfgfile               : listenserver.cfg
+mapchangecfgfile             :
+mapcyclefile                 :     mapcycle.txt
+max_queries_sec              :              3.0, sv
+max_queries_sec_global       :               30, sv
+max_queries_window           :               60, sv
+motdfile                     :         motd.txt
+mp_allowmonsters             :                0, sv
+
+==> /data/log/script/ahlserver-script.log <==
+Dec 06 05:38:08.424 ahlserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/ahlserver-console.log <==
+mp_allowpractice             :                1, sv
+mp_allowspectators           :              1.0, sv
+mp_autocrosshair             :                1, sv
+mp_balanceteams              :                1, sv
+mp_bots                      :                0, sv
+mp_chasecam                  :                1, sv
+mp_chattime                  :               10, sv
+mp_consistency               :                1, sv
+mp_defaultteam               :                0
+mp_falldamage                :                0, sv
+mp_flashlight                :                0, sv
+mp_footsteps                 :                1, sv
+mp_forcebalance              :                1, sv
+mp_forcerespawn              :                1, sv
+mp_fraglimit                 :               50, sv
+mp_fragsleft                 :               50, sv
+mp_friendlyfire              :                0, sv
+mp_gametype                  :                5, sv
+mp_lives                     :                1, sv
+mp_logecho                   :                1
+mp_logfile                   :                1, sv
+mp_nogoals                   :                0, sv
+mp_roundtimelimit            :                3, sv
+mp_teamkills                 :                3, sv
+mp_teamlist                  : hgrunt;scientist, sv
+mp_teamoverride              :                1
+mp_teamplay                  :                0, sv
+mp_timeleft                  :             1021, sv
+mp_timelimit                 :               20, sv
+mp_tkbantime                 :                5, sv
+mp_tkdeal                    :                2, sv
+mp_weaponstay                :                0, sv
+multicastport                :            27025
+net_address                  :    0.0.0.0:27015
+net_chokeloop                :                0
+net_drawslider               :                0
+net_graph                    :                0, a
+net_graphpos                 :                1, a
+net_graphwidth               :              150
+net_log                      :                0
+net_scale                    :                5, a
+net_showdrop                 :                0
+net_showpackets              :                0
+pausable                     :                0, sv
+port                         :            27015
+r_cachestudio                :                1
+rcon_password                :    adminxPe6MktX
+servercfgfile                :    ahlserver.cfg
+sk_12mm_bullet1              :                8
+sk_12mm_bullet2              :               10
+sk_12mm_bullet3              :               10
+sk_9mm_bullet1               :                5
+sk_9mm_bullet2               :                5
+sk_9mm_bullet3               :                8
+sk_9mmAR_bullet1             :                3
+sk_9mmAR_bullet2             :                4
+sk_9mmAR_bullet3             :                5
+sk_agrunt_dmg_punch1         :               10
+sk_agrunt_dmg_punch2         :               20
+sk_agrunt_dmg_punch3         :               20
+sk_agrunt_health1            :               60
+sk_agrunt_health2            :               90
+sk_agrunt_health3            :              120
+sk_apache_health1            :              150
+sk_apache_health2            :              250
+sk_apache_health3            :              400
+sk_barney_health1            :               35
+sk_barney_health2            :               35
+sk_barney_health3            :               35
+sk_battery1                  :               15
+sk_battery2                  :               15
+sk_battery3                  :               10
+sk_bigmomma_dmg_blast1       :              100
+sk_bigmomma_dmg_blast2       :              120
+sk_bigmomma_dmg_blast3       :              160
+sk_bigmomma_dmg_slash1       :               50
+sk_bigmomma_dmg_slash2       :               60
+sk_bigmomma_dmg_slash3       :               70
+sk_bigmomma_health_factor1   :              1.0
+sk_bigmomma_health_factor2   :              1.5
+sk_bigmomma_health_factor3   :                2
+sk_bigmomma_radius_blast1    :              250
+sk_bigmomma_radius_blast2    :              250
+sk_bigmomma_radius_blast3    :              275
+sk_bullsquid_dmg_bite1       :               15
+sk_bullsquid_dmg_bite2       :               25
+sk_bullsquid_dmg_bite3       :               25
+sk_bullsquid_dmg_spit1       :               10
+sk_bullsquid_dmg_spit2       :               10
+sk_bullsquid_dmg_spit3       :               15
+sk_bullsquid_dmg_whip1       :               25
+sk_bullsquid_dmg_whip2       :               35
+sk_bullsquid_dmg_whip3       :               35
+sk_bullsquid_health1         :               40
+sk_bullsquid_health2         :               40
+sk_bullsquid_health3         :              120
+sk_controller_dmgball1       :                3
+sk_controller_dmgball2       :                4
+sk_controller_dmgball3       :                5
+sk_controller_dmgzap1        :               15
+sk_controller_dmgzap2        :               25
+sk_controller_dmgzap3        :               35
+sk_controller_health1        :               60
+sk_controller_health2        :               60
+sk_controller_health3        :              100
+sk_controller_speedball1     :              650
+sk_controller_speedball2     :              800
+sk_controller_speedball3     :             1000
+sk_gargantua_dmg_fire1       :                3
+sk_gargantua_dmg_fire2       :                5
+sk_gargantua_dmg_fire3       :                5
+sk_gargantua_dmg_slash1      :               10
+sk_gargantua_dmg_slash2      :               30
+sk_gargantua_dmg_slash3      :               30
+sk_gargantua_dmg_stomp1      :               50
+sk_gargantua_dmg_stomp2      :              100
+sk_gargantua_dmg_stomp3      :              100
+sk_gargantua_health1         :              800
+sk_gargantua_health2         :              800
+sk_gargantua_health3         :             1000
+sk_hassassin_health1         :               30
+sk_hassassin_health2         :               50
+sk_hassassin_health3         :               50
+sk_headcrab_dmg_bite1        :                5
+sk_headcrab_dmg_bite2        :               10
+sk_headcrab_dmg_bite3        :               10
+sk_headcrab_health1          :               10
+sk_headcrab_health2          :               10
+sk_headcrab_health3          :               20
+sk_healthcharger1            :               50
+sk_healthcharger2            :               40
+sk_healthcharger3            :               25
+sk_healthkit1                :               15
+sk_healthkit2                :               15
+sk_healthkit3                :               10
+sk_hgrunt_gspeed1            :              400
+sk_hgrunt_gspeed2            :              600
+sk_hgrunt_gspeed3            :              800
+sk_hgrunt_health1            :               50
+sk_hgrunt_health2            :               50
+sk_hgrunt_health3            :               80
+sk_hgrunt_kick1              :                5
+sk_hgrunt_kick2              :               10
+sk_hgrunt_kick3              :               10
+sk_hgrunt_pellets1           :                3
+sk_hgrunt_pellets2           :                5
+sk_hgrunt_pellets3           :                6
+sk_hornet_dmg1               :                4
+sk_hornet_dmg2               :                5
+sk_hornet_dmg3               :                8
+sk_houndeye_dmg_blast1       :               10
+sk_houndeye_dmg_blast2       :               15
+sk_houndeye_dmg_blast3       :               15
+sk_houndeye_health1          :               20
+sk_houndeye_health2          :               20
+sk_houndeye_health3          :               30
+sk_ichthyosaur_health1       :              200
+sk_ichthyosaur_health2       :              200
+sk_ichthyosaur_health3       :              400
+sk_ichthyosaur_shake1        :               20
+sk_ichthyosaur_shake2        :               35
+sk_ichthyosaur_shake3        :               50
+sk_islave_dmg_claw1          :                8
+sk_islave_dmg_claw2          :               10
+sk_islave_dmg_claw3          :               10
+sk_islave_dmg_clawrake1      :               25
+sk_islave_dmg_clawrake2      :               25
+sk_islave_dmg_clawrake3      :               25
+sk_islave_dmg_zap1           :               10
+sk_islave_dmg_zap2           :               10
+sk_islave_dmg_zap3           :               15
+sk_islave_health1            :               30
+sk_islave_health2            :               30
+sk_islave_health3            :               60
+sk_leech_dmg_bite1           :                2
+sk_leech_dmg_bite2           :                2
+sk_leech_dmg_bite3           :                2
+sk_leech_health1             :                2
+sk_leech_health2             :                2
+sk_leech_health3             :                2
+sk_miniturret_health1        :               40
+sk_miniturret_health2        :               40
+sk_miniturret_health3        :               50
+sk_monster_arm1              :                1
+sk_monster_arm2              :                1
+sk_monster_arm3              :                1
+sk_monster_chest1            :                1
+sk_monster_chest2            :                1
+sk_monster_chest3            :                1
+sk_monster_head1             :                3
+sk_monster_head2             :                3
+sk_monster_head3             :                3
+sk_monster_leg1              :                1
+sk_monster_leg2              :                1
+sk_monster_leg3              :                1
+sk_monster_stomach1          :                1
+sk_monster_stomach2          :                1
+sk_monster_stomach3          :                1
+sk_nihilanth_health1         :              800
+sk_nihilanth_health2         :              800
+sk_nihilanth_health3         :             1000
+sk_nihilanth_zap1            :               30
+sk_nihilanth_zap2            :               30
+sk_nihilanth_zap3            :               50
+sk_player_arm1               :                1
+sk_player_arm2               :                1
+sk_player_arm3               :                1
+sk_player_chest1             :                1
+sk_player_chest2             :                1
+sk_player_chest3             :                1
+sk_player_head1              :                3
+sk_player_head2              :                3
+sk_player_head3              :                3
+sk_player_leg1               :                1
+sk_player_leg2               :                1
+sk_player_leg3               :                1
+sk_player_stomach1           :                1
+sk_player_stomach2           :                1
+sk_player_stomach3           :                1
+sk_plr_357_bullet1           :               40
+sk_plr_357_bullet2           :               40
+sk_plr_357_bullet3           :               40
+sk_plr_9mm_bullet1           :                8
+sk_plr_9mm_bullet2           :                8
+sk_plr_9mm_bullet3           :                8
+sk_plr_9mmAR_bullet1         :                5
+sk_plr_9mmAR_bullet2         :                5
+sk_plr_9mmAR_bullet3         :                5
+sk_plr_9mmAR_grenade1        :              100
+sk_plr_9mmAR_grenade2        :              100
+sk_plr_9mmAR_grenade3        :              100
+sk_plr_buckshot1             :                5
+sk_plr_buckshot2             :                5
+sk_plr_buckshot3             :                5
+sk_plr_crowbar1              :               10
+sk_plr_crowbar2              :               10
+sk_plr_crowbar3              :               10
+sk_plr_egon_narrow1          :                6
+sk_plr_egon_narrow2          :                6
+sk_plr_egon_narrow3          :                6
+sk_plr_egon_wide1            :               14
+sk_plr_egon_wide2            :               14
+sk_plr_egon_wide3            :               14
+sk_plr_gauss1                :               20
+sk_plr_gauss2                :               20
+sk_plr_gauss3                :               20
+sk_plr_hand_grenade1         :              100
+sk_plr_hand_grenade2         :              100
+sk_plr_hand_grenade3         :              100
+sk_plr_rpg1                  :              100
+sk_plr_rpg2                  :              100
+sk_plr_rpg3                  :              100
+sk_plr_satchel1              :              150
+sk_plr_satchel2              :              150
+sk_plr_satchel3              :              150
+sk_plr_tripmine1             :              150
+sk_plr_tripmine2             :              150
+sk_plr_tripmine3             :              150
+sk_plr_xbow_bolt_client1     :               10
+sk_plr_xbow_bolt_client2     :               10
+sk_plr_xbow_bolt_client3     :               10
+sk_plr_xbow_bolt_monster1    :               50
+sk_plr_xbow_bolt_monster2    :               50
+sk_plr_xbow_bolt_monster3    :               50
+sk_scientist_heal1           :               25
+sk_scientist_heal2           :               25
+sk_scientist_heal3           :               25
+sk_scientist_health1         :               20
+sk_scientist_health2         :               20
+sk_scientist_health3         :               20
+sk_sentry_health1            :               40
+sk_sentry_health2            :               40
+sk_sentry_health3            :               50
+sk_snark_dmg_bite1           :               10
+sk_snark_dmg_bite2           :               10
+sk_snark_dmg_bite3           :               10
+sk_snark_dmg_pop1            :                5
+sk_snark_dmg_pop2            :                5
+sk_snark_dmg_pop3            :                5
+sk_snark_health1             :                2
+sk_snark_health2             :                2
+sk_snark_health3             :                2
+sk_suitcharger1              :               75
+sk_suitcharger2              :               50
+sk_suitcharger3              :               35
+sk_turret_health1            :               50
+sk_turret_health2            :               50
+sk_turret_health3            :               60
+sk_zombie_dmg_both_slash1    :               25
+sk_zombie_dmg_both_slash2    :               40
+sk_zombie_dmg_both_slash3    :               40
+sk_zombie_dmg_one_slash1     :               10
+sk_zombie_dmg_one_slash2     :               20
+sk_zombie_dmg_one_slash3     :               20
+sk_zombie_health1            :               50
+sk_zombie_health2            :               50
+sk_zombie_health3            :              100
+skill                        :                1
+suitvolume                   :             0.25, a
+sv_accelerate                :               10, sv
+sv_aim                       :                0, a, sv
+sv_airaccelerate             :               10, sv
+sv_allow_autoaim             :                1, a, sv
+sv_allow_dlfile              :                1
+sv_allowdownload             :                1
+sv_allowupload               :                1, sv
+sv_auto_precache_sounds_in_models :                0
+sv_bounce                    :                1, sv
+sv_cheats                    :                0, sv
+sv_clienttrace               :              3.5, sv
+sv_contact                   :                 , sv
+sv_delayed_spray_upload      :                0
+sv_downloadurl               :
+sv_echo_unknown_cmd          :                0
+sv_enableoldqueries          :                0
+sv_failuretime               :              0.5
+sv_filetransfercompression   :                1
+sv_filetransfermaxsize       :         10485760
+sv_filterban                 :                1
+sv_floodcount                :               25, sv
+sv_floodtime                 :               30, sv
+sv_force_ent_intersection    :                0
+sv_friction                  :                4, sv
+sv_gravity                   :              800, sv
+sv_instancedbaseline         :                1
+sv_lan                       :                0
+sv_lan_rate                  :          20000.0
+sv_log_onefile               :                0
+sv_log_singleplayer          :                0
+sv_logbans                   :                0
+sv_logblocks                 :                0, sv
+sv_logchat                   :              1.0, sv
+sv_logdamage                 :              1.0, sv
+sv_logrelay                  :                0
+sv_logsecret                 :                0
+sv_maxrate                   :                0, sv
+sv_maxspeed                  :              270, sv
+sv_maxunlag                  :              0.5
+sv_maxupdaterate             :             30.0
+sv_maxvelocity               :             2000
+sv_minrate                   :                0, sv
+sv_minupdaterate             :             10.0
+sv_net_incoming_decompression :                1
+sv_net_incoming_decompression_max_failures :               10
+sv_net_incoming_decompression_max_ratio :             80.0
+sv_net_incoming_decompression_max_size :            65536
+sv_net_incoming_decompression_min_failures :                4
+sv_net_incoming_decompression_min_failuretime :              0.1
+sv_net_incoming_decompression_punish :               -1
+sv_newunit                   :                0
+sv_outofdatetime             :             1800
+sv_password                  :                 , sv
+sv_proxies                   :                1, sv
+sv_rcon_banpenalty           :                0
+sv_rcon_condebug             :                1
+sv_rcon_maxfailures          :               10
+sv_rcon_minfailures          :                5
+sv_rcon_minfailuretime       :               30
+sv_rehlds_allow_large_sprays :                1
+sv_rehlds_attachedentities_playeranimationspeed_fix :                0
+sv_rehlds_force_dlmax        :                0
+sv_rehlds_hull_centering     :                0
+sv_rehlds_local_gametime     :                0
+sv_rehlds_maxclients_from_single_ip :                5
+sv_rehlds_movecmd_clamp_interp :                1
+sv_rehlds_movecmd_max_null_streak :                0
+sv_rehlds_movecmd_max_ticks  :               24
+sv_rehlds_movecmdrate_avg_punish :                5
+sv_rehlds_movecmdrate_burst_punish :                5
+sv_rehlds_movecmdrate_max_avg :             1800
+sv_rehlds_movecmdrate_max_burst :             5500
+sv_rehlds_movecmdtime_max_error :              300
+sv_rehlds_movecmdtime_max_scale :              3.0
+sv_rehlds_movecmdtime_max_warnings :               -1
+sv_rehlds_movecmdtime_min_scale :              0.5
+sv_rehlds_movecmdtime_punish :               -1
+sv_rehlds_movecmdtime_samples :              120
+sv_rehlds_send_mapcycle      :                0
+sv_rehlds_stringcmdrate_avg_punish :                5
+sv_rehlds_stringcmdrate_burst_punish :                5
+sv_rehlds_stringcmdrate_max_avg :              250
+sv_rehlds_stringcmdrate_max_burst :              500
+sv_rehlds_userinfo_transmitted_fields :
+sv_rollangle                 :              0.0
+sv_rollspeed                 :              0.0
+sv_roundrestart              :                0, sv
+sv_send_logos                :                1
+sv_send_resources            :                1
+sv_skycolor_b                :              147
+sv_skycolor_g                :              266
+sv_skycolor_r                :              369
+sv_skyname                   :           staff2
+sv_skyvec_x                  :         0.344827
+sv_skyvec_y                  :         0.853477
+sv_skyvec_z                  :        -0.390731
+sv_spectatormaxspeed         :              500
+sv_stats                     :                1
+sv_stepsize                  :               18, sv
+sv_stopspeed                 :              100, sv
+sv_tags                      :
+sv_timeout                   :               60
+sv_unlag                     :                1
+sv_unlagpush                 :              0.0
+sv_unlagsamples              :                1
+sv_uploadmax                 :              0.5, sv
+sv_use_entity_file           :                0
+sv_usercmd_custom_random_seed :                0
+sv_version                   : 1.1.2.2/Stdio,48,4419, sv
+sv_visiblemaxplayers         :               -1
+sv_voiceenable               :                1, a, sv
+sv_wateraccelerate           :               10, sv
+sv_wateramp                  :                0
+sv_waterfriction             :                1, sv
+sv_wpedit                    :              0.0, sv
+sv_zmax                      :             4984
+sys_ticrate                  :            100.0
+sys_timescale                :              1.0
+syserror_logfile             :    sys_error.log
+violence_ablood              :                1
+violence_agibs               :                1
+violence_hblood              :                1
+violence_hgibs               :                1
+voice_inputfromfile          :                0
+voice_recordtofile           :                0
+voice_serverdebug            :                0
+--------------
+463 Total CVars
+CvarList ? for syntax
+
+==> /data/log/script/ahlserver-script.log <==
+Dec 06 05:38:08.438 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 05:38:08.442 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 05:38:28.545 ahlserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/ahlserver-console.log <==
 cvarlist
 
 ==> /data/log/script/ahlserver-script.log <==
-Dec 06 01:25:00.503 ahlserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 05:38:29.626 ahlserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/ahlserver-console.log <==
 CVar List
@@ -1998,7 +1998,7 @@ mp_teamkills                 :                3, sv
 mp_teamlist                  : hgrunt;scientist, sv
 mp_teamoverride              :                1
 mp_teamplay                  :                0, sv
-mp_timeleft                  :              998, sv
+mp_timeleft                  :             1000, sv
 mp_timelimit                 :               20, sv
 mp_tkbantime                 :                5, sv
 mp_tkdeal                    :                2, sv
@@ -2017,7 +2017,7 @@ net_showpackets              :                0
 pausable                     :                0, sv
 port                         :            27015
 r_cachestudio                :                1
-rcon_password                :    adminVaYJpM9L
+rcon_password                :    adminxPe6MktX
 servercfgfile                :    ahlserver.cfg
 sk_12mm_bullet1              :                8
 sk_12mm_bullet2              :               10
@@ -2401,16 +2401,17 @@ voice_serverdebug            :                0
 CvarList ? for syntax
 
 ==> /data/log/script/ahlserver-script.log <==
-Dec 06 01:25:00.513 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 01:25:00.516 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 01:25:00.785 ahlserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 01:25:02.984 ahlserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 01:25:04.605 ahlserver: MONITOR: INFO: Checking session: CHECKING
-Dec 06 01:25:04.820 ahlserver: MONITOR: PASS: Checking session: OK
-Dec 06 01:25:06.434 ahlserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
-Dec 06 01:25:06.820 ahlserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Dec 06 01:25:06.823 ahlserver: MONITOR: INFO: Server name: LinuxGSM
-Dec 06 01:25:06.826 ahlserver: MONITOR: INFO: Players: 0/16
-Dec 06 01:25:06.829 ahlserver: MONITOR: INFO: Map: ahl_hydro
-Dec 06 01:25:06.838 ahlserver: MONITOR: INFO: LinuxGSM version: v26.6.0
-Dec 06 01:25:06.840 ahlserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 06 05:38:29.640 ahlserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 05:38:29.643 ahlserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 05:38:32.326 ahlserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 05:38:33.187 ahlserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 05:38:35.719 ahlserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 05:38:37.348 ahlserver: MONITOR: INFO: Checking session: CHECKING
+Dec 06 05:38:37.568 ahlserver: MONITOR: PASS: Checking session: OK
+Dec 06 05:38:39.183 ahlserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 06 05:38:39.623 ahlserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 06 05:38:39.627 ahlserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 06 05:38:39.631 ahlserver: MONITOR: INFO: Players: 0/16
+Dec 06 05:38:39.635 ahlserver: MONITOR: INFO: Map: ahl_hydro
+Dec 06 05:38:39.647 ahlserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 06 05:38:39.650 ahlserver: MONITOR: PASS: core_exit.sh exiting with code: 0
