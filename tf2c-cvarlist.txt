@@ -2,7 +2,7 @@ cvar list
 --------------
 
 ==> /data/log/script/tf2cserver-script.log <==
-Oct 20 22:09:53.956 tf2cserver: SEND: INFO: LinuxGSM version: v26.4.0
+Dec 06 03:01:15.535 tf2cserver: SEND: PASS: core_exit.sh exiting with code: 0
 
 ==> /data/log/console/tf2cserver-console.log <==
 _resetgamestats                          : cmd      :                  : Erases current game stats and writes out a blank stats file
@@ -517,11 +517,6 @@ mat_hdr_level                            : 2        : , "a"            : Set to 
 mat_hdr_manual_tonemap_rate              : 1        :                  :
 mat_hdr_tonemapscale                     : 1        : , "cheat"        : The HDR tonemap scale. 1 = Use autoexposure, 0 = eyes fully closed, 16 = eyes wide open.
 mat_info                                 : cmd      :                  : Shows material system info
-==> /data/log/script/tf2cserver-script.log <==
-Oct 20 22:09:53.962 tf2cserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/tf2cserver-console.log <==
-
 mat_levelflush                           : 1        :                  :
 mat_lightmap_pfms                        : 0        :                  : Outputs .pfm files containing lightmap data for each lightmap page when a level exits.
 mat_loadtextures                         : 1        : , "cheat"        :
