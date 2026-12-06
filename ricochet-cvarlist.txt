@@ -413,15 +413,20 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/ricochetserver-script.log <==
-Dec 06 02:46:27.319 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:46:27.323 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:46:45.157 ricochetserver: CORE: PASS: Using cached IP as public IP address
-Dec 06 02:46:46.505 ricochetserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 02:46:47.443 ricochetserver: CORE: PASS: Using cached IP as public IP address
-Dec 06 02:46:48.297 ricochetserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 07:05:38.556 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 07:05:38.589 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 07:05:56.799 ricochetserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 07:05:57.639 ricochetserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 07:05:58.158 ricochetserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 07:05:59.191 ricochetserver: MONITOR: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/ricochetserver-console.log <==
 cvarlist
+
+==> /data/log/script/ricochetserver-script.log <==
+Dec 06 07:05:59.205 ricochetserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/ricochetserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -837,27 +842,21 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/ricochetserver-script.log <==
-Dec 06 02:46:48.623 ricochetserver: SEND: PASS: Command "cvarlist" sent to console
-Dec 06 02:46:48.636 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:46:48.640 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:46:49.928 ricochetserver: MONITOR: INFO: Checking session: CHECKING
-Dec 06 02:46:50.150 ricochetserver: MONITOR: PASS: Checking session: OK
-Dec 06 02:46:51.768 ricochetserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
-Dec 06 02:46:52.244 ricochetserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Dec 06 02:46:52.248 ricochetserver: MONITOR: INFO: Server name: LinuxGSM
-Dec 06 02:46:52.252 ricochetserver: MONITOR: INFO: Players: 0/16
-Dec 06 02:46:52.257 ricochetserver: MONITOR: INFO: Map: rc_arena
-Dec 06 02:46:52.270 ricochetserver: MONITOR: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:46:52.274 ricochetserver: MONITOR: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:47:08.762 ricochetserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 07:05:59.217 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 07:05:59.220 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 07:06:00.819 ricochetserver: MONITOR: INFO: Checking session: CHECKING
+Dec 06 07:06:01.374 ricochetserver: MONITOR: PASS: Checking session: OK
+Dec 06 07:06:02.652 ricochetserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 06 07:06:03.774 ricochetserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 06 07:06:03.809 ricochetserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 06 07:06:03.844 ricochetserver: MONITOR: INFO: Players: 0/16
+Dec 06 07:06:03.879 ricochetserver: MONITOR: INFO: Map: rc_arena
+Dec 06 07:06:03.991 ricochetserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 06 07:06:03.102 ricochetserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 06 07:06:19.318 ricochetserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/ricochetserver-console.log <==
 cvarlist
-
-==> /data/log/script/ricochetserver-script.log <==
-Dec 06 02:47:09.883 ricochetserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/ricochetserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -1273,15 +1272,16 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/ricochetserver-script.log <==
-Dec 06 02:47:09.898 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:47:09.902 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:47:30.219 ricochetserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 07:06:20.365 ricochetserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 07:06:20.377 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 07:06:20.381 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 07:06:40.479 ricochetserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/ricochetserver-console.log <==
 cvarlist
 
 ==> /data/log/script/ricochetserver-script.log <==
-Dec 06 02:47:31.137 ricochetserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 06 07:06:41.525 ricochetserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/ricochetserver-console.log <==
 CVar List
@@ -1699,13 +1699,17 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/ricochetserver-script.log <==
-Dec 06 02:47:31.153 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:47:31.157 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:47:51.277 ricochetserver: CORE: PASS: Using cached IP as public IP address
-Dec 06 02:47:52.373 ricochetserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 07:06:41.537 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 07:06:41.541 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 07:07:01.639 ricochetserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/ricochetserver-console.log <==
 cvarlist
+
+==> /data/log/script/ricochetserver-script.log <==
+Dec 06 07:07:02.688 ricochetserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/ricochetserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -1894,11 +1898,6 @@ sk_ichthyosaur_health1 :      200
 sk_ichthyosaur_health2 :      200
 sk_ichthyosaur_health3 :      400
 sk_ichthyosaur_shake1 :       20
-
-==> /data/log/script/ricochetserver-script.log <==
-Dec 06 02:47:52.394 ricochetserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/ricochetserver-console.log <==
 sk_ichthyosaur_shake2 :       35
 sk_ichthyosaur_shake3 :       50
 sk_islave_dmg_claw1 :        8
@@ -2126,16 +2125,17 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/ricochetserver-script.log <==
-Dec 06 02:47:52.410 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:47:52.415 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 02:47:53.281 ricochetserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 02:47:55.181 ricochetserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 02:47:56.811 ricochetserver: MONITOR: INFO: Checking session: CHECKING
-Dec 06 02:47:57.335 ricochetserver: MONITOR: PASS: Checking session: OK
-Dec 06 02:47:58.651 ricochetserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
-Dec 06 02:47:59.127 ricochetserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Dec 06 02:47:59.131 ricochetserver: MONITOR: INFO: Server name: LinuxGSM
-Dec 06 02:47:59.136 ricochetserver: MONITOR: INFO: Players: 0/16
-Dec 06 02:47:59.140 ricochetserver: MONITOR: INFO: Map: rc_arena
-Dec 06 02:47:59.154 ricochetserver: MONITOR: INFO: LinuxGSM version: v26.6.0
-Dec 06 02:47:59.158 ricochetserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 06 07:07:02.700 ricochetserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 06 07:07:02.703 ricochetserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 06 07:07:03.182 ricochetserver: CORE: PASS: Using cached IP as public IP address
+Dec 06 07:07:04.211 ricochetserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 07:07:05.792 ricochetserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 06 07:07:07.418 ricochetserver: MONITOR: INFO: Checking session: CHECKING
+Dec 06 07:07:07.636 ricochetserver: MONITOR: PASS: Checking session: OK
+Dec 06 07:07:09.251 ricochetserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 06 07:07:09.670 ricochetserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 06 07:07:09.674 ricochetserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 06 07:07:09.677 ricochetserver: MONITOR: INFO: Players: 0/16
+Dec 06 07:07:09.681 ricochetserver: MONITOR: INFO: Map: rc_arena
+Dec 06 07:07:09.692 ricochetserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 06 07:07:09.695 ricochetserver: MONITOR: PASS: core_exit.sh exiting with code: 0
