@@ -1,10 +1,5 @@
 cvar list
 --------------
-
-==> /data/log/script/cs2server-script.log <==
-Nov 01 04:41:45.606 cs2server: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/cs2server-console.log <==
 _record                                                                          : cmd              : cheat, norecord, release         : Record a demo incrementally.
 adsp_debug                                                                       : 0                : a                                :
 ai_debug_dyninteractions                                                         : 0                : sv, cheat                        : Debug the NPC dynamic interaction system.
@@ -674,7 +669,7 @@ mp_endmatch_votenextmap_keepcurrent                                             
 mp_endmatch_votenextmap_wargames_modes                                           : 0                : sv, release                      : Modes available for endmatch voting during War Games. Separate names with spaces.
 mp_endmatch_votenextmap_wargames_nummaps                                         : 3                : sv, release                      : Maximum number of maps to include in endmatch voting during War Games
 mp_endmatch_votenextmap_wargames_nummodes                                        : 1                : sv, release                      : Maximum number of other War Games to include in endmatch voting during War Games
-mp_endwarmup_player_count                                                        : 0                : sv, rep, release                 : Number of players required to be connected to end warmup early. 0 to require maximum players for mode.
+mp_endwarmup_player_count                                                        : 8                : sv, release                      : Number of players required to be connected to end warmup early. 0 to require maximum players for mode.
 mp_equipment_reset_rounds                                                        : 0                : sv, rep, release                 : Reset all player equipment every N rounds (0 for never)
 mp_footsteps_serverside                                                          : true             : sv, release                      : Makes the server always play footstep sounds. Clients never calculate footstep sounds locally, instead relying on the server.
 mp_force_pick_time                                                               : 15               : sv, rep, release                 : The amount of time a player has on the team screen to make a selection before being auto-teamed
@@ -708,8 +703,8 @@ mp_logdetail                                                                    
 mp_logdetail_items                                                               : false            : sv, release                      : Logs a line any time a player acquires or loses an item.
 mp_logmoney                                                                      : false            : sv, release                      : Enables money logging.  Values are: 0=off, 1=on
 mp_match_can_clinch                                                              : true             : sv, rep, release                 : Can a team clinch and end the match by being so far ahead that the other team has no way to catching up?
-mp_match_end_changelevel                                                         : false            : sv, rep, release                 : At the end of the match, perform a changelevel even if next map is the same
-mp_match_end_restart                                                             : false            : sv, rep, release                 : At the end of the match, perform a restart instead of loading a new map
+mp_match_end_changelevel                                                         : false            : sv, release                      : At the end of the match, perform a changelevel even if next map is the same
+mp_match_end_restart                                                             : false            : sv, release                      : At the end of the match, perform a restart instead of loading a new map
 mp_match_restart_delay                                                           : 25               : sv, rep, release                 : Time (in seconds) until a match restarts.
 mp_max_armor                                                                     : 2                : sv, rep, release                 : Determines the highest level of armor allowed to be purchased. (0) None, (1) Kevlar, (2) Helmet
 mp_maxmoney                                                                      : 10000            : sv, rep, release                 : maximum amount of money allowed in a player's account
@@ -812,7 +807,7 @@ mp_timelimit                                                                    
 mp_tkpunish                                                                      : 0                : sv, rep, release                 : Will TK'ers and team damagers be punished in the next round?  {0=no,  1=yes}
 mp_unpause_match                                                                 : cmd              : sv, release                      : Resume the match
 mp_use_respawn_waves                                                             : 0                : sv, rep, release                 : When set to 1, and that player's team is set to respawn, they will respawn in waves. If set to 2, teams will respawn when the whole team is dead.
-mp_verbose_changelevel_spew                                                      : 1                : sv, rep, release                 :
+mp_verbose_changelevel_spew                                                      : 1                : sv, release                      :
 mp_warmup_end                                                                    : cmd              : sv, release                      : End warmup immediately.
 mp_warmup_items_drop_policy                                                      : 247              : sv, rep, release                 : Which items can drop during warmup (bitfield, 1=gun, 2=c4, 4=nade, 8=defuser, 16=taser, 32=healthshot)
 mp_warmup_items_nocost                                                           : false            : sv, rep, release                 : Determines whether weapons are free to buy during warmup.
@@ -821,9 +816,9 @@ mp_warmup_offline_enabled                                                       
 mp_warmup_online_enabled                                                         : true             : sv, rep, release                 : Whether or not to do a warmup period at the start of an online match.
 mp_warmup_pausetimer                                                             : 0                : sv, rep, release                 : Set to 1 to stay in warmup indefinitely. Set to 0 to resume the timer.
 mp_warmup_start                                                                  : cmd              : sv, release                      : Start warmup.
-mp_warmuptime                                                                    : 90               : sv, rep, release                 : How long the warmup period lasts. Changing this value resets warmup.
-mp_warmuptime_all_players_connected                                              : 0                : sv, rep, release                 : Warmup time to use when all players have connected. 0 to disable.
-mp_warmuptime_match_cancelled                                                    : 5                : sv, rep, release                 : Warmup time to use when the match will be cancelled (eg. due to a live VAC ban).
+mp_warmuptime                                                                    : 60               : sv, rep, release                 : How long the warmup period lasts. Changing this value resets warmup.
+mp_warmuptime_all_players_connected                                              : 6                : sv, release                      : Warmup time to use when all players have connected. 0 to disable.
+mp_warmuptime_match_cancelled                                                    : 5                : sv, release                      : Warmup time to use when the match will be cancelled (eg. due to a live VAC ban).
 mp_weapon_next_owner_touch_time                                                  : 1.3              : sv, cheat, release               :
 mp_weapon_prev_owner_touch_time                                                  : 1.5              : sv, rep, cheat, release          :
 mp_weapon_self_inflict_amount                                                    : 0                : sv, rep, release                 : If Set to non-0, will hurt the attacker by the specified fraction of max damage if they miss.
@@ -1105,12 +1100,22 @@ net_fakejitter                                                                  
 net_fakelag                                                                      : cmd              : release                          : Shortcut to set both FakePacketLag_Recv and FakePacketLag_Send net options
 net_fakeloss                                                                     : cmd              : release                          : Shortcut to set both FakePacketLoss_Recv and FakePacketLoss_Send net options
 net_fakestatus                                                                   : cmd              : release                          : Print current simulated network condifions
-net_limit_sv_recv_max_message_size_kb                                            : 32               : release                          : Server will reject message larger than N kb
-net_limit_sv_recv_segments_per_packet                                            : 50               : release                          : Server will reject packets with more than N segments
-net_limit_sv_recvbuffer_kb                                                       : 128              : release                          : Server will not buffer more than N kb from connected clients
-net_limit_sv_recvbuffer_msg                                                      : 100              : release                          : Server will not buffer more than N messages from connected clients
+net_gather_child_fields_only                                                     : false            : release                          : GatherSendProxyResults only walks struct and array fields, skipping scalar fields.
+net_limit_sv_listen_max_message_size_kb                                          : 3                : release                          : Server: max SteamNetworkingSockets message size in kb accepted from a connection that does not yet have a netchan
+net_limit_sv_listen_recvbuffer_kb                                                : 16               : release                          : Server: SteamNetworkingSockets will not buffer more than N kb from a connection that does not yet have a netchan
+net_limit_sv_listen_recvbuffer_msg                                               : 4                : release                          : Server: SteamNetworkingSockets will not buffer more than N messages from a connection that does not yet have a netchan
+net_limit_sv_message_process_time_ms_drop_burst                                  : 200              : release                          : Drop a client if processing their messages consumes more than N ms of CPU time in a burst (token bucket capacity)
+net_limit_sv_message_process_time_ms_drop_rate_per_sec                           : 256              : release                          : Drop a client if processing their messages consumes more than N ms of CPU time *PER SECOND*, sustained (token bucket fill rate)
+net_limit_sv_message_process_time_ms_warn_burst                                  : 20               : release                          : Warn if processing messages from a client consumes more than N ms of CPU time in a burst (token bucket capacity)
+net_limit_sv_message_process_time_ms_warn_rate_per_sec                           : 128              : release                          : Warn if processing messages from a client consumes more than N ms of CPU time *PER SECOND*, sustained (token bucket fill rate)
+net_limit_sv_recv_chan_buffer_messages                                           : 500              : release                          : Max number of source engine messages that can be queued in a netchan receive buffer for an ordinary connection from a client.
+net_limit_sv_recv_chan_msgs_per_frame                                            : 250              : release                          : Max number of source engine messages an ordinary client connection may put in a single network frame.  Exceeding this disconnects the client.
+net_limit_sv_recv_max_frame_size_kb                                              : 40               : release                          : Server will reject uncompressed Source engine frame larger than N kb.  Also sets limit on SteamNetworkingSockets message size
+net_limit_sv_recv_segments_per_packet                                            : 50               : release                          : Server: SteamNetworkingSockets will reject packets with more than N message segments
+net_limit_sv_recvbuffer_kb                                                       : 128              : release                          : Server: SteamNetworkingSockets will not buffer more than N kb from connected clients
+net_limit_sv_recvbuffer_msg                                                      : 100              : release                          : Server: SteamNetworkingSockets will not buffer more than N messages from connected clients
 net_listallmessages                                                              : cmd              : cheat                            : List all registered net messages
-net_message_size_enforce                                                         : 1                : release                          : Check declared engine message size limit, and either warn or reject.  Note that this is ignored in -tools mode.  0=ignore, 1=warn/log, 2=warn/assert, 3=reject
+net_message_size_enforce                                                         : 2                : release                          : Check declared engine message size limit, and either warn or reject.  Note that this is ignored in -tools mode.  0=ignore, 1=warn/log, 2=warn/assert, 3=reject
 net_messageinfo                                                                  : cmd              : cheat                            : Display info about a message (by classname or id)
 net_option                                                                       : cmd              : release                          : Get or set SteamNetworkingSockets options such as fake packet lag and loss
 net_permutation_info                                                             : cmd              : cheat, vconsole_fuzzy            : show permutation information for serializer
@@ -1148,7 +1153,7 @@ pixelvis_debug                                                                  
 plant_bomb                                                                       : cmd              : sv, cheat                        : Plant a bomb where the player is looking.
 play                                                                             : cmd              : server_can_execute               : Play a sound.
 playcast                                                                         : cmd              : release                          : Play a broadcast
-playdemo                                                                         : cmd              : release                          : Play a recorded demo file (.dem ).
+playdemo                                                                         : cmd              : release                          : Play a recorded demo file (.dem ).  Options: start=<tick> end=<tick> timescale=<float> (run with no arguments for details).
 player0_using_joystick                                                           : false            : a                                :
 player_debug_off_nav                                                             : false            : sv, cheat                        :
 player_debug_print_damage                                                        : false            : sv, cheat                        : When true, print amount and type of all damage received by player to console.
@@ -1663,10 +1668,6 @@ sv_min_jump_landing_sound                                                       
 sv_minimum_desired_chicken_count                                                 : 0                : sv, rep, release                 : Minimum number of chickens to attempt to spawn in the map
 sv_minrate                                                                       : 98304            : rep, release                     : Min bandwidth rate allowed on server, 0 == unlimited
 sv_molotov_broken_glass_trap                                                     : false            : sv, release                      :
-sv_net_client_message_process_time_ms_drop_burst                                 : 500              : release                          : Drop a client if processing their messages consumes more than N ms of CPU time in a burst (token bucket capacity)
-sv_net_client_message_process_time_ms_drop_rate                                  : 200              : release                          : Drop a client if processing their messages consumes more than N ms of CPU time per second, sustained (token bucket fill rate)
-sv_net_client_message_process_time_ms_warn_burst                                 : 50               : release                          : Warn if processing messages from a client consumes more than N ms of CPU time in a burst (token bucket capacity)
-sv_net_client_message_process_time_ms_warn_rate                                  : 5                : release                          : Warn if processing messages from a client consumes more than N ms of CPU time per second, sustained (token bucket fill rate)
 sv_netprof_delta_sharing_temp                                                    : false            : release                          : Temp counter for measuring performance impact of some network changes. To be removed by the end of Sept 2026
 sv_networkvar_perfieldtracking                                                   : true             : release                          : Track individual field offset changes, rather than a single dirty flag for the whole entity.
 sv_noclipaccelerate                                                              : 5                : sv, a, nf, rep                   :
@@ -1927,6 +1928,7 @@ volume                                                                          
 volume_fog_debug_volumes                                                         : false            : cheat                            :
 volume_fog_dither_scale                                                          : 1                : cheat                            :
 volume_fog_enable_jitter                                                         : true             : cheat                            :
+vprof_lite_auto                                                                  : true             : release                          : Let demo playback and the game rules start, dump and stop the vprof lite profiler on their own.  The vprof_lite_start, vprof_lite_stop and vprof_lite_dump commands set this to 0 so that a script can drive the profiler itself.
 weapon_accuracy_forcespread                                                      : 0                : sv, rep, release                 : Force spread to the specified value.
 weapon_accuracy_nospread                                                         : false            : sv, rep, release                 : Disable weapon inaccuracy spread
 weapon_accuracy_reset_on_deploy                                                  : false            : sv, rep, cheat, release          : On deploy, forcibly reset weapon accuracy to zero.
@@ -1940,4 +1942,4 @@ weapon_reticle_knife_show                                                       
 weapon_sound_falloff_multiplier                                                  : 1                : sv, rep, cheat, release          : Scaling for falloff of weapon firing sounds
 writekeybindings                                                                 : cmd              : release                          : Saves current key bindings to disk.
 --------------
-1934 total convars/concommands
+1941 total convars/concommands
