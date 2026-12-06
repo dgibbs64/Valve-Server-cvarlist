@@ -64,6 +64,7 @@ echo "Starting container ${container_name}..."
 docker_run_args=(
 	-d
 	--name "${container_name}"
+	--security-opt seccomp=unconfined
 	-v "${data_dir}:/data"
 )
 
