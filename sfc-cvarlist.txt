@@ -223,6 +223,11 @@ dog_debug                                : 0        : , "sv"           :
 dog_max_wait_time                        : 7        : , "sv"           :
 drawcross                                : cmd      :                  : Draws a cross at the given location  Arguments: x y z
 drawline                                 : cmd      :                  : Draws line between two 3D Points.  Green if no collision  Red is collides with something  Arguments: x1 y1 z1 x2 y2 z2
+
+==> /data/log/script/sfcserver-script.log <==
+Dec 06 02:48:39.751 sfcserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/sfcserver-console.log <==
 dropflag                                 : cmd      :                  : dropflag: Drops the flag
 dt_ShowPartialChangeEnts                 : 0        :                  : (SP only) - show entities that were copied using small optimized lists (FL_EDICT_PARTIAL_CHANGE).
 dt_UsePartialChangeEnts                  : 1        :                  : (SP only) - enable FL_EDICT_PARTIAL_CHANGE optimization.
