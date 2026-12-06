@@ -342,6 +342,11 @@ hammer_update_safe_entities              : cmd      :                  : Updates
 heal_safe_zone                           : cmd      :                  : Test heal a safe zone
 help                                     : cmd      :                  : Find help about a convar/concommand.
 hide_server                              : 0        : , "sv"           : Hides server from Steam.
+
+==> /data/log/script/nmrihserver-script.log <==
+Dec 06 06:47:49.433 nmrihserver: SEND: INFO: LinuxGSM version: v26.6.0
+
+==> /data/log/console/nmrihserver-console.log <==
 hl2_episodic                             : 0        : , "sv", "rep"    :
 host_flush_threshold                     : 20       :                  : Memory threshold below which the host should flush caches between server instances
 host_framerate                           : 0        :                  : Set to lock per-frame time elapse.
@@ -935,6 +940,11 @@ r_hunkalloclightmaps                     : 1        :                  :
 r_hwmorph                                : 1        : , "cheat"        :
 r_itemblinkmax                           : 0        : , "cheat"        :
 r_itemblinkrate                          : 4        : , "cheat"        :
+
+==> /data/log/script/nmrihserver-script.log <==
+Dec 06 06:47:49.439 nmrihserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/nmrihserver-console.log <==
 r_JeepViewDampenDamp                     : 1        : , "sv", "cheat", "nf", "rep" :
 r_JeepViewDampenFreq                     : 7        : , "sv", "cheat", "nf", "rep" :
 r_JeepViewZHeight                        : 10       : , "sv", "cheat", "nf", "rep" :
