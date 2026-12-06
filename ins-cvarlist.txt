@@ -1,5 +1,10 @@
 cvar list
 --------------
+
+==> /data/log/script/insserver-script.log <==
+Dec 06 06:38:12.116 insserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/insserver-console.log <==
 _resetgamestats                          : cmd      :                  : Erases current game stats and writes out a blank stats file
 _restart                                 : cmd      :                  : Shutdown and restart the engine.
 achievement_debug                        : 0        : , "sv", "cheat", "rep" : Turn on achievement debug msgs.
@@ -998,7 +1003,7 @@ mp_spawns_per_frame                      : 6        : , "sv"           : Maximum
 mp_spectator_allow_chase                 : 1        : , "a", "sv", "rep" : When set to 0, chase camera in spectator mode is disabled
 mp_strike_capture_time_extension         : 180      : , "a", "sv"      : How long (in seconds) the round should be extended for after a capture.
 mp_strike_capture_wave_decrement         : 1        : , "a", "sv"      : How many waves to deduct from defenders when a cache is blown
-mp_supply_gain                           : 0        : , "sv", "nf", "rep" : Whether players earn supply throughout the course of a round depending on actions
+mp_supply_gain                           : 1        : , "sv", "nf", "rep" : Whether players earn supply throughout the course of a round depending on actions
 mp_supply_gain_kill_assist_amount        : 1        : , "sv", "nf", "rep" : Once threshold is reached, how much supply is earned
 mp_supply_gain_kill_assist_threshold     : 5        : , "sv", "nf", "rep" : Total kills/assists to earn before being rewarded
 mp_supply_gain_obj_cap                   : 1        : , "sv", "nf", "rep" : Amount of supply players earn by capturing a point
@@ -1088,7 +1093,7 @@ namelockid                               : cmd      :                  : Prevent
 nav_add_to_selected_set                  : cmd      :                  : Add current area to the selected set.
 nav_add_to_selected_set_by_id            : cmd      :                  : Add specified area id to the selected set.
 nav_analyze                              : cmd      :                  : Re-analyze the current Navigation Mesh and save it to disk.
-nav_area_bgcolor                         : -126562816.000 : , "sv", "cheat"  : RGBA color to draw as the background color for nav areas while editing.
+nav_area_bgcolor                         : -190152256.000 : , "sv", "cheat"  : RGBA color to draw as the background color for nav areas while editing.
 nav_area_max_size                        : 50       : , "sv", "cheat"  : Max area size created in nav generation
 nav_avoid                                : cmd      :                  : Toggles the 'avoid this area when possible' flag used by the AI system.
 nav_begin_area                           : cmd      :                  : Defines a corner of a new Area or Ladder. To complete the Area or Ladder, drag the opposite corner to the desired location and
@@ -1185,8 +1190,8 @@ nav_select_orphans                       : cmd      :                  : Adds al
 nav_select_overlapping                   : cmd      :                  : Selects nav areas that are overlapping others.
 nav_select_radius                        : cmd      :                  : Adds all areas in a radius to the selection set
 nav_select_stairs                        : cmd      :                  : Adds all stairway areas to the selected set
-nav_selected_set_border_color            : 427076864.000 : , "sv", "cheat"  : Color used to draw the selected set borders while editing.
-nav_selected_set_color                   : -2034485760.000 : , "sv", "cheat"  : Color used to draw the selected set background while editing.
+nav_selected_set_border_color            : 363469120.000 : , "sv", "cheat"  : Color used to draw the selected set borders while editing.
+nav_selected_set_color                   : -1973255552.000 : , "sv", "cheat"  : Color used to draw the selected set background while editing.
 nav_set_place_mode                       : cmd      :                  : Sets the editor into or out of Place mode. Place mode allows labelling of Area with Place names.
 nav_shift                                : cmd      :                  : Shifts the selected areas by the specified amount
 nav_show_approach_points                 : 0        : , "sv", "cheat"  : Show Approach Points in the Navigation Mesh.
@@ -1897,7 +1902,6 @@ sv_noclipaccelerate                      : 5        : , "a", "sv", "nf", "rep" :
 sv_noclipduringpause                     : 0        : , "sv", "cheat", "rep" : If cheats are enabled, then you can noclip with the game paused (for doing screenshots, etc.).
 sv_noclipspeed                           : 5        : , "a", "sv", "nf", "rep" :
 sv_nwi_backend                           : 0        : , "sv", "rep"    :
-sv_nwi_backend_submit                    : 1        : , "sv"           :
 sv_optimizedmovement                     : 1        : , "sv", "rep"    :
 sv_parallel_packentities                 : 1        :                  :
 sv_parallel_sendsnapshot                 : 1        :                  :
@@ -2271,4 +2275,4 @@ xlsp_force_dc_name                       : 0        :                  : Restric
 z_added_light_max                        : 0        : , "sv", "rep"    :
 z_added_light_min                        : 0        : , "sv", "rep"    :
 --------------
-2270 total convars/concommands
+2269 total convars/concommands
