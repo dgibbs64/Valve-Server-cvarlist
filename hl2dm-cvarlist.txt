@@ -1,5 +1,10 @@
 cvar list
 --------------
+
+==> /data/log/script/hl2dmserver-script.log <==
+Dec 06 02:16:06.245 hl2dmserver: SEND: INFO: LinuxGSM version: v26.6.0
+
+==> /data/log/console/hl2dmserver-console.log <==
 _resetgamestats                          : cmd      :                  : Erases current game stats and writes out a blank stats file
 _restart                                 : cmd      :                  : Shutdown and restart the engine.
 achievement_debug                        : 0        : , "sv", "cheat", "rep" : Turn on achievement debug msgs.
@@ -505,6 +510,11 @@ mat_debugalttab                          : 0        : , "cheat"        :
 mat_debugdepth                           : 0        :                  :
 mat_depthbias_decal                      : -262144  : , "cheat"        :
 mat_depthbias_normal                     : 0        : , "cheat"        :
+
+==> /data/log/script/hl2dmserver-script.log <==
+Dec 06 02:16:06.249 hl2dmserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/hl2dmserver-console.log <==
 mat_depthbias_shadowmap                  : 0        : , "cheat"        :
 mat_diffuse                              : 1        : , "cheat"        :
 mat_drawflat                             : 0        : , "cheat"        :
