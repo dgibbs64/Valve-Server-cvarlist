@@ -188,9 +188,423 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 06:53:20.768 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 06:53:20.771 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 06:53:40.872 nsserver: CORE: PASS: Using cached IP as public IP address
+Dec 13 12:35:02.528 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 13 12:35:02.531 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 13 12:35:20.226 nsserver: CORE: PASS: Using cached IP as public IP address
+Dec 13 12:35:20.825 nsserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 13 12:35:22.516 nsserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 13 12:35:22.611 nsserver: CORE: PASS: Using cached IP as public IP address
+
+==> /data/log/console/nsserver-console.log <==
+cvarlist
+
+==> /data/log/script/nsserver-script.log <==
+Dec 13 12:35:23.592 nsserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/nsserver-console.log <==
+CVar List
+--------------
+_sv_override_scientist_mdl :        0
+bannedcfgfile   :        0
+clientport      :    27005
+clockwindow     :    0.500
+console         :        0, a
+coop            :        0, sv
+deathmatch      :        1, sv
+decalfrequency  :       30, sv
+developer       :        0
+disconcfgfile   :        0
+displaysoundlist :        0
+edgefriction    :        2, sv
+fakelag         :        0
+fakeloss        :        0
+fps_max         :      100, a
+fps_override    :        0, a
+host_framerate  :        0
+host_killtime   :        0
+host_limitlocal :        0
+host_profile    :        0
+host_speeds     :        0
+HostMap         :        0
+hostname        :        0
+hostport        :    27015
+hpk_maxsize     :        4, a
+ip              :        0
+ip_clientport   :        0
+ip_hostport     :        0
+logsdir         :        0
+lservercfgfile  :        0
+mapchangecfgfile :        0
+mapcyclefile    :        0
+max_queries_sec :        3, sv
+max_queries_sec_global :       30, sv
+max_queries_window :       60, sv
+motdfile        :        0
+mp_allowmonsters :        0, sv
+mp_allowspectators :        1, sv
+mp_autoconcede  :        4, sv
+mp_autocrosshair :        0, sv
+mp_blockscripts :        0, sv
+mp_chattime     :       10, sv
+mp_combattime   :       15, sv
+mp_consistency  :        0, sv
+mp_countdowntime :    0.200, sv
+mp_deathmatchmode :        0, sv
+mp_defaultteam  :        0
+mp_drawdamage   :        0, sv
+mp_eastereggchance :        5, sv
+mp_falldamage   :        1, sv
+mp_flashlight   :        1, sv
+mp_footsteps    :        1, sv
+mp_forcerespawn :        1, sv
+mp_fraglimit    :        0, sv
+mp_fragsleft    :        0, sv
+mp_friendlyfire :        0, sv
+mp_ironman      :        0, sv
+mp_ironmantime  :        2, sv
+mp_killdelay    :        3, sv
+mp_latejointime :    1.500, sv
+mp_limitteams   :        1
+mp_logdetail    :        0, sv
+mp_logecho      :        1
+mp_logfile      :        1, sv
+mp_mapvoteratio :    0.600, sv
+mp_minvotesneeded :        3, sv
+mp_serverops    :        0
+mp_team1damagepercent :      100, sv
+mp_team2damagepercent :      100, sv
+mp_team3damagepercent :      100, sv
+mp_team4damagepercent :      100, sv
+mp_teamlist     :        0, sv
+mp_teamoverride :        1
+mp_teamplay     :        0, sv
+mp_timeleft     :        0, sv
+mp_timelimit    :       60, sv
+mp_tournamentmode :        0, sv
+mp_uplink       :        1, sv
+mp_votecasttime :        2, sv
+mp_votedowntime :      180, sv
+mp_votepercentneeded :    0.400, sv
+mp_weaponstay   :    0.500, sv
+multicastport   :    27025
+net_address     :        0
+net_chokeloop   :        0
+net_drawslider  :        0
+net_graph       :        0, a
+net_graphpos    :        1, a
+net_graphwidth  :      150
+net_log         :        0
+net_scale       :        5, a
+net_showdrop    :        0
+net_showpackets :        0
+pausable        :        0, sv
+port            :    27015
+rcon_password   :        0
+servercfgfile   :        0
+skill           :        1
+suitvolume      :    0.250, a
+sv_accelerate   :       10, sv
+sv_aim          :        0, a
+sv_airaccelerate :       10, sv
+sv_allow_autoaim :        0, sv
+sv_allow_dlfile :        1
+sv_allow_shaders :        0, sv
+sv_allowdownload :        1
+sv_allowupload  :        1, sv
+sv_alltalk      :        0
+sv_bounce       :        1, sv
+sv_cheats       :        0, sv
+sv_clienttrace  :    3.500, sv
+sv_contact      :        0, sv
+sv_downloadurl  :        0
+sv_enableoldqueries :        0
+sv_failuretime  :    0.500
+sv_filetransfercompression :        1
+sv_filetransfermaxsize : 10485760
+sv_filterban    :        1
+sv_friction     :        4, sv
+sv_gravity      :      800, sv
+sv_instancedbaseline :        1
+sv_lan          :        0
+sv_lan_rate     :    20000
+sv_log_onefile  :        0
+sv_log_singleplayer :        0
+sv_logbans      :        0
+sv_logblocks    :        0, sv
+sv_logrelay     :        0
+sv_logsecret    :        0
+sv_maxrate      :        0, sv
+sv_maxspeed     :     4000, sv
+sv_maxunlag     :    0.500
+sv_maxupdaterate :       30
+sv_maxvelocity  :     2000
+sv_minrate      :        0, sv
+sv_minupdaterate :       10
+sv_newunit      :        0
+sv_outofdatetime :     1800
+sv_password     :        0, sv
+sv_proxies      :        1, sv
+sv_rcon_banpenalty :        0
+sv_rcon_maxfailures :       10
+sv_rcon_minfailures :        5
+sv_rcon_minfailuretime :       30
+sv_rollangle    :        2
+sv_rollspeed    :      200
+sv_send_logos   :        1
+sv_send_resources :        1
+sv_skycolor_b   :       15
+sv_skycolor_g   :       15
+sv_skycolor_r   :       35
+sv_skyname      :        0
+sv_skyvec_x     :   -0.707
+sv_skyvec_y     :    0.707
+sv_skyvec_z     :        0
+sv_spectatormaxspeed :      500
+sv_stats        :        1
+sv_stepsize     :       18, sv
+sv_stopspeed    :      100, sv
+sv_structurelimit :      300, sv
+sv_timeout      :       60
+sv_unlag        :        1
+sv_unlagpush    :        0
+sv_unlagsamples :        1
+sv_uploadmax    :    0.500, sv
+sv_uploadmaxcount :       10, sv
+sv_use_steam_networking :        0
+sv_version      :  112.200
+sv_visiblemaxplayers :       -1
+sv_voiceenable  :        1, a, sv
+sv_wateraccelerate :       10, sv
+sv_wateramp     :        0
+sv_waterfriction :        1, sv
+sv_zmax         :    10000
+sys_ticrate     :      100
+ui_cmd_on_connect :        0
+violence_ablood :        1, a
+violence_agibs  :        0, a
+violence_hblood :        1, a
+violence_hgibs  :        0, a
+voice_inputfromfile :        0
+voice_recordtofile :        0
+voice_serverdebug :        0
+--------------
+183 Total CVars
+CvarList ? for syntax
+
+==> /data/log/script/nsserver-script.log <==
+Dec 13 12:35:23.601 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 13 12:35:23.604 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 13 12:35:24.136 nsserver: MONITOR: INFO: Checking session: CHECKING
+Dec 13 12:35:24.351 nsserver: MONITOR: PASS: Checking session: OK
+Dec 13 12:35:25.964 nsserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 13 12:35:26.350 nsserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 13 12:35:26.353 nsserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 13 12:35:26.356 nsserver: MONITOR: INFO: Players: 0/16
+Dec 13 12:35:26.359 nsserver: MONITOR: INFO: Map: ns_hera
+Dec 13 12:35:26.368 nsserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 13 12:35:26.370 nsserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 13 12:35:43.687 nsserver: CORE: PASS: Using cached IP as public IP address
+
+==> /data/log/console/nsserver-console.log <==
+cvarlist
+
+==> /data/log/script/nsserver-script.log <==
+Dec 13 12:35:44.666 nsserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/nsserver-console.log <==
+CVar List
+--------------
+_sv_override_scientist_mdl :        0
+bannedcfgfile   :        0
+clientport      :    27005
+clockwindow     :    0.500
+console         :        0, a
+coop            :        0, sv
+deathmatch      :        1, sv
+decalfrequency  :       30, sv
+developer       :        0
+disconcfgfile   :        0
+displaysoundlist :        0
+edgefriction    :        2, sv
+fakelag         :        0
+fakeloss        :        0
+fps_max         :      100, a
+fps_override    :        0, a
+host_framerate  :        0
+host_killtime   :        0
+host_limitlocal :        0
+host_profile    :        0
+host_speeds     :        0
+HostMap         :        0
+hostname        :        0
+hostport        :    27015
+hpk_maxsize     :        4, a
+ip              :        0
+ip_clientport   :        0
+ip_hostport     :        0
+logsdir         :        0
+lservercfgfile  :        0
+mapchangecfgfile :        0
+mapcyclefile    :        0
+max_queries_sec :        3, sv
+max_queries_sec_global :       30, sv
+max_queries_window :       60, sv
+motdfile        :        0
+mp_allowmonsters :        0, sv
+mp_allowspectators :        1, sv
+mp_autoconcede  :        4, sv
+mp_autocrosshair :        0, sv
+mp_blockscripts :        0, sv
+mp_chattime     :       10, sv
+mp_combattime   :       15, sv
+mp_consistency  :        0, sv
+mp_countdowntime :    0.200, sv
+mp_deathmatchmode :        0, sv
+mp_defaultteam  :        0
+mp_drawdamage   :        0, sv
+mp_eastereggchance :        5, sv
+mp_falldamage   :        1, sv
+mp_flashlight   :        1, sv
+mp_footsteps    :        1, sv
+mp_forcerespawn :        1, sv
+mp_fraglimit    :        0, sv
+mp_fragsleft    :        0, sv
+mp_friendlyfire :        0, sv
+mp_ironman      :        0, sv
+mp_ironmantime  :        2, sv
+mp_killdelay    :        3, sv
+mp_latejointime :    1.500, sv
+mp_limitteams   :        1
+mp_logdetail    :        0, sv
+mp_logecho      :        1
+mp_logfile      :        1, sv
+mp_mapvoteratio :    0.600, sv
+mp_minvotesneeded :        3, sv
+mp_serverops    :        0
+mp_team1damagepercent :      100, sv
+mp_team2damagepercent :      100, sv
+mp_team3damagepercent :      100, sv
+mp_team4damagepercent :      100, sv
+mp_teamlist     :        0, sv
+mp_teamoverride :        1
+mp_teamplay     :        0, sv
+mp_timeleft     :        0, sv
+mp_timelimit    :       60, sv
+mp_tournamentmode :        0, sv
+mp_uplink       :        1, sv
+mp_votecasttime :        2, sv
+mp_votedowntime :      180, sv
+mp_votepercentneeded :    0.400, sv
+mp_weaponstay   :    0.500, sv
+multicastport   :    27025
+net_address     :        0
+net_chokeloop   :        0
+net_drawslider  :        0
+net_graph       :        0, a
+net_graphpos    :        1, a
+net_graphwidth  :      150
+net_log         :        0
+net_scale       :        5, a
+net_showdrop    :        0
+net_showpackets :        0
+pausable        :        0, sv
+port            :    27015
+rcon_password   :        0
+servercfgfile   :        0
+skill           :        1
+suitvolume      :    0.250, a
+sv_accelerate   :       10, sv
+sv_aim          :        0, a
+sv_airaccelerate :       10, sv
+sv_allow_autoaim :        0, sv
+sv_allow_dlfile :        1
+sv_allow_shaders :        0, sv
+sv_allowdownload :        1
+sv_allowupload  :        1, sv
+sv_alltalk      :        0
+sv_bounce       :        1, sv
+sv_cheats       :        0, sv
+sv_clienttrace  :    3.500, sv
+sv_contact      :        0, sv
+sv_downloadurl  :        0
+sv_enableoldqueries :        0
+sv_failuretime  :    0.500
+sv_filetransfercompression :        1
+sv_filetransfermaxsize : 10485760
+sv_filterban    :        1
+sv_friction     :        4, sv
+sv_gravity      :      800, sv
+sv_instancedbaseline :        1
+sv_lan          :        0
+sv_lan_rate     :    20000
+sv_log_onefile  :        0
+sv_log_singleplayer :        0
+sv_logbans      :        0
+sv_logblocks    :        0, sv
+sv_logrelay     :        0
+sv_logsecret    :        0
+sv_maxrate      :        0, sv
+sv_maxspeed     :     4000, sv
+sv_maxunlag     :    0.500
+sv_maxupdaterate :       30
+sv_maxvelocity  :     2000
+sv_minrate      :        0, sv
+sv_minupdaterate :       10
+sv_newunit      :        0
+sv_outofdatetime :     1800
+sv_password     :        0, sv
+sv_proxies      :        1, sv
+sv_rcon_banpenalty :        0
+sv_rcon_maxfailures :       10
+sv_rcon_minfailures :        5
+sv_rcon_minfailuretime :       30
+sv_rollangle    :        2
+sv_rollspeed    :      200
+sv_send_logos   :        1
+sv_send_resources :        1
+sv_skycolor_b   :       15
+sv_skycolor_g   :       15
+sv_skycolor_r   :       35
+sv_skyname      :        0
+sv_skyvec_x     :   -0.707
+sv_skyvec_y     :    0.707
+sv_skyvec_z     :        0
+sv_spectatormaxspeed :      500
+sv_stats        :        1
+sv_stepsize     :       18, sv
+sv_stopspeed    :      100, sv
+sv_structurelimit :      300, sv
+sv_timeout      :       60
+sv_unlag        :        1
+sv_unlagpush    :        0
+sv_unlagsamples :        1
+sv_uploadmax    :    0.500, sv
+sv_uploadmaxcount :       10, sv
+sv_use_steam_networking :        0
+sv_version      :  112.200
+sv_visiblemaxplayers :       -1
+sv_voiceenable  :        1, a, sv
+sv_wateraccelerate :       10, sv
+sv_wateramp     :        0
+sv_waterfriction :        1, sv
+sv_zmax         :    10000
+sys_ticrate     :      100
+ui_cmd_on_connect :        0
+violence_ablood :        1, a
+violence_agibs  :        0, a
+violence_hblood :        1, a
+violence_hgibs  :        0, a
+voice_inputfromfile :        0
+voice_recordtofile :        0
+voice_serverdebug :        0
+--------------
+183 Total CVars
+CvarList ? for syntax
+
+==> /data/log/script/nsserver-script.log <==
+Dec 13 12:35:44.675 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 13 12:35:44.678 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 13 12:36:04.760 nsserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/nsserver-console.log <==
 cvarlist
@@ -384,236 +798,14 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 06:53:41.944 nsserver: SEND: PASS: Command "cvarlist" sent to console
-Dec 06 06:53:41.955 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 06:53:41.959 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 06:54:02.610 nsserver: CORE: PASS: Using cached IP as public IP address
-Dec 06 06:54:02.680 nsserver: CORE: PASS: Using cached IP as public IP address
+Dec 13 12:36:05.736 nsserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 13 12:36:05.745 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 13 12:36:05.747 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 13 12:36:25.829 nsserver: CORE: PASS: Using cached IP as public IP address
+Dec 13 12:36:26.435 nsserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/nsserver-console.log <==
 cvarlist
-CVar List
---------------
-_sv_override_scientist_mdl :        0
-bannedcfgfile   :        0
-clientport      :    27005
-clockwindow     :    0.500
-console         :        0, a
-coop            :        0, sv
-deathmatch      :        1, sv
-decalfrequency  :       30, sv
-developer       :        0
-disconcfgfile   :        0
-displaysoundlist :        0
-edgefriction    :        2, sv
-fakelag         :        0
-fakeloss        :        0
-fps_max         :      100, a
-fps_override    :        0, a
-host_framerate  :        0
-host_killtime   :        0
-host_limitlocal :        0
-host_profile    :        0
-host_speeds     :        0
-
-==> /data/log/script/nsserver-script.log <==
-Dec 06 06:54:03.131 nsserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/nsserver-console.log <==
-HostMap         :        0
-hostname        :        0
-hostport        :    27015
-hpk_maxsize     :        4, a
-ip              :        0
-ip_clientport   :        0
-ip_hostport     :        0
-logsdir         :        0
-lservercfgfile  :        0
-mapchangecfgfile :        0
-mapcyclefile    :        0
-max_queries_sec :        3, sv
-max_queries_sec_global :       30, sv
-max_queries_window :       60, sv
-motdfile        :        0
-mp_allowmonsters :        0, sv
-mp_allowspectators :        1, sv
-mp_autoconcede  :        4, sv
-mp_autocrosshair :        0, sv
-mp_blockscripts :        0, sv
-mp_chattime     :       10, sv
-mp_combattime   :       15, sv
-mp_consistency  :        0, sv
-mp_countdowntime :    0.200, sv
-mp_deathmatchmode :        0, sv
-mp_defaultteam  :        0
-mp_drawdamage   :        0, sv
-mp_eastereggchance :        5, sv
-mp_falldamage   :        1, sv
-mp_flashlight   :        1, sv
-mp_footsteps    :        1, sv
-mp_forcerespawn :        1, sv
-mp_fraglimit    :        0, sv
-mp_fragsleft    :        0, sv
-mp_friendlyfire :        0, sv
-mp_ironman      :        0, sv
-mp_ironmantime  :        2, sv
-mp_killdelay    :        3, sv
-mp_latejointime :    1.500, sv
-mp_limitteams   :        1
-mp_logdetail    :        0, sv
-mp_logecho      :        1
-mp_logfile      :        1, sv
-mp_mapvoteratio :    0.600, sv
-mp_minvotesneeded :        3, sv
-mp_serverops    :        0
-mp_team1damagepercent :      100, sv
-mp_team2damagepercent :      100, sv
-mp_team3damagepercent :      100, sv
-mp_team4damagepercent :      100, sv
-mp_teamlist     :        0, sv
-mp_teamoverride :        1
-mp_teamplay     :        0, sv
-mp_timeleft     :        0, sv
-mp_timelimit    :       60, sv
-mp_tournamentmode :        0, sv
-mp_uplink       :        1, sv
-mp_votecasttime :        2, sv
-mp_votedowntime :      180, sv
-mp_votepercentneeded :    0.400, sv
-mp_weaponstay   :    0.500, sv
-multicastport   :    27025
-net_address     :        0
-net_chokeloop   :        0
-net_drawslider  :        0
-net_graph       :        0, a
-net_graphpos    :        1, a
-net_graphwidth  :      150
-net_log         :        0
-net_scale       :        5, a
-net_showdrop    :        0
-net_showpackets :        0
-pausable        :        0, sv
-port            :    27015
-rcon_password   :        0
-servercfgfile   :        0
-skill           :        1
-suitvolume      :    0.250, a
-sv_accelerate   :       10, sv
-sv_aim          :        0, a
-sv_airaccelerate :       10, sv
-sv_allow_autoaim :        0, sv
-sv_allow_dlfile :        1
-sv_allow_shaders :        0, sv
-sv_allowdownload :        1
-sv_allowupload  :        1, sv
-sv_alltalk      :        0
-sv_bounce       :        1, sv
-sv_cheats       :        0, sv
-sv_clienttrace  :    3.500, sv
-sv_contact      :        0, sv
-sv_downloadurl  :        0
-sv_enableoldqueries :        0
-sv_failuretime  :    0.500
-sv_filetransfercompression :        1
-sv_filetransfermaxsize : 10485760
-sv_filterban    :        1
-sv_friction     :        4, sv
-sv_gravity      :      800, sv
-sv_instancedbaseline :        1
-sv_lan          :        0
-sv_lan_rate     :    20000
-sv_log_onefile  :        0
-sv_log_singleplayer :        0
-sv_logbans      :        0
-sv_logblocks    :        0, sv
-sv_logrelay     :        0
-sv_logsecret    :        0
-sv_maxrate      :        0, sv
-sv_maxspeed     :     4000, sv
-sv_maxunlag     :    0.500
-sv_maxupdaterate :       30
-sv_maxvelocity  :     2000
-sv_minrate      :        0, sv
-sv_minupdaterate :       10
-sv_newunit      :        0
-sv_outofdatetime :     1800
-sv_password     :        0, sv
-sv_proxies      :        1, sv
-sv_rcon_banpenalty :        0
-sv_rcon_maxfailures :       10
-sv_rcon_minfailures :        5
-sv_rcon_minfailuretime :       30
-sv_rollangle    :        2
-sv_rollspeed    :      200
-sv_send_logos   :        1
-sv_send_resources :        1
-sv_skycolor_b   :       15
-sv_skycolor_g   :       15
-sv_skycolor_r   :       35
-sv_skyname      :        0
-sv_skyvec_x     :   -0.707
-sv_skyvec_y     :    0.707
-sv_skyvec_z     :        0
-sv_spectatormaxspeed :      500
-sv_stats        :        1
-sv_stepsize     :       18, sv
-sv_stopspeed    :      100, sv
-sv_structurelimit :      300, sv
-sv_timeout      :       60
-sv_unlag        :        1
-sv_unlagpush    :        0
-sv_unlagsamples :        1
-sv_uploadmax    :    0.500, sv
-sv_uploadmaxcount :       10, sv
-sv_use_steam_networking :        0
-sv_version      :  112.200
-sv_visiblemaxplayers :       -1
-sv_voiceenable  :        1, a, sv
-sv_wateraccelerate :       10, sv
-sv_wateramp     :        0
-sv_waterfriction :        1, sv
-sv_zmax         :    10000
-sys_ticrate     :      100
-ui_cmd_on_connect :        0
-violence_ablood :        1, a
-violence_agibs  :        0, a
-violence_hblood :        1, a
-violence_hgibs  :        0, a
-voice_inputfromfile :        0
-voice_recordtofile :        0
-voice_serverdebug :        0
---------------
-183 Total CVars
-CvarList ? for syntax
-
-==> /data/log/script/nsserver-script.log <==
-Dec 06 06:54:03.143 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 06:54:03.146 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 06:54:03.536 nsserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 06:54:05.459 nsserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 06 06:54:07.856 nsserver: MONITOR: INFO: Checking session: CHECKING
-Dec 06 06:54:07.303 nsserver: MONITOR: PASS: Checking session: OK
-Dec 06 06:54:08.918 nsserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
-
-==> /data/log/console/nsserver-console.log <==
-[S_API FAIL] Tried to access Steam interface SteamNetworkingUtils004 before SteamAPI_Init succeeded.
-
-==> /data/log/script/nsserver-script.log <==
-Dec 06 06:54:09.339 nsserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Dec 06 06:54:09.343 nsserver: MONITOR: INFO: Server name: LinuxGSM
-Dec 06 06:54:09.347 nsserver: MONITOR: INFO: Players: 0/16
-Dec 06 06:54:09.350 nsserver: MONITOR: INFO: Map: ns_hera
-Dec 06 06:54:09.362 nsserver: MONITOR: INFO: LinuxGSM version: v26.6.0
-Dec 06 06:54:09.365 nsserver: MONITOR: PASS: core_exit.sh exiting with code: 0
-Dec 06 06:54:23.245 nsserver: CORE: PASS: Using cached IP as public IP address
-
-==> /data/log/console/nsserver-console.log <==
-cvarlist
-
-==> /data/log/script/nsserver-script.log <==
-Dec 06 06:54:24.317 nsserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/nsserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -804,206 +996,17 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/nsserver-script.log <==
-Dec 06 06:54:24.328 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 06:54:24.331 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 06 06:54:44.432 nsserver: CORE: PASS: Using cached IP as public IP address
-
-==> /data/log/console/nsserver-console.log <==
-cvarlist
-CVar List
---------------
-_sv_override_scientist_mdl :        0
-bannedcfgfile   :        0
-clientport      :    27005
-clockwindow     :    0.500
-console         :        0, a
-coop            :        0, sv
-deathmatch      :        1, sv
-decalfrequency  :       30, sv
-developer       :        0
-disconcfgfile   :        0
-displaysoundlist :        0
-edgefriction    :        2, sv
-fakelag         :        0
-fakeloss        :        0
-fps_max         :      100, a
-fps_override    :        0, a
-host_framerate  :        0
-host_killtime   :        0
-host_limitlocal :        0
-host_profile    :        0
-host_speeds     :        0
-HostMap         :        0
-hostname        :        0
-hostport        :    27015
-hpk_maxsize     :        4, a
-ip              :        0
-ip_clientport   :        0
-ip_hostport     :        0
-logsdir         :        0
-lservercfgfile  :        0
-mapchangecfgfile :        0
-mapcyclefile    :        0
-max_queries_sec :        3, sv
-max_queries_sec_global :       30, sv
-max_queries_window :       60, sv
-motdfile        :        0
-mp_allowmonsters :        0, sv
-mp_allowspectators :        1, sv
-mp_autoconcede  :        4, sv
-mp_autocrosshair :        0, sv
-mp_blockscripts :        0, sv
-mp_chattime     :       10, sv
-mp_combattime   :       15, sv
-mp_consistency  :        0, sv
-mp_countdowntime :    0.200, sv
-mp_deathmatchmode :        0, sv
-mp_defaultteam  :        0
-mp_drawdamage   :        0, sv
-mp_eastereggchance :        5, sv
-mp_falldamage   :        1, sv
-mp_flashlight   :        1, sv
-mp_footsteps    :        1, sv
-mp_forcerespawn :        1, sv
-mp_fraglimit    :        0, sv
-mp_fragsleft    :        0, sv
-mp_friendlyfire :        0, sv
-mp_ironman      :        0, sv
-mp_ironmantime  :        2, sv
-mp_killdelay    :        3, sv
-mp_latejointime :    1.500, sv
-mp_limitteams   :        1
-mp_logdetail    :        0, sv
-mp_logecho      :        1
-mp_logfile      :        1, sv
-mp_mapvoteratio :    0.600, sv
-mp_minvotesneeded :        3, sv
-mp_serverops    :        0
-mp_team1damagepercent :      100, sv
-mp_team2damagepercent :      100, sv
-mp_team3damagepercent :      100, sv
-mp_team4damagepercent :      100, sv
-mp_teamlist     :        0, sv
-mp_teamoverride :        1
-mp_teamplay     :        0, sv
-mp_timeleft     :        0, sv
-mp_timelimit    :       60, sv
-mp_tournamentmode :        0, sv
-mp_uplink       :        1, sv
-mp_votecasttime :        2, sv
-mp_votedowntime :      180, sv
-mp_votepercentneeded :    0.400, sv
-mp_weaponstay   :    0.500, sv
-multicastport   :    27025
-net_address     :        0
-net_chokeloop   :        0
-net_drawslider  :        0
-net_graph       :        0, a
-net_graphpos    :        1, a
-net_graphwidth  :      150
-net_log         :        0
-net_scale       :        5, a
-net_showdrop    :        0
-net_showpackets :        0
-pausable        :        0, sv
-port            :    27015
-rcon_password   :        0
-servercfgfile   :        0
-skill           :        1
-suitvolume      :    0.250, a
-sv_accelerate   :       10, sv
-sv_aim          :        0, a
-sv_airaccelerate :       10, sv
-sv_allow_autoaim :        0, sv
-sv_allow_dlfile :        1
-sv_allow_shaders :        0, sv
-sv_allowdownload :        1
-sv_allowupload  :        1, sv
-sv_alltalk      :        0
-sv_bounce       :        1, sv
-sv_cheats       :        0, sv
-sv_clienttrace  :    3.500, sv
-sv_contact      :        0, sv
-sv_downloadurl  :        0
-sv_enableoldqueries :        0
-sv_failuretime  :    0.500
-sv_filetransfercompression :        1
-sv_filetransfermaxsize : 10485760
-sv_filterban    :        1
-sv_friction     :        4, sv
-sv_gravity      :      800, sv
-sv_instancedbaseline :        1
-sv_lan          :        0
-sv_lan_rate     :    20000
-sv_log_onefile  :        0
-sv_log_singleplayer :        0
-sv_logbans      :        0
-sv_logblocks    :        0, sv
-sv_logrelay     :        0
-sv_logsecret    :        0
-sv_maxrate      :        0, sv
-sv_maxspeed     :     4000, sv
-sv_maxunlag     :    0.500
-sv_maxupdaterate :       30
-sv_maxvelocity  :     2000
-sv_minrate      :        0, sv
-sv_minupdaterate :       10
-sv_newunit      :        0
-sv_outofdatetime :     1800
-sv_password     :        0, sv
-sv_proxies      :        1, sv
-sv_rcon_banpenalty :        0
-sv_rcon_maxfailures :       10
-sv_rcon_minfailures :        5
-sv_rcon_minfailuretime :       30
-sv_rollangle    :        2
-sv_rollspeed    :      200
-sv_send_logos   :        1
-sv_send_resources :        1
-sv_skycolor_b   :       15
-sv_skycolor_g   :       15
-sv_skycolor_r   :       35
-sv_skyname      :        0
-sv_skyvec_x     :   -0.707
-sv_skyvec_y     :    0.707
-sv_skyvec_z     :        0
-sv_spectatormaxspeed :      500
-sv_stats        :        1
-sv_stepsize     :       18, sv
-sv_stopspeed    :      100, sv
-sv_structurelimit :      300, sv
-sv_timeout      :       60
-sv_unlag        :        1
-sv_unlagpush    :        0
-sv_unlagsamples :        1
-sv_uploadmax    :    0.500, sv
-sv_uploadmaxcount :       10, sv
-sv_use_steam_networking :        0
-sv_version      :  112.200
-sv_visiblemaxplayers :       -1
-sv_voiceenable  :        1, a, sv
-sv_wateraccelerate :       10, sv
-sv_wateramp     :        0
-sv_waterfriction :        1, sv
-sv_zmax         :    10000
-sys_ticrate     :      100
-ui_cmd_on_connect :        0
-
-==> /data/log/script/nsserver-script.log <==
-Dec 06 06:54:45.501 nsserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/nsserver-console.log <==
-violence_ablood :        1, a
-violence_agibs  :        0, a
-violence_hblood :        1, a
-violence_hgibs  :        0, a
-voice_inputfromfile :        0
-voice_recordtofile :        0
-voice_serverdebug :        0
---------------
-183 Total CVars
-CvarList ? for syntax
-
-==> /data/log/script/nsserver-script.log <==
-Dec 06 06:54:45.513 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 06 06:54:45.516 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 13 12:36:26.808 nsserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 13 12:36:26.817 nsserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 13 12:36:26.820 nsserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 13 12:36:27.236 nsserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 13 12:36:28.990 nsserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 13 12:36:30.610 nsserver: MONITOR: INFO: Checking session: CHECKING
+Dec 13 12:36:30.824 nsserver: MONITOR: PASS: Checking session: OK
+Dec 13 12:36:32.436 nsserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 13 12:36:32.824 nsserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 13 12:36:32.827 nsserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 13 12:36:32.830 nsserver: MONITOR: INFO: Players: 0/16
+Dec 13 12:36:32.833 nsserver: MONITOR: INFO: Map: ns_hera
+Dec 13 12:36:32.842 nsserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 13 12:36:32.845 nsserver: MONITOR: PASS: core_exit.sh exiting with code: 0
