@@ -1209,6 +1209,11 @@ sv_logblocks                             : 0        :                  : If true
 sv_logdownloadlist                       : 1        :                  :
 sv_logecho                               : 1        : , "a"            : Echo log information to the console.
 sv_logfile                               : 1        : , "a"            : Log server information in the log file.
+
+==> /data/log/script/iosserver-script.log <==
+Dec 13 12:25:03.488 iosserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/iosserver-console.log <==
 sv_logfilecompress                       : 0        : , "a"            : Gzip compress logfile and rename to logfilename.log.gz on close.
 sv_logfilename_format                    : 0        : , "a"            : Log filename format. See strftime for formatting codes.
 sv_logflush                              : 0        : , "a"            : Flush the log file to disk on each write (slow).
