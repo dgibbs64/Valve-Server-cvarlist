@@ -71,11 +71,6 @@ ai_shot_bias_max                         : 1        : , "sv", "rep"    :
 ai_shot_bias_min                         : -1       : , "sv", "rep"    :
 ai_shot_stats                            : 0        : , "sv"           :
 ai_shot_stats_term                       : 1000     : , "sv"           :
-
-==> /data/log/script/zmrserver-script.log <==
-Dec 06 03:10:10.685 zmrserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/zmrserver-console.log <==
 ai_show_connect                          : cmd      :                  : Displays the allowed connections between each node for the currently selected hull type.  Hulls are color code as follows:  Green  - ground movement   Blue  - jumping movement  Cyan  - flying movement  Magenta - climbing movement  Red  - connection disabled
 ai_show_connect_fly                      : cmd      :                  : Displays the allowed connections between each node for the currently selected hull type.  Hulls are color code as follows:  Green  - ground movement   Blue  - jumping movement  Cyan  - flying movement  Magenta - climbing movement  Red  - connection disabled
 ai_show_connect_jump                     : cmd      :                  : Displays the allowed connections between each node for the currently selected hull type.  Hulls are color code as follows:  Green  - ground movement   Blue  - jumping movement  Cyan  - flying movement  Magenta - climbing movement  Red  - connection disabled
