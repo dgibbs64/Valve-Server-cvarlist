@@ -161,11 +161,6 @@ director_music_dynamic_mobstop_size      : 8        : , "sv", "cheat"  : When a 
 director_music_dynamic_scanmobstop_size  : 3        : , "sv", "cheat"  : When see less than this many of a mob, music stops
 director_must_create_all_scavenge_items  : 0        : , "sv", "cheat"  :
 director_no_bosses                       : 0        : , "sv", "cheat"  : Disable boss spawns
-
-==> /data/log/script/l4d2server-script.log <==
-Dec 06 02:29:38.289 l4d2server: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/l4d2server-console.log <==
 director_no_death_check                  : 0        : , "sv", "cheat"  : Disable survivor team death ending scenario
 director_no_mobs                         : 0        : , "sv", "cheat"  : Disable mob rushes
 director_no_specials                     : 0        : , "sv", "cheat"  : Disable PZ spawns
