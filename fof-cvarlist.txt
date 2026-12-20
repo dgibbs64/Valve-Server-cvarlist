@@ -319,7 +319,11 @@ fof_course_script                        : 0        : , "sv"           :
 fof_debug_printcoords                    : cmd      :                  :
 fof_debug_respawns                       : 0        : , "sv"           :
 fof_debug_respawns_probemap              : cmd      :                  :
-fof_gunshot_wallocclusion                : 1        : , "sv", "rep"    :
+fof_debug_thrown_blade                   : 0        : , "sv"           : 1: log where a thrown axe / machete / knife puts its pickable weapon and where it goes after
+fof_explosion_wallocclusion              : 1        : , "sv"           : Explosions lose volume with walls and distance
+fof_ghosthits_dump                       : cmd      :                  : Print the ghost hit statistics of this match so far (sv_fof_ghosthits). Leaves out the last few seconds. fof_ghosthits_dump 2: also append them to ghosthits.txt in the mod folder.
+fof_ghosthits_reset                      : cmd      :                  : Start the ghost hit statistics over (sv_fof_ghosthits).
+fof_gunshot_wallocclusion                : 1        : , "sv", "rep"    : Weapon sounds of other players lose volume with walls and distance
 fof_mpbot_add                            : cmd      :                  : Add a multiplayer bot. Usage: fof_mpbot_add [style: rush|defensive|gunslinger|sniper|dynamiter|thrower|0-5|random] [team]
 fof_mpbot_crate_guard                    : 1        : , "sv"           : How keen multiplayer bots are to camp crates (choke points): 0 never, 1 normal, 2 a lot
 fof_mpbot_debug                          : 0        : , "sv"           : 1: console decisions, 2: + overlays (path, threats, look)
@@ -529,6 +533,7 @@ hammer_update_entity                     : cmd      :                  : Updates
 hammer_update_safe_entities              : cmd      :                  : Updates entities in the map that can safely be updated (don't have parents or are affected by constraints). Also excludes entities mentioned in any hammer_updateignorelist objects in this map.
 hap_airboat_gun_mag                      : 3        : , "sv"           :
 help                                     : cmd      :                  : Find help about a convar/concommand.
+hide_server                              : 0        : , "sv"           : Whether the server should be hidden from the master server
 hl2_darkness_flashlight_factor           : 1        : , "sv"           :
 hl2_episodic                             : 0        : , "sv", "rep"    :
 hl2_normspeed                            : 190      : , "sv", "rep"    :
@@ -693,7 +698,12 @@ mem_test                                 : cmd      :                  :
 mem_test_each_frame                      : 0        :                  : Run heap check at end of every frame
 mem_test_every_n_seconds                 : 0        :                  : Run heap check at a specified interval
 mem_vcollide                             : cmd      :                  : Dumps the memory used by vcollides
-memory                                   : cmd      :                  : Print memory stats.
+memory                                   : cmd      :
+==> /data/log/script/fofserver-script.log <==
+Dec 20 04:25:39.730 fofserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/fofserver-console.log <==
+     : Print memory stats.
 memory_diff                              : cmd      :                  : show memory stats relative to snapshot
 memory_list                              : cmd      :                  : dump memory list (linux only)
 memory_mark                              : cmd      :                  : snapshot current allocation status
@@ -1584,6 +1594,7 @@ suitvolume                               : 0        : , "a", "sv"      :
 surfaceprop                              : cmd      :                  : Reports the surface properties at the cursor
 sv_allow_color_correction                : 1        : , "rep"          : Allow or disallow clients to use color correction on this server.
 sv_allow_point_servercommand             : 0        : , "sv"           : Allow use of point_servercommand entities in map. Potentially dangerous for untrusted maps.   disallow : Always disallow   always   : Allow for all maps
+sv_allow_server_adverisement_to_master_server : 1        :                  :
 sv_allow_voice_from_file                 : 1        : , "rep"          : Allow or disallow clients from using voice_inputfromfile on this server.
 sv_allow_votes                           : 1        : , "sv"           : Allow voting?
 sv_allow_wait_command                    : 0        : , "rep"          : Allow or disallow the wait command on clients connected to this server.
@@ -1628,14 +1639,17 @@ sv_dump_edicts                           : cmd      :                  : Display
 sv_dumpstringtables                      : 0        : , "cheat"        :
 sv_enableoldqueries                      : 0        :                  : Enable support for old style (HL1) server queries
 sv_filterban                             : 1        :                  : Set packet filtering by IP mode
+sv_fof_ghosthits                         : 1        : , "sv", "rep"    : Collect ghost hit statistics (bullets the shooter's client predicted into a player that the server didn't hit): table in the consoles at the end of the match and with fof_ghosthits_dump. 2: the end of match table also goes to ghosthits.txt in the mod folder.
 sv_forcepreload                          : 0        : , "a"            : Force server side preloading.
 sv_friction                              : 4        : , "sv", "nf", "rep" : World friction.
+sv_friends_only                          : 0        :                  : Whether or not only friends should be allowed to join the game
 sv_gravity                               : 600      : , "sv", "nf", "rep" : World gravity.
 sv_hl2mp_weapon_respawn_time             : 90       : , "sv", "nf"     :
 sv_hudhint_sound                         : 1        : , "sv", "rep"    :
 sv_infinite_aux_power                    : 0        : , "sv", "cheat"  :
 sv_ladder_angle                          : -1       : , "sv", "rep"    : Cos of angle of incidence to ladder perpendicular for applying ladder_dampen
 sv_ladder_dampen                         : 0        : , "sv", "rep"    : Amount to dampen perpendicular movement on a ladder
+sv_lagcomp_drawn_time                    : 1        : , "sv", "cheat"  : Rewind other players to the exact time the shooter's client drew them at (CUserCmd::drawn_tick_offset), within 2 ticks of the usual whole tick. 0: the whole tick, as before.
 sv_lan                                   : 0        :                  : Server is a lan server ( no heartbeat, no authentication, no non-class C addresses )
 sv_log_onefile                           : 0        : , "a"            : Log server information to only one file.
 sv_logbans                               : 1        : , "a"            : Log server bans in the server logs.
@@ -1660,6 +1674,7 @@ sv_max_queries_sec                       : 3        :                  : Maximum
 sv_max_queries_sec_global                : 3000     :                  : Maximum queries per second to respond to from anywhere.
 sv_max_queries_window                    : 30       :                  : Window over which to average queries per second averages.
 sv_max_usercmd_move_magnitude            : 1000     : , "sv"           : Maximum move magnitude that can be requested by client.
+sv_maxclienttransfer                     : 0        :                  : Maximum net channel transfer size a client may send this server in MB. 0 uses the built-in limit.
 sv_maxcmdrate                            : 100      : , "rep"          : (If sv_mincmdrate is > 0), this sets the maximum value for cl_cmdrate.
 sv_maxrate                               : 100000   : , "rep"          : Max bandwidth rate allowed on server, 0 == unlimited
 sv_maxreplay                             : 0        :                  : Maximum replay time in seconds
@@ -1725,6 +1740,7 @@ sv_script_think_interval                 : 0        : , "sv"           :
 sv_setsteamaccount                       : cmd      :                  : token Set game server account token to use for logging in to a persistent game server account
 sv_show_crosshair_target                 : 0        : , "sv"           :
 sv_showimpacts                           : 0        : , "sv", "cheat", "rep" : Shows client (red) and server (blue) bullet impact point
+sv_showimpacts_info                      : 0        : , "sv", "cheat", "rep" : With sv_showimpacts 1: for every hit player print the pose the hitboxes were built from, on the server (moved back by lag compensation, printed to the shooter's console as [impact SV]) and on the client (as the last frame drew him, [impact CL]). Same cmd and ent = same shot.
 sv_showladders                           : 0        : , "sv"           : Show bbox and dismount points for all ladders (must be set before level load.)
 sv_showlagcompensation                   : 0        : , "sv", "cheat"  : Show lag compensated hitboxes whenever a player is lag compensated.
 sv_shutdown                              : cmd      :                  : Sets the server to shutdown next time it's empty
@@ -1870,6 +1886,7 @@ voxeltree_box                            : cmd      :                  : View en
 voxeltree_playerview                     : cmd      :                  : View entities in the voxel-tree at the player position.
 voxeltree_sphere                         : cmd      :                  : View entities in the voxel-tree inside sphere <Vector(center), float(radius)>.
 voxeltree_view                           : cmd      :                  : View entities in the voxel-tree.
+vphysics_nan_debug                       : 0        :                  :
 vprof                                    : cmd      :                  : Toggle VProf profiler
 vprof_cachemiss                          : cmd      :                  : Toggle VProf cache miss checking
 vprof_cachemiss_off                      : cmd      :                  : Turn off VProf cache miss checking
@@ -1932,4 +1949,4 @@ zombie_decaymin                          : 0        : , "sv"           :
 zombie_moanfreq                          : 1        : , "sv"           :
 zombie_stepfreq                          : 4        : , "sv"           :
 --------------
-1931 total convars/concommands
+1943 total convars/concommands
