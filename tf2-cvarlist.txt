@@ -128,6 +128,11 @@ bot_hurt                                 : cmd      :                  : Hurt a 
 bot_jump                                 : 0        : , "sv", "cheat"  : Force all bots to repeatedly jump.
 bot_kick                                 : cmd      :                  : Remove a bot by name, or an entire team ('red' or 'blue'), or all bots ('all').
 bot_kill                                 : cmd      :                  : Kills a bot. Usage: bot_kill <bot name>
+
+==> /data/log/script/tf2server-script.log <==
+Dec 20 05:41:36.796 tf2server: SEND: INFO: LinuxGSM version: v26.6.0
+
+==> /data/log/console/tf2server-console.log <==
 bot_mimic                                : 0        : , "sv"           : Bot uses usercmd of player by index.
 bot_mimic_inverse                        : 0        : , "sv"           : Bot uses usercmd of player by index.
 bot_mimic_yaw_offset                     : 180      : , "sv"           : Offsets the bot yaw.
@@ -849,6 +854,11 @@ particle_test_attach_mode                : 0        : , "sv", "cheat"  : Possibl
 particle_test_file                       : 0        : , "sv", "cheat"  : Name of the particle system to dynamically spawn
 particle_test_start                      : cmd      :                  : Dispatches the test particle system with the parameters specified in particle_test_file,  particle_test_attach_mode and particle_test_attach_param on the entity the player is looking at.  Arguments:    {entity_name} / {class_name} / no argument picks what player is looking at
 particle_test_stop                       : cmd      :                  : Stops all particle systems on the selected entities.  Arguments:    {entity_name} / {class_name} / no argument picks what player is looking at
+
+==> /data/log/script/tf2server-script.log <==
+Dec 20 05:41:36.803 tf2server: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/tf2server-console.log <==
 password                                 : 0        : , "a", "norecord" : Current server access password
 path                                     : cmd      :                  : Show the engine filesystem path.
 pause                                    : cmd      :                  : Toggle the server pause state.
