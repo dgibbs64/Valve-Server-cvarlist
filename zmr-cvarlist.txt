@@ -225,7 +225,12 @@ ent_create                               : cmd      :                  : Creates
 ent_debugkeys                            : 0        : , "sv"           :
 ent_dump                                 : cmd      :                  : Usage:    ent_dump <entity name>
 ent_fire                                 : cmd      :                  : Usage:    ent_fire <target> [action] [value] [delay]
-ent_info                                 : cmd      :                  : Usage:    ent_info <class name>
+ent_info                                 : cmd
+==> /data/log/script/zmrserver-script.log <==
+Dec 20 05:59:52.667 zmrserver: SEND: INFO: LinuxGSM version: v26.6.0
+
+==> /data/log/console/zmrserver-console.log <==
+   :                  : Usage:    ent_info <class name>
 ent_keyvalue                             : cmd      :                  : Applies the comma delimited key=value pairs to the entity with the given Hammer ID.  Format: ent_keyvalue <entity id> <key1> <value1> <key2> <value2> ... <keyN> <valueN>
 ent_messages                             : cmd      :                  : Toggles input/output message display for the selected entity(ies).  The name of the entity will be displayed as well as any messages that it sends or receives.  Arguments:    {entity_name} / {class_name} / no argument picks what player is looking at
 ent_messages_draw                        : 0        : , "sv", "cheat"  : Visualizes all entity input/output activity.
@@ -706,6 +711,11 @@ net_showsplits                           : 0        :                  : Show in
 net_showtcp                              : 0        :                  : Dump TCP stream summary to console
 net_showudp                              : 0        :                  : Dump UDP packets summary to console
 net_showudp_wire                         : 0        :                  : Show incoming packet information
+
+==> /data/log/script/zmrserver-script.log <==
+Dec 20 05:59:52.673 zmrserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/zmrserver-console.log <==
 net_splitpacket_maxrate                  : 80000    :                  : Max bytes per second when queueing splitpacket chunks
 net_splitrate                            : 1        :                  : Number of fragments for a splitpacket that can be sent per frame
 net_start                                : cmd      :                  : Inits multiplayer network sockets
