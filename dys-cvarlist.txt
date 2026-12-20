@@ -170,6 +170,11 @@ bot_aware_trade                          : 0        : , "sv", "cheat"  : ha4: th
 bot_aware_trade_range                    : 1500     : , "sv", "cheat"  : ha4: a teammate's death this close is ours to trade.
 bot_badarea_episodes                     : 3        : , "sv", "cheat"  : Stuck episodes before a nav area is excluded as a roam/hold goal.
 bot_bhop                                 : 1        : , "sv"           : Bots bunnyhop along long, straight, safe stretches of path (only with sv_newmovement 0).
+
+==> /data/log/script/dysserver-script.log <==
+Dec 20 04:18:07.585 dysserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/dysserver-console.log <==
 bot_bhop_fight                           : 1        : , "sv"           : Bots hop in fights when it pays: closing on a shotgun / melee target, escaping when hurt, dodging an incoming grenade / rocket (bot_bhop is the master switch).
 bot_body_peel                            : 1        : , "sv", "cheat"  : an enemy that shot a jacked-in teammate's body in the last 3 s scores as a top threat
 bot_body_veto_step_s                     : 0        : , "sv", "cheat"  : c1: seconds of friend_body veto before the side step (was 1.0).
@@ -203,11 +208,6 @@ bot_cyber_air_gen_rounds                 : 3        : , "sv", "cheat"  : r68: ge
 bot_cyber_air_log                        : 0        : , "sv", "cheat"  : r65: ev=cyberfly samples every 2 ticks while airborne with gravity in cyberspace
 bot_cyber_air_reject                     : 1        : , "sv", "cheat"  : r65: an infeasible glide landing is refused by the A* (0: logged only)
 bot_cyber_air_runout                     : 1        : , "sv", "cheat"  : r68: a generated landing faster than 300 u/s across its floor must still be supported where friction stops it (min(v/4, 512)u)
-
-==> /data/log/script/dysserver-script.log <==
-Dec 13 12:10:20.373 dysserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/dysserver-console.log <==
 bot_cyber_bake_fair                      : 1        : , "sv", "cheat"  : r56: in bake mode serve the target's background lattices least-CPU-first (equal shares) instead of round-robin
 bot_cyber_bake_full_s                    : 20       : , "sv", "cheat"  : r56: seconds of full-rate bake per target need
 bot_cyber_bake_ms                        : 2        : , "sv", "cheat"  : r50: per-tick lattice bake budget (ms) while no avatar is in cyberspace (<= 0.45: off)
