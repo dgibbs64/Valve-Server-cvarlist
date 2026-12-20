@@ -1217,6 +1217,7 @@ sv_max_queries_sec_global                : 3000     :                  : Maximum
 sv_max_queries_window                    : 30       :                  : Window over which to average queries per second averages.
 sv_max_usercmd_future_ticks              : 8        : , "sv"           : Prevents clients from running usercmds too far in the future. Prevents speed hacks.
 sv_max_usercmd_move_magnitude            : 1000     : , "sv"           : Maximum move magnitude that can be requested by client.
+sv_maxclienttransfer                     : 0        :                  : Maximum net channel transfer size a client may send this server in MB. 0 uses the built-in limit.
 sv_maxcmdrate                            : 66       : , "rep"          : (If sv_mincmdrate is > 0), this sets the maximum value for cl_cmdrate.
 sv_maxrate                               : 0        : , "rep"          : Max bandwidth rate allowed on server, 0 == unlimited
 sv_maxreplay                             : 0        :                  : Maximum replay time in seconds
@@ -1331,6 +1332,7 @@ sv_vote_quorum_ratio                     : 0        : , "sv", "nf"     : The min
 sv_vote_timer_allow_early_finish         : 1        : , "sv"           : If all votes are in, whether to end the vote (for debugging)
 sv_vote_timer_duration                   : 15       : , "sv"           : How long to allow voting on an issue
 sv_vote_ui_hide_disabled_issues          : 1        : , "sv"           : Suppress listing of disabled issues in the vote setup screen.
+sv_wallbug                               : 0        : , "sv", "rep"    :
 sv_wateraccelerate                       : 10       : , "sv", "nf", "rep" :
 sv_waterdist                             : 12       : , "sv", "rep"    : Vertical view fixup when eyes are near water plane.
 sv_waterfriction                         : 1        : , "sv", "nf", "rep" :
@@ -1476,4 +1478,4 @@ xbox_throttlebias                        : 100      : , "a", "sv"      :
 xbox_throttlespoof                       : 200      : , "a", "sv"      :
 xc_crouch_debounce                       : 0        : , "sv"           :
 --------------
-1475 total convars/concommands
+1477 total convars/concommands
