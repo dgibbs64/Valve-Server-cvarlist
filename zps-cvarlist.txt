@@ -374,11 +374,6 @@ g_ragdoll_maxcount                       : 8        : , "sv", "rep"    :
 g_test_new_antlion_jump                  : 1        : , "a", "sv"      :
 give                                     : cmd      :                  : Give something to our self.  Arguments: <item>
 give_item                                : cmd      :                  : Give weapon to player.  Arguments: <item_name>
-
-==> /data/log/script/zpsserver-script.log <==
-Dec 06 07:33:15.547 zpsserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/zpsserver-console.log <==
 givecurrentammo                          : cmd      :                  : Give a supply of ammo for current weapon
 global_set                               : cmd      :                  : global_set <globalname> <state>: Sets the state of the given env_global (0 = OFF, 1 = ON, 2 = DEAD).
 god                                      : cmd      :                  : Toggle. Player becomes invulnerable.
