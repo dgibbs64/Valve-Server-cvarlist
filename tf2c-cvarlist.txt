@@ -569,6 +569,11 @@ mat_wireframe                            : 0        : , "cheat"        :
 matchmakingport                          : 27025    :                  : Host Matchmaking port
 maxplayers                               : cmd      :                  : Change the maximum number of players allowed on this server.
 mem_compact                              : cmd      :                  :
+
+==> /data/log/script/tf2cserver-script.log <==
+Dec 20 05:45:11.495 tf2cserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/tf2cserver-console.log <==
 mem_dump                                 : cmd      :                  : Dump memory stats to text file.
 mem_dumpstats                            : 0        :                  : Dump current and max heap usage info to console at end of frame ( set to 2 for continuous output )
 mem_eat                                  : cmd      :                  :
