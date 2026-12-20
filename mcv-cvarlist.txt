@@ -1,10 +1,5 @@
 cvar list
 --------------
-
-==> /data/log/script/mcvserver-script.log <==
-Dec 06 07:03:15.116 mcvserver: SEND: INFO: LinuxGSM version: v26.6.0
-
-==> /data/log/console/mcvserver-console.log <==
 _resetgamestats                          : cmd      :                  : Erases current game stats and writes out a blank stats file
 _restart                                 : cmd      :                  : Shutdown and restart the engine.
 achievement_debug                        : 0        : , "sv", "cheat", "rep" : Turn on achievement debug msgs.
@@ -833,12 +828,7 @@ mp_limit_gunner_slots_big                : 99       : , "sv", "rep"    : If play
 mp_limit_gunner_slots_medium             : 99       : , "sv", "rep"    : If player count is lower than 24 then limit gunner slots to this value.
 mp_limit_gunner_slots_small              : 99       : , "sv", "rep"    : If player count is lower than 12 then limit gunner slots to this value.
 mp_limit_medic_slots_big                 : 99       : , "sv", "rep"    : If player count is bigger than 24 then limit medic slots to this value.
-mp_limit_medic_slots_medium              : 99       : , "sv", "rep"    : If player count is lower than 24 then limit medic
-==> /data/log/script/mcvserver-script.log <==
-Dec 06 07:03:15.120 mcvserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/mcvserver-console.log <==
- slots to this value.
+mp_limit_medic_slots_medium              : 99       : , "sv", "rep"    : If player count is lower than 24 then limit medic slots to this value.
 mp_limit_medic_slots_small               : 99       : , "sv", "rep"    : If player count is lower than 12 then limit medic slots to this value.
 mp_limit_radioman_slots_big              : 2        : , "sv", "rep"    : If player count bigger than 24 then limit radioman slots to this value.
 mp_limit_radioman_slots_medium           : 1        : , "sv", "rep"    : If player count is lower than 24 then limit radioman slots to this value.
@@ -2211,7 +2201,7 @@ vietnam_zombies_extraprops_price         : 1000     : , "sv", "nf", "rep" : Cost
 vietnam_zombies_extraweight_price        : 1500     : , "sv", "nf", "rep" : Cost of extra carry weight perk in zombie mode.
 vietnam_zombies_giveammo_reward          : 250      : , "sv", "nf", "rep" : Credits earned for giving ammo to another player.
 vietnam_zombies_givehealth_reward        : 250      : , "sv", "nf", "rep" : Credits earned for healing another player.
-vietnam_zombies_interim_time             : 60       : , "sv", "nf", "rep" : Duration of interim period in for Zombie Mode
+vietnam_zombies_interim_time             : 90       : , "sv", "nf", "rep" : Duration of interim period in for Zombie Mode
 vietnam_zombies_item_money_value         : 50       : , "sv", "nf", "rep" : Amount of picking and throwing money value.
 vietnam_zombies_max_props                : 9        : , "sv", "nf", "rep" : Max of placed props.
 vietnam_zombies_parachute_price          : 2000     : , "sv", "nf", "rep" : Cost of parachute perk in zombie mode.
