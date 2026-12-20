@@ -365,6 +365,11 @@ global_set                               : cmd      :                  : global_
 god                                      : cmd      :                  : Toggle. Player becomes invulnerable.
 groundlist                               : cmd      :                  : Display ground entity list <index>
 hammer_update_entity                     : cmd      :                  : Updates the entity's position/angles when in edit mode
+
+==> /data/log/script/hl2dmserver-script.log <==
+Dec 20 04:31:16.631 hl2dmserver: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/hl2dmserver-console.log <==
 hammer_update_safe_entities              : cmd      :                  : Updates entities in the map that can safely be updated (don't have parents or are affected by constraints). Also excludes entities mentioned in any hammer_updateignorelist objects in this map.
 hap_airboat_gun_mag                      : 3        : , "sv"           :
 hap_turret_mag                           : 5        : , "sv"           :
@@ -510,11 +515,6 @@ mat_diffuse                              : 1        : , "cheat"        :
 mat_drawflat                             : 0        : , "cheat"        :
 mat_dxlevel                              : 100      :                  : Current DirectX Level. Competitive play requires at least mat_dxlevel 90
 mat_enable_vrmode                        : cmd      :                  : Switches the material system to VR mode (after restart)
-
-==> /data/log/script/hl2dmserver-script.log <==
-Dec 06 06:28:59.568 hl2dmserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/hl2dmserver-console.log <==
 mat_envmapsize                           : 128      :                  :
 mat_envmaptgasize                        : 32       :                  :
 mat_evict_all                            : cmd      :                  : Evict all fine mipmaps from the gpu
@@ -1568,6 +1568,7 @@ sv_max_queries_sec                       : 3        :                  : Maximum
 sv_max_queries_sec_global                : 3000     :                  : Maximum queries per second to respond to from anywhere.
 sv_max_queries_window                    : 30       :                  : Window over which to average queries per second averages.
 sv_max_usercmd_move_magnitude            : 1000     : , "sv"           : Maximum move magnitude that can be requested by client.
+sv_maxclienttransfer                     : 0        :                  : Maximum net channel transfer size a client may send this server in MB. 0 uses the built-in limit.
 sv_maxcmdrate                            : 66       : , "rep"          : (If sv_mincmdrate is > 0), this sets the maximum value for cl_cmdrate.
 sv_maxrate                               : 0        : , "rep"          : Max bandwidth rate allowed on server, 0 == unlimited
 sv_maxreplay                             : 0        :                  : Maximum replay time in seconds
@@ -1669,6 +1670,7 @@ sv_vote_quorum_ratio                     : 0        : , "sv", "nf"     : The min
 sv_vote_timer_allow_early_finish         : 1        : , "sv"           : If all votes are in, whether to end the vote (for debugging)
 sv_vote_timer_duration                   : 15       : , "sv"           : How long to allow voting on an issue
 sv_vote_ui_hide_disabled_issues          : 1        : , "sv"           : Suppress listing of disabled issues in the vote setup screen.
+sv_wallbug                               : 0        : , "sv", "rep"    :
 sv_wateraccelerate                       : 10       : , "sv", "nf", "rep" :
 sv_waterdist                             : 12       : , "sv", "rep"    : Vertical view fixup when eyes are near water plane.
 sv_waterfriction                         : 1        : , "sv", "nf", "rep" :
@@ -1837,4 +1839,4 @@ zombie_decaymin                          : 0        : , "sv"           :
 zombie_moanfreq                          : 1        : , "sv"           :
 zombie_stepfreq                          : 4        : , "sv"           :
 --------------
-1831 total convars/concommands
+1833 total convars/concommands
