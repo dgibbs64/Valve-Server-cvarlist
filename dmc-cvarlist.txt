@@ -53,7 +53,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1179, sv
+mp_timeleft     :     1178, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
@@ -465,7 +465,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1158, sv
+mp_timeleft     :     1157, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
@@ -877,7 +877,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1137, sv
+mp_timeleft     :     1136, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
@@ -1290,7 +1290,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1116, sv
+mp_timeleft     :     1115, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
@@ -1702,7 +1702,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1095, sv
+mp_timeleft     :     1093, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
