@@ -170,11 +170,6 @@ bot_aware_trade                          : 0        : , "sv", "cheat"  : ha4: th
 bot_aware_trade_range                    : 1500     : , "sv", "cheat"  : ha4: a teammate's death this close is ours to trade.
 bot_badarea_episodes                     : 3        : , "sv", "cheat"  : Stuck episodes before a nav area is excluded as a roam/hold goal.
 bot_bhop                                 : 1        : , "sv"           : Bots bunnyhop along long, straight, safe stretches of path (only with sv_newmovement 0).
-
-==> /data/log/script/dysserver-script.log <==
-Dec 20 04:18:07.585 dysserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/dysserver-console.log <==
 bot_bhop_fight                           : 1        : , "sv"           : Bots hop in fights when it pays: closing on a shotgun / melee target, escaping when hurt, dodging an incoming grenade / rocket (bot_bhop is the master switch).
 bot_body_peel                            : 1        : , "sv", "cheat"  : an enemy that shot a jacked-in teammate's body in the last 3 s scores as a top threat
 bot_body_veto_step_s                     : 0        : , "sv", "cheat"  : c1: seconds of friend_body veto before the side step (was 1.0).
