@@ -1609,6 +1609,11 @@ z_boundary_spread_speed                  : 200      : , "sv", "cheat"  :
 z_brawl_chance                           : 2        : , "sv", "cheat"  :
 z_breakable_damage                       : 4        : , "sv", "cheat"  :
 z_burning_lifetime                       : 30       : , "sv", "cheat"  : Number of seconds a burning zombie takes to crisp
+
+==> /data/log/script/l4d2server-script.log <==
+Dec 27 05:22:23.447 l4d2server: SEND: INFO: LinuxGSM version: v26.6.0
+
+==> /data/log/console/l4d2server-console.log <==
 z_carry_max_mass                         : 250      : , "sv", "cheat", "rep" :
 z_chance                                 : 60       : , "sv", "cheat"  :
 z_charge_duration                        : 2        : , "sv", "cheat", "rep" :
@@ -1853,6 +1858,11 @@ z_noise_level_fade_rate                  : 40       : , "sv", "cheat", "rep" : H
 z_noise_level_footstep                   : 135      : , "sv", "cheat"  : How much noise we make with a footstep.
 z_noise_level_hold_time                  : 0        : , "sv", "cheat", "rep" : How long we hold a given noise level before it starts to fade.
 z_noise_level_max                        : 135      : , "sv", "cheat", "rep" : The highest the noise level can go.
+
+==> /data/log/script/l4d2server-script.log <==
+Dec 27 05:22:23.451 l4d2server: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/l4d2server-console.log <==
 z_noise_level_vocalize                   : 135      : , "sv", "cheat"  : How much noise we make when we say things.
 z_non_head_damage_factor_easy            : 2        : , "sv", "cheat"  : Damage to zombie from non-headshots is multiplied by this factor
 z_non_head_damage_factor_expert          : 0        : , "sv", "cheat"  : Damage to zombie from non-headshots is multiplied by this factor
