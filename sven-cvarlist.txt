@@ -117,8 +117,8 @@ mp_teamlist                      :        0 [ ext, prot ]
 mp_teamoverride                  :        1 [ ext ]
 mp_teamplay                      :        0 [ ext, prot ]
 mp_telefrag                      :        1 [ ext, prot ]
-mp_timeleft                      :     5838 [ ext, prot, nolog ]
-mp_timeleft_empty                :      498 [ ext, prot, nolog ]
+mp_timeleft                      :     5821 [ ext, prot, nolog ]
+mp_timeleft_empty                :      481 [ ext, prot, nolog ]
 mp_timelimit                     :       99 [ ext, prot ]
 mp_timelimit_empty               :       10 [ ext, prot ]
 mp_voteallow                     :        1 [ ext, prot ]
@@ -245,11 +245,6 @@ sk_player_stomach                :        1 [ ext, prot ]
 sk_plr_357_bullet                :       66 [ ext, prot ]
 sk_plr_762_bullet                :      110 [ ext, prot ]
 sk_plr_9mm_bullet                :       12 [ ext, prot ]
-
-==> /data/log/script/svenserver-script.log <==
-Dec 13 12:47:04.494 svenserver: SEND: PASS: Command "cvarlist" sent to console
-
-==> /data/log/console/svenserver-console.log <==
 sk_plr_9mmAR_bullet              :        8 [ ext, prot ]
 sk_plr_9mmAR_grenade             :      100 [ ext, prot ]
 sk_plr_buckshot                  :        9 [ ext, prot ]
@@ -415,15 +410,15 @@ weaponmode_shotgun               :        0 [ ext, prot ]
 cvarlist ? for syntax
 
 ==> /data/log/script/svenserver-script.log <==
-Dec 13 12:47:04.504 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 13 12:47:04.506 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 13 12:47:24.589 svenserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 05:48:26.652 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 05:48:26.657 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 05:48:46.777 svenserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/svenserver-console.log <==
 cvarlist
 
 ==> /data/log/script/svenserver-script.log <==
-Dec 13 12:47:25.567 svenserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 27 05:48:47.923 svenserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/svenserver-console.log <==
 CVar List
@@ -545,8 +540,8 @@ mp_teamlist                      :        0 [ ext, prot ]
 mp_teamoverride                  :        1 [ ext ]
 mp_teamplay                      :        0 [ ext, prot ]
 mp_telefrag                      :        1 [ ext, prot ]
-mp_timeleft                      :     5816 [ ext, prot, nolog ]
-mp_timeleft_empty                :      476 [ ext, prot, nolog ]
+mp_timeleft                      :     5800 [ ext, prot, nolog ]
+mp_timeleft_empty                :      460 [ ext, prot, nolog ]
 mp_timelimit                     :       99 [ ext, prot ]
 mp_timelimit_empty               :       10 [ ext, prot ]
 mp_voteallow                     :        1 [ ext, prot ]
@@ -838,15 +833,27 @@ weaponmode_shotgun               :        0 [ ext, prot ]
 cvarlist ? for syntax
 
 ==> /data/log/script/svenserver-script.log <==
-Dec 13 12:47:25.577 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 13 12:47:25.579 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 13 12:47:45.663 svenserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 05:48:47.938 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 05:48:47.942 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 05:48:50.913 svenserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 05:48:50.982 svenserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 27 05:48:52.856 svenserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 27 05:48:54.485 svenserver: MONITOR: INFO: Checking session: CHECKING
+Dec 27 05:48:54.706 svenserver: MONITOR: PASS: Checking session: OK
+Dec 27 05:48:56.323 svenserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 27 05:48:56.813 svenserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 27 05:48:56.818 svenserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 27 05:48:56.822 svenserver: MONITOR: INFO: Players: 0/16
+Dec 27 05:48:56.826 svenserver: MONITOR: INFO: Map: svencoop1
+Dec 27 05:48:56.841 svenserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 27 05:48:56.845 svenserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 27 05:49:08.667 svenserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/svenserver-console.log <==
 cvarlist
 
 ==> /data/log/script/svenserver-script.log <==
-Dec 13 12:47:46.646 svenserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 27 05:49:09.213 svenserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/svenserver-console.log <==
 CVar List
@@ -968,8 +975,8 @@ mp_teamlist                      :        0 [ ext, prot ]
 mp_teamoverride                  :        1 [ ext ]
 mp_teamplay                      :        0 [ ext, prot ]
 mp_telefrag                      :        1 [ ext, prot ]
-mp_timeleft                      :     5795 [ ext, prot, nolog ]
-mp_timeleft_empty                :      455 [ ext, prot, nolog ]
+mp_timeleft                      :     5778 [ ext, prot, nolog ]
+mp_timeleft_empty                :      438 [ ext, prot, nolog ]
 mp_timelimit                     :       99 [ ext, prot ]
 mp_timelimit_empty               :       10 [ ext, prot ]
 mp_voteallow                     :        1 [ ext, prot ]
@@ -1261,27 +1268,15 @@ weaponmode_shotgun               :        0 [ ext, prot ]
 cvarlist ? for syntax
 
 ==> /data/log/script/svenserver-script.log <==
-Dec 13 12:47:46.656 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 13 12:47:46.658 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 13 12:47:57.365 svenserver: CORE: PASS: Using cached IP as public IP address
-Dec 13 12:47:58.159 svenserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 13 12:48:00.146 svenserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 13 12:48:01.767 svenserver: MONITOR: INFO: Checking session: CHECKING
-Dec 13 12:48:01.982 svenserver: MONITOR: PASS: Checking session: OK
-Dec 13 12:48:03.595 svenserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
-Dec 13 12:48:03.982 svenserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Dec 13 12:48:03.985 svenserver: MONITOR: INFO: Server name: LinuxGSM
-Dec 13 12:48:03.987 svenserver: MONITOR: INFO: Players: 0/16
-Dec 13 12:48:03.990 svenserver: MONITOR: INFO: Map: svencoop1
-Dec 13 12:48:03.999 svenserver: MONITOR: INFO: LinuxGSM version: v26.6.0
-Dec 13 12:48:04.162 svenserver: MONITOR: PASS: core_exit.sh exiting with code: 0
-Dec 13 12:48:06.741 svenserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 05:49:09.228 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 05:49:09.232 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 05:49:29.354 svenserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/svenserver-console.log <==
 cvarlist
 
 ==> /data/log/script/svenserver-script.log <==
-Dec 13 12:48:07.724 svenserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 27 05:49:30.497 svenserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/svenserver-console.log <==
 CVar List
@@ -1403,8 +1398,8 @@ mp_teamlist                      :        0 [ ext, prot ]
 mp_teamoverride                  :        1 [ ext ]
 mp_teamplay                      :        0 [ ext, prot ]
 mp_telefrag                      :        1 [ ext, prot ]
-mp_timeleft                      :     5774 [ ext, prot, nolog ]
-mp_timeleft_empty                :      434 [ ext, prot, nolog ]
+mp_timeleft                      :     5757 [ ext, prot, nolog ]
+mp_timeleft_empty                :      417 [ ext, prot, nolog ]
 mp_timelimit                     :       99 [ ext, prot ]
 mp_timelimit_empty               :       10 [ ext, prot ]
 mp_voteallow                     :        1 [ ext, prot ]
@@ -1696,9 +1691,9 @@ weaponmode_shotgun               :        0 [ ext, prot ]
 cvarlist ? for syntax
 
 ==> /data/log/script/svenserver-script.log <==
-Dec 13 12:48:07.733 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 13 12:48:07.736 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 13 12:48:27.819 svenserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 05:49:30.513 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 05:49:30.517 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 05:49:50.638 svenserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/svenserver-console.log <==
 cvarlist
@@ -1821,8 +1816,8 @@ mp_teamlist                      :        0 [ ext, prot ]
 mp_teamoverride                  :        1 [ ext ]
 mp_teamplay                      :        0 [ ext, prot ]
 mp_telefrag                      :        1 [ ext, prot ]
-mp_timeleft                      :     5753 [ ext, prot, nolog ]
-mp_timeleft_empty                :      413 [ ext, prot, nolog ]
+mp_timeleft                      :     5736 [ ext, prot, nolog ]
+mp_timeleft_empty                :      396 [ ext, prot, nolog ]
 mp_timelimit                     :       99 [ ext, prot ]
 mp_timelimit_empty               :       10 [ ext, prot ]
 mp_voteallow                     :        1 [ ext, prot ]
@@ -1847,6 +1842,11 @@ net_showdrop                     :        0
 net_showpackets                  :        0
 npc_dropweapons                  :        0 [ ext, prot, nolog ]
 pausable                         :        0 [ sv ]
+
+==> /data/log/script/svenserver-script.log <==
+Dec 27 05:49:51.783 svenserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/svenserver-console.log <==
 plugin_list_file                 :        0 [ ext, prot ]
 port                             :    27015
 rcon_password                    :        0 [ prot ]
@@ -2114,6 +2114,17 @@ weaponmode_shotgun               :        0 [ ext, prot ]
 cvarlist ? for syntax
 
 ==> /data/log/script/svenserver-script.log <==
-Dec 13 12:48:28.799 svenserver: SEND: PASS: Command "cvarlist" sent to console
-Dec 13 12:48:28.809 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 13 12:48:28.812 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 05:49:51.798 svenserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 05:49:51.802 svenserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 05:49:56.944 svenserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 05:49:57.837 svenserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 27 05:50:00.736 svenserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 27 05:50:01.637 svenserver: MONITOR: INFO: Checking session: CHECKING
+Dec 27 05:50:01.858 svenserver: MONITOR: PASS: Checking session: OK
+Dec 27 05:50:03.475 svenserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 27 05:50:03.956 svenserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 27 05:50:03.961 svenserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 27 05:50:03.965 svenserver: MONITOR: INFO: Players: 0/16
+Dec 27 05:50:03.969 svenserver: MONITOR: INFO: Map: svencoop1
+Dec 27 05:50:03.983 svenserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 27 05:50:03.987 svenserver: MONITOR: PASS: core_exit.sh exiting with code: 0
