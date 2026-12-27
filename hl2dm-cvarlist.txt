@@ -365,11 +365,6 @@ global_set                               : cmd      :                  : global_
 god                                      : cmd      :                  : Toggle. Player becomes invulnerable.
 groundlist                               : cmd      :                  : Display ground entity list <index>
 hammer_update_entity                     : cmd      :                  : Updates the entity's position/angles when in edit mode
-
-==> /data/log/script/hl2dmserver-script.log <==
-Dec 20 04:31:16.631 hl2dmserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/hl2dmserver-console.log <==
 hammer_update_safe_entities              : cmd      :                  : Updates entities in the map that can safely be updated (don't have parents or are affected by constraints). Also excludes entities mentioned in any hammer_updateignorelist objects in this map.
 hap_airboat_gun_mag                      : 3        : , "sv"           :
 hap_turret_mag                           : 5        : , "sv"           :
