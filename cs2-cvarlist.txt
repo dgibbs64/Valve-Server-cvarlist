@@ -471,6 +471,11 @@ imgui_default_font_size                                                         
 imgui_set_selection                                                              : cmd              : sv, cheat                        : Sets ImGui selection
 imgui_set_status_text                                                            : cmd              : sv, cheat                        : Sets ImGui header status text
 incrementvar                                                                     : cmd              : norecord, release                : Increment specified convar value.
+
+==> /data/log/script/cs2server-script.log <==
+Dec 27 04:39:54.871 cs2server: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/cs2server-console.log <==
 inferno_child_spawn_interval_multiplier                                          : 0.1              : sv, cheat                        : Amount spawn interval increases for each child
 inferno_child_spawn_max_depth                                                    : 4                : sv, rep, release                 :
 inferno_ct_experiment                                                            : true             : sv, rep, cheat                   : enable ct incendiary experiment
@@ -1525,6 +1530,11 @@ sv_airaccelerate                                                                
 sv_allchat                                                                       : true             : sv, nf, release                  : Players can receive all other players' text chat, no death restrictions
 sv_allow_annotations_access_level                                                : 1                : sv, rep, release                 : 0:off | 1: view-only | 2: edit.
 sv_allow_approximate_spawns                                                      : false            : sv, rep, release                 : Test spawn points for occupancy. Fall back to placing players in the nearest empty space instead of overlapping.
+
+==> /data/log/script/cs2server-script.log <==
+Dec 27 04:39:54.886 cs2server: SEND: INFO: LinuxGSM version: v26.6.0
+
+==> /data/log/console/cs2server-console.log <==
 sv_allow_votes                                                                   : true             : sv, release                      : Allow voting?
 sv_alltalk                                                                       : false            : sv, nf, release                  : Players can hear all other players' voice communication, no team restrictions
 sv_annotation_limits_max_rounds_per_half                                         : -1               : sv, rep, release                 : Hard limit on maximum number of rounds (per half) that annotations can be seen in a live match
@@ -1841,6 +1851,11 @@ tv_broadcast                                                                    
 tv_broadcast1                                                                    : false            : release                          : Automatically broadcasts all games as GOTV[1] demos through Steam.
 tv_broadcast_keyframe_interval                                                   : 3                : release                          : The frequency, in seconds, of sending keyframes and delta fragments to the broadcast relay server
 tv_broadcast_keyframe_interval1                                                  : 3                : release                          : The frequency, in seconds, of sending keyframes and delta fragments to the broadcast1 relay server
+
+==> /data/log/script/cs2server-script.log <==
+Dec 27 04:39:54.891 cs2server: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/cs2server-console.log <==
 tv_broadcast_max_requests                                                        : 20               : release                          : Max number of broadcast http requests in flight. If there is a network issue, the requests may start piling up, degrading server performance. If more than the specified number of requests are in flight, the new requests are dropped.
 tv_broadcast_max_requests1                                                       : 20               : release                          : Max number of broadcast1 http requests in flight. If there is a network issue, the requests may start piling up, degrading server performance. If more than the specified number of requests are in flight, the new requests are dropped.
 tv_broadcast_spew_threshold                                                      : 0.1              : release                          : The threshold, in seconds, that we'll spew about the snapshot tick
