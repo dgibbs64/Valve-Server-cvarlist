@@ -53,7 +53,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1178, sv
+mp_timeleft     :     1089, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
@@ -409,7 +409,21 @@ voice_serverdebug :        0
 --------------
 406 Total CVars
 CvarList ? for syntax
+
+==> /data/log/script/dmcserver-script.log <==
+Dec 27 04:39:43.576 dmcserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:39:43.580 dmcserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:40:03.131 dmcserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 04:40:03.699 dmcserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 04:40:04.293 dmcserver: MONITOR: PASS: Using cached IP as public IP address
+
+==> /data/log/console/dmcserver-console.log <==
 cvarlist
+
+==> /data/log/script/dmcserver-script.log <==
+Dec 27 04:40:04.831 dmcserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/dmcserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -465,7 +479,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1157, sv
+mp_timeleft     :     1067, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
@@ -821,7 +835,29 @@ voice_serverdebug :        0
 --------------
 406 Total CVars
 CvarList ? for syntax
+
+==> /data/log/script/dmcserver-script.log <==
+Dec 27 04:40:04.845 dmcserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:40:04.849 dmcserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:40:05.806 dmcserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 27 04:40:07.434 dmcserver: MONITOR: INFO: Checking session: CHECKING
+Dec 27 04:40:07.653 dmcserver: MONITOR: PASS: Checking session: OK
+Dec 27 04:40:09.268 dmcserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 27 04:40:09.736 dmcserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 27 04:40:09.740 dmcserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 27 04:40:09.744 dmcserver: MONITOR: INFO: Players: 0/16
+Dec 27 04:40:09.748 dmcserver: MONITOR: INFO: Map: dcdm5
+Dec 27 04:40:09.761 dmcserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:40:09.766 dmcserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:40:24.968 dmcserver: CORE: PASS: Using cached IP as public IP address
+
+==> /data/log/console/dmcserver-console.log <==
 cvarlist
+
+==> /data/log/script/dmcserver-script.log <==
+Dec 27 04:40:26.822 dmcserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/dmcserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -877,7 +913,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1136, sv
+mp_timeleft     :     1046, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
@@ -1233,8 +1269,19 @@ voice_serverdebug :        0
 --------------
 406 Total CVars
 CvarList ? for syntax
-[S_API FAIL] Tried to access Steam interface SteamNetworkingUtils004 before SteamAPI_Init succeeded.
+
+==> /data/log/script/dmcserver-script.log <==
+Dec 27 04:40:26.969 dmcserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:40:26.101 dmcserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:40:46.220 dmcserver: CORE: PASS: Using cached IP as public IP address
+
+==> /data/log/console/dmcserver-console.log <==
 cvarlist
+
+==> /data/log/script/dmcserver-script.log <==
+Dec 27 04:40:47.334 dmcserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/dmcserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -1290,7 +1337,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1115, sv
+mp_timeleft     :     1025, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
@@ -1646,11 +1693,23 @@ voice_serverdebug :        0
 --------------
 406 Total CVars
 CvarList ? for syntax
+
+==> /data/log/script/dmcserver-script.log <==
+Dec 27 04:40:47.349 dmcserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:40:47.353 dmcserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:41:07.470 dmcserver: CORE: PASS: Using cached IP as public IP address
+
+==> /data/log/console/dmcserver-console.log <==
 cvarlist
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
 bannedcfgfile   :        0
+
+==> /data/log/script/dmcserver-script.log <==
+Dec 27 04:41:08.583 dmcserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/dmcserver-console.log <==
 clientport      :    27005
 clockwindow     :    0.500
 console         :        0, a
@@ -1702,7 +1761,7 @@ mp_logfile      :        1, sv
 mp_teamlist     :        0, sv
 mp_teamoverride :        1
 mp_teamplay     :        0, sv
-mp_timeleft     :     1093, sv
+mp_timeleft     :     1004, sv
 mp_timelimit    :       20, sv
 mp_weaponstay   :        1, sv
 multicastport   :    27025
@@ -2058,3 +2117,19 @@ voice_serverdebug :        0
 --------------
 406 Total CVars
 CvarList ? for syntax
+
+==> /data/log/script/dmcserver-script.log <==
+Dec 27 04:41:08.597 dmcserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:41:08.601 dmcserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:41:09.862 dmcserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 04:41:10.752 dmcserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 27 04:41:12.626 dmcserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 27 04:41:14.254 dmcserver: MONITOR: INFO: Checking session: CHECKING
+Dec 27 04:41:14.473 dmcserver: MONITOR: PASS: Checking session: OK
+Dec 27 04:41:16.883 dmcserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 27 04:41:16.567 dmcserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 27 04:41:16.571 dmcserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 27 04:41:16.575 dmcserver: MONITOR: INFO: Players: 0/16
+Dec 27 04:41:16.579 dmcserver: MONITOR: INFO: Map: dcdm5
+Dec 27 04:41:16.593 dmcserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:41:16.597 dmcserver: MONITOR: PASS: core_exit.sh exiting with code: 0
