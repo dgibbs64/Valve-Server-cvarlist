@@ -329,9 +329,11 @@ fof_mpbot_crate_guard                    : 1        : , "sv"           : How kee
 fof_mpbot_debug                          : 0        : , "sv"           : 1: console decisions, 2: + overlays (path, threats, look)
 fof_mpbot_dump                           : cmd      :                  : Print the state of every multiplayer bot (or of the one you look at) to the console
 fof_mpbot_enable                         : 1        : , "sv"           : Use the multiplayer bot (CFoFMPBot) for new bots outside Course mode. 0 = legacy bot everywhere
-fof_mpbot_freeze_log                     : 1        : , "sv"           : Print a multiplayer bot's full state to the console when it has not moved for 5 s while alive (once per 15 s per bot)
+fof_mpbot_freeze_log                     : 1        : , "sv"           : Print a multiplayer bot's full state to the console when the watchdog had to set it free: it stood on one spot for no reason (once per 15 s per bot)
 fof_mpbot_hearing_scale                  : 1        : , "sv"           : Multiplier of every noise radius heard by the multiplayer bots
 fof_mpbot_heatmap                        : 0        : , "sv"           : How much the multiplayer bots avoid places where many players die (0 = ignore the statistics)
+fof_mpbot_hittest                        : 0        : , "sv", "cheat"  : Hit detection test: multiplayer bots do not fight, they run around at random near where they stand, spinning, jumping and crouching (hard case for matching client and server hitboxes). Use with sv_showimpacts 1, sv_showimpacts_info 1, fof_ghosthits_dump
+fof_mpbot_hittest_parts                  : 15       : , "sv", "cheat"  : What the bots do in fof_mpbot_hittest, added up: 1 run, 2 turn (yaw and pitch), 4 jump, 8 crouch. 15 = everything
 fof_mpbot_kick                           : cmd      :                  : Kick every multiplayer bot
 fof_mpbot_path_log                       : 0        : , "sv"           : Print to the console why a multiplayer bot route failed or was cut short (once per 5 s per bot)
 fof_mpbot_path_variety                   : 0        : , "sv"           : Random cost added per area to multiplayer bot routes so they do not always pick the same path (0 = deterministic)
@@ -367,11 +369,13 @@ fof_sv_elm_freevision                    : 0        : , "sv", "rep"    :
 fof_sv_elm_norespawn                     : 0        : , "sv", "rep"    :
 fof_sv_elm_roundtime                     : 240      : , "sv", "rep"    :
 fof_sv_elm_spawn_debug                   : 0        : , "sv"           : Draw the team spawn spots chosen for the round (listen server) and print their distances
+fof_sv_fallattack_damage                 : 30       : , "sv"           : Damage done to an enemy by landing on him, per 128 units fallen. 0: off, normal fall damage
 fof_sv_force_spect                       : 0        : , "sv", "rep"    :
 fof_sv_force_weapons                     : 0        : , "sv"           : Forces one or several weapons to be used by every player. Set to 1 to enable
 fof_sv_force_weapons_list                : 0        : , "sv"           : Accepts weapon names separated by commas. Examples: 'weapon_coltnavy,weapon_knife'
 fof_sv_ghost_town                        : 0        : , "sv", "rep"    :
 fof_sv_ghost_town_xbow                   : 0        : , "sv", "rep"    :
+fof_sv_hatless_penalty                   : 1        : , "sv"           : Players who lose their hat can't increase their killstreak until they pick up another one
 fof_sv_headshots_only                    : 0        : , "sv", "rep"    :
 fof_sv_health_max                        : 100      : , "sv", "nf", "rep" :
 fof_sv_item_respawn_time                 : 60       : , "sv", "nf"     :
@@ -698,12 +702,7 @@ mem_test                                 : cmd      :                  :
 mem_test_each_frame                      : 0        :                  : Run heap check at end of every frame
 mem_test_every_n_seconds                 : 0        :                  : Run heap check at a specified interval
 mem_vcollide                             : cmd      :                  : Dumps the memory used by vcollides
-memory                                   : cmd      :
-==> /data/log/script/fofserver-script.log <==
-Dec 20 04:25:39.730 fofserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/fofserver-console.log <==
-     : Print memory stats.
+memory                                   : cmd      :                  : Print memory stats.
 memory_diff                              : cmd      :                  : show memory stats relative to snapshot
 memory_list                              : cmd      :                  : dump memory list (linux only)
 memory_mark                              : cmd      :                  : snapshot current allocation status
@@ -1639,7 +1638,7 @@ sv_dump_edicts                           : cmd      :                  : Display
 sv_dumpstringtables                      : 0        : , "cheat"        :
 sv_enableoldqueries                      : 0        :                  : Enable support for old style (HL1) server queries
 sv_filterban                             : 1        :                  : Set packet filtering by IP mode
-sv_fof_ghosthits                         : 1        : , "sv", "rep"    : Collect ghost hit statistics (bullets the shooter's client predicted into a player that the server didn't hit): table in the consoles at the end of the match and with fof_ghosthits_dump. 2: the end of match table also goes to ghosthits.txt in the mod folder.
+sv_fof_ghosthits                         : 1        : , "sv", "rep"    : Collect ghost hit statistics (bullets the shooter's client predicted into a player that the server didn't hit): tables in the consoles at the end of the match and with fof_ghosthits_dump. 2: the end of match tables also go to ghosthits.txt in the mod folder.
 sv_forcepreload                          : 0        : , "a"            : Force server side preloading.
 sv_friction                              : 4        : , "sv", "nf", "rep" : World friction.
 sv_friends_only                          : 0        :                  : Whether or not only friends should be allowed to join the game
@@ -1649,7 +1648,8 @@ sv_hudhint_sound                         : 1        : , "sv", "rep"    :
 sv_infinite_aux_power                    : 0        : , "sv", "cheat"  :
 sv_ladder_angle                          : -1       : , "sv", "rep"    : Cos of angle of incidence to ladder perpendicular for applying ladder_dampen
 sv_ladder_dampen                         : 0        : , "sv", "rep"    : Amount to dampen perpendicular movement on a ladder
-sv_lagcomp_drawn_time                    : 1        : , "sv", "cheat"  : Rewind other players to the exact time the shooter's client drew them at (CUserCmd::drawn_tick_offset), within 2 ticks of the usual whole tick. 0: the whole tick, as before.
+sv_lagcomp_drawn_time                    : 1        : , "sv", "cheat"  : Rewind other players to the exact time the shooter's client drew them at (CUserCmd::drawn_tick_offset), up to 5 ticks before the usual whole tick. 0: the whole tick, as before.
+sv_lagcomp_sent_ticks                    : 1        : , "sv", "cheat"  : Rewind other players along the path the shooter's client draws between the updates it was sent. 0: along every server tick, as before (differs when updates are rarer than ticks: sv_maxupdaterate, cl_updaterate, rate).
 sv_lan                                   : 0        :                  : Server is a lan server ( no heartbeat, no authentication, no non-class C addresses )
 sv_log_onefile                           : 0        : , "a"            : Log server information to only one file.
 sv_logbans                               : 1        : , "a"            : Log server bans in the server logs.
@@ -1740,7 +1740,7 @@ sv_script_think_interval                 : 0        : , "sv"           :
 sv_setsteamaccount                       : cmd      :                  : token Set game server account token to use for logging in to a persistent game server account
 sv_show_crosshair_target                 : 0        : , "sv"           :
 sv_showimpacts                           : 0        : , "sv", "cheat", "rep" : Shows client (red) and server (blue) bullet impact point
-sv_showimpacts_info                      : 0        : , "sv", "cheat", "rep" : With sv_showimpacts 1: for every hit player print the pose the hitboxes were built from, on the server (moved back by lag compensation, printed to the shooter's console as [impact SV]) and on the client (as the last frame drew him, [impact CL]). Same cmd and ent = same shot.
+sv_showimpacts_info                      : 0        : , "sv", "cheat", "rep" : With sv_showimpacts 1: for every hit player print the pose the hitboxes were built from, on the server (moved back by lag compensation, printed to the shooter's console as [impact SV]) and on the client (as the last frame drew him, [impact CL]). Same cmd and ent = same shot. CL upd: ticks from the drawn time to the newest update (below 0: none newer, the client guesses), gap: ticks between the updates he is drawn from.
 sv_showladders                           : 0        : , "sv"           : Show bbox and dismount points for all ladders (must be set before level load.)
 sv_showlagcompensation                   : 0        : , "sv", "cheat"  : Show lag compensated hitboxes whenever a player is lag compensated.
 sv_shutdown                              : cmd      :                  : Sets the server to shutdown next time it's empty
@@ -1782,6 +1782,7 @@ sv_vote_quorum_ratio                     : 0        : , "sv", "nf"     : The min
 sv_vote_timer_allow_early_finish         : 1        : , "sv"           : If all votes are in, whether to end the vote (for debugging)
 sv_vote_timer_duration                   : 15       : , "sv"           : How long to allow voting on an issue
 sv_vote_ui_hide_disabled_issues          : 1        : , "sv"           : Suppress listing of disabled issues in the vote setup screen.
+sv_wallbug                               : 0        : , "sv", "rep"    :
 sv_waterdist                             : 12       : , "sv", "rep"    : Vertical view fixup when eyes are near water plane.
 sv_wpn_sway_pred_legacy                  : 1        : , "sv", "cheat", "rep" :
 sys_minidumpexpandedspew                 : 1        :                  :
@@ -1949,4 +1950,4 @@ zombie_decaymin                          : 0        : , "sv"           :
 zombie_moanfreq                          : 1        : , "sv"           :
 zombie_stepfreq                          : 4        : , "sv"           :
 --------------
-1943 total convars/concommands
+1949 total convars/concommands
