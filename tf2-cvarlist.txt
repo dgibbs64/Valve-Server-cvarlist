@@ -17,6 +17,11 @@ ai_debug_expressions                     : 0        : , "sv"           : Show ra
 ai_debug_follow                          : 0        : , "sv"           :
 ai_debug_loners                          : 0        : , "sv"           :
 ai_debug_looktargets                     : 0        : , "sv"           :
+
+==> /data/log/script/tf2server-script.log <==
+Dec 27 05:53:40.785 tf2server: SEND: PASS: core_exit.sh exiting with code: 0
+
+==> /data/log/console/tf2server-console.log <==
 ai_debug_los                             : 0        : , "sv", "cheat"  : NPC Line-Of-Sight debug mode. If 1, solid entities that block NPC LOC will be highlighted with white bounding boxes. If 2, it'll show non-solid entities that would do it if they were solid.
 ai_debug_nav                             : 0        : , "sv"           :
 ai_debug_node_connect                    : cmd      :                  : Debug the attempted connection between two nodes
@@ -128,11 +133,6 @@ bot_hurt                                 : cmd      :                  : Hurt a 
 bot_jump                                 : 0        : , "sv", "cheat"  : Force all bots to repeatedly jump.
 bot_kick                                 : cmd      :                  : Remove a bot by name, or an entire team ('red' or 'blue'), or all bots ('all').
 bot_kill                                 : cmd      :                  : Kills a bot. Usage: bot_kill <bot name>
-
-==> /data/log/script/tf2server-script.log <==
-Dec 20 05:41:36.796 tf2server: SEND: INFO: LinuxGSM version: v26.6.0
-
-==> /data/log/console/tf2server-console.log <==
 bot_mimic                                : 0        : , "sv"           : Bot uses usercmd of player by index.
 bot_mimic_inverse                        : 0        : , "sv"           : Bot uses usercmd of player by index.
 bot_mimic_yaw_offset                     : 180      : , "sv"           : Offsets the bot yaw.
@@ -854,11 +854,6 @@ particle_test_attach_mode                : 0        : , "sv", "cheat"  : Possibl
 particle_test_file                       : 0        : , "sv", "cheat"  : Name of the particle system to dynamically spawn
 particle_test_start                      : cmd      :                  : Dispatches the test particle system with the parameters specified in particle_test_file,  particle_test_attach_mode and particle_test_attach_param on the entity the player is looking at.  Arguments:    {entity_name} / {class_name} / no argument picks what player is looking at
 particle_test_stop                       : cmd      :                  : Stops all particle systems on the selected entities.  Arguments:    {entity_name} / {class_name} / no argument picks what player is looking at
-
-==> /data/log/script/tf2server-script.log <==
-Dec 20 05:41:36.803 tf2server: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/tf2server-console.log <==
 password                                 : 0        : , "a", "norecord" : Current server access password
 path                                     : cmd      :                  : Show the engine filesystem path.
 pause                                    : cmd      :                  : Toggle the server pause state.
