@@ -569,11 +569,6 @@ mat_wireframe                            : 0        : , "cheat"        :
 matchmakingport                          : 27025    :                  : Host Matchmaking port
 maxplayers                               : cmd      :                  : Change the maximum number of players allowed on this server.
 mem_compact                              : cmd      :                  :
-
-==> /data/log/script/tf2cserver-script.log <==
-Dec 20 05:45:11.495 tf2cserver: SEND: PASS: core_exit.sh exiting with code: 0
-
-==> /data/log/console/tf2cserver-console.log <==
 mem_dump                                 : cmd      :                  : Dump memory stats to text file.
 mem_dumpstats                            : 0        :                  : Dump current and max heap usage info to console at end of frame ( set to 2 for continuous output )
 mem_eat                                  : cmd      :                  :
@@ -635,7 +630,7 @@ mp_forcewin                              : cmd      :                  : Forces 
 mp_fraglimit                             : 0        : , "sv", "nf", "rep" : The number of kills at which the map ends
 mp_friendlyfire                          : 0        : , "sv", "nf", "rep" : Allows team members to injure other members of their team
 mp_highlander                            : 0        : , "sv", "nf", "rep" : Allow only 1 of each player class type.
-mp_holiday_nogifts                       : 0        : , "sv", "nf"     : Set to 1 to prevent holiday gifts from spawning when players are killed.
+mp_holiday_nogifts                       : 1        : , "sv", "nf"     : Set to 1 to prevent holiday gifts from spawning when players are killed.
 mp_humans_must_join_team                 : 0        : , "sv", "rep"    : Restricts human players to a single team {any, blue, red, spectator}
 mp_idledealmethod                        : 1        : , "sv"           : Deals with Idle Players. 1 = Sends them into Spectator mode then kicks them if they're still idle, 2 = Kicks them out of the game;
 mp_idlemaxtime                           : 3        : , "sv"           : Maximum time a player is allowed to be idle (in minutes)
@@ -1606,6 +1601,8 @@ tf2c_rollback_sentry_sapper_resist       : 0        : , "sv", "nf"     : Reverts
 tf2c_rollback_spy_speed                  : 0        : , "sv", "nf", "rep" : Revert Spy's movespeed to 300 (currently 320), as it was before July 2016.
 tf2c_rollback_sticky_bomb                : 0        : , "sv", "nf", "rep" : Reverts sticky behavior to as it was before the Smissmiss 2014 patch.
 tf2c_rollback_teleporter_cost            : 0        : , "sv", "nf", "rep" : Set the cost of teleporters back to 125 metal, as before Meet Your Match.
+tf2c_scythe_meter_afterburn_tick         : 10       : , "sv", "nf", "rep" : Harvester meter gained per afterburn tick
+tf2c_scythe_meter_max                    : 500      : , "sv", "nf", "rep" : Harvester meter capacity
 tf2c_sentrygun_oldtracer                 : 0        : , "sv"           : Whether the server should relay the old HL2 sentry tracer, for performance reasons.
 tf2c_sentrytracer_bucketsize             : 45       : , "sv"           :
 tf2c_setup_building_boost                : 1        : , "sv", "nf"     : Double the amount of metal applied (per wrench hit) when upgrading buildings during the setup period.
@@ -1645,6 +1642,8 @@ tf2c_vote_issue_change_civilian_teleport : 0        : , "sv"           : Keep Ci
 tf_activate_team                         : cmd      :                  : Activates inactive team(s). (e.g. 'tf_activate_team green', 'tf_activate_team green yellow')
 tf_activeteams_clear_players             : 1        : , "sv", "rep"    : Minimum number of teams allowed to exist.  CAUTION: Setting this will prevent map logic or scripts from going under this number
 tf_activeteams_min                       : 2        : , "sv", "rep"    : Minimum number of teams allowed to exist.  CAUTION: Setting this will prevent map logic or scripts from going under this number
+tf_afterburn_damage                      : 4        : , "sv", "nf", "rep" : Afterburn damage per tick
+tf_afterburn_duration                    : 7        : , "sv", "nf", "rep" : Afterburn duration in seconds
 tf_airblast_cray                         : 1        : , "sv", "cheat"  : Use alternate cray airblast logic globally.
 tf_airblast_cray_debug                   : 0        : , "sv", "cheat"  : Enable debugging overlays & output for cray airblast.  Value is length of time to show debug overlays in seconds.
 tf_airblast_cray_ground_minz             : 100      : , "sv", "cheat"  : If set, cray airblast ensures the target has this minimum Z velocity after reflections and impulse have been applied. Set to 268.3281572999747 for exact old airblast Z behavior.
@@ -2285,4 +2284,4 @@ xbox_throttlebias                        : 100      : , "a", "sv"      :
 xbox_throttlespoof                       : 200      : , "a", "sv"      :
 xc_crouch_debounce                       : 0        : , "sv"           :
 --------------
-2279 total convars/concommands
+2283 total convars/concommands
