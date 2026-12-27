@@ -461,15 +461,15 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/dodserver-script.log <==
-Dec 20 04:10:50.358 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 20 04:10:50.361 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 20 04:11:10.463 dodserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 04:45:19.966 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:45:19.970 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:45:40.911 dodserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/dodserver-console.log <==
 cvarlist
 
 ==> /data/log/script/dodserver-script.log <==
-Dec 20 04:11:11.535 dodserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 27 04:45:41.236 dodserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/dodserver-console.log <==
 CVar List
@@ -935,13 +935,17 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/dodserver-script.log <==
-Dec 20 04:11:11.548 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 20 04:11:11.552 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 20 04:11:31.656 dodserver: CORE: PASS: Using cached IP as public IP address
-Dec 20 04:11:32.153 dodserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 04:45:41.252 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:45:41.256 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:46:01.378 dodserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/dodserver-console.log <==
 cvarlist
+
+==> /data/log/script/dodserver-script.log <==
+Dec 27 04:46:02.530 dodserver: SEND: PASS: Command "cvarlist" sent to console
+
+==> /data/log/console/dodserver-console.log <==
 CVar List
 --------------
 _sv_override_scientist_mdl :        0
@@ -1405,26 +1409,26 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/dodserver-script.log <==
-Dec 20 04:11:32.731 dodserver: SEND: PASS: Command "cvarlist" sent to console
-Dec 20 04:11:32.743 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 20 04:11:32.746 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 20 04:11:33.135 dodserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 20 04:11:35.752 dodserver: MONITOR: PASS: Using cached IP as public IP address
-Dec 20 04:11:36.701 dodserver: MONITOR: INFO: Checking session: CHECKING
-Dec 20 04:11:36.920 dodserver: MONITOR: PASS: Checking session: OK
-Dec 20 04:11:38.535 dodserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
+Dec 27 04:46:02.547 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:46:02.551 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:46:05.133 dodserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 04:46:06.525 dodserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 27 04:46:08.608 dodserver: MONITOR: PASS: Using cached IP as public IP address
+Dec 27 04:46:09.692 dodserver: MONITOR: INFO: Checking session: CHECKING
+Dec 27 04:46:09.913 dodserver: MONITOR: PASS: Checking session: OK
+Dec 27 04:46:11.530 dodserver: MONITOR: INFO: Querying port: gamedig: 127.0.0.1:27015 : 1 : QUERYING
 
 ==> /data/log/console/dodserver-console.log <==
 [S_API FAIL] Tried to access Steam interface SteamNetworkingUtils004 before SteamAPI_Init succeeded.
 
 ==> /data/log/script/dodserver-script.log <==
-Dec 20 04:11:38.976 dodserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
-Dec 20 04:11:38.980 dodserver: MONITOR: INFO: Server name: LinuxGSM
-Dec 20 04:11:38.984 dodserver: MONITOR: INFO: Players: 0/16
-Dec 20 04:11:38.987 dodserver: MONITOR: INFO: Map: dod_Anzio
-Dec 20 04:11:38.999 dodserver: MONITOR: INFO: LinuxGSM version: v26.6.0
-Dec 20 04:11:39.283 dodserver: MONITOR: PASS: core_exit.sh exiting with code: 0
-Dec 20 04:11:52.848 dodserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 04:46:12.443 dodserver: MONITOR: PASS: Querying port: gamedig: 127.0.0.1:27015 : 1 : OK
+Dec 27 04:46:12.879 dodserver: MONITOR: INFO: Server name: LinuxGSM
+Dec 27 04:46:12.129 dodserver: MONITOR: INFO: Players: 0/16
+Dec 27 04:46:12.171 dodserver: MONITOR: INFO: Map: dod_Anzio
+Dec 27 04:46:12.307 dodserver: MONITOR: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:46:12.347 dodserver: MONITOR: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:46:22.671 dodserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/dodserver-console.log <==
 cvarlist
@@ -1891,16 +1895,16 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/dodserver-script.log <==
-Dec 20 04:11:53.919 dodserver: SEND: PASS: Command "cvarlist" sent to console
-Dec 20 04:11:53.930 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 20 04:11:53.934 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
-Dec 20 04:12:14.425 dodserver: CORE: PASS: Using cached IP as public IP address
+Dec 27 04:46:23.820 dodserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 27 04:46:23.835 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:46:23.839 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:46:43.961 dodserver: CORE: PASS: Using cached IP as public IP address
 
 ==> /data/log/console/dodserver-console.log <==
 cvarlist
 
 ==> /data/log/script/dodserver-script.log <==
-Dec 20 04:12:15.130 dodserver: SEND: PASS: Command "cvarlist" sent to console
+Dec 27 04:46:45.107 dodserver: SEND: PASS: Command "cvarlist" sent to console
 
 ==> /data/log/console/dodserver-console.log <==
 CVar List
@@ -2366,5 +2370,5 @@ voice_serverdebug :        0
 CvarList ? for syntax
 
 ==> /data/log/script/dodserver-script.log <==
-Dec 20 04:12:15.143 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
-Dec 20 04:12:15.146 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
+Dec 27 04:46:45.122 dodserver: SEND: INFO: LinuxGSM version: v26.6.0
+Dec 27 04:46:45.126 dodserver: SEND: PASS: core_exit.sh exiting with code: 0
