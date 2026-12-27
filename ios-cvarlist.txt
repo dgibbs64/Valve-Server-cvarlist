@@ -350,6 +350,19 @@ hostname                                 : 0        :                  : Hostnam
 hostport                                 : 27015    :                  : Host game server port
 hurtme                                   : cmd      :                  : Hurts the player.  Arguments: <health to lose>
 incrementvar                             : cmd      :                  : Increment specified convar value.
+ios_test_goal                            : 2        : , "sv"           : With -iostest: team whose goal the test balls go at (2 = home, 3 = away)
+ios_test_interval                        : 2        : , "sv"           : With -iostest: seconds between test balls
+ios_test_log                             : 1        : , "sv"           : With -iostest: print test balls, keeper touches and goals to the console
+ios_test_maxdist                         : 750      : , "sv"           : With -iostest: furthest shot distance from the goal line
+ios_test_maxheight                       : 100      : , "sv"           : With -iostest: highest shot target height in the goal
+ios_test_maxspeed                        : 1600     : , "sv"           : With -iostest: hardest shot
+ios_test_mindist                         : 450      : , "sv"           : With -iostest: closest shot distance from the goal line
+ios_test_minheight                       : 8        : , "sv"           : With -iostest: lowest shot target height in the goal
+ios_test_minspeed                        : 900      : , "sv"           : With -iostest: slowest shot
+ios_test_setuptime                       : 1        : , "sv"           : With -iostest: seconds the ball sits at the shooting spot before it is struck
+ios_test_shots                           : 0        : , "sv"           : With -iostest: 0 = off, 1 = shots, 2 = crosses, 3 = corners, 4 = chips, 5 = mix
+ios_test_targetwidth                     : 999      : , "sv"           : With -iostest: furthest from the goal centre a shot is aimed (capped at the posts)
+ios_test_width                           : 250      : , "sv"           : With -iostest: how far to each side of the goal centre shots start
 ip                                       : 0        :                  : Overrides IP for multihomed hosts
 kdtree_test                              : cmd      :                  : Tests spatial partition for entities queries.
 key_findbinding                          : cmd      :                  : Find key bound to specified command string.
@@ -602,7 +615,7 @@ mp_waitingforplayers_cancel              : 0        : , "sv"           : Set to 
 mp_waitingforplayers_restart             : 0        : , "sv"           : Set to 1 to start or restart the WaitingForPlayers period.
 mp_waitingforplayers_time                : 0        : , "sv"           : WaitingForPlayers time length in seconds
 mp_weaponstay                            : 0        : , "sv", "nf"     :
-mp_weather                               : 0        : , "sv", "nf", "rep" : Weather (0 = sunny, 1 = rainy, 2 = snowy)
+mp_weather                               : 0        : , "sv", "nf", "rep" : Weather (wh0 = sunny, 1 = rainy, 2 = snowy)
 multvar                                  : cmd      :                  : Multiply specified convar value.
 name                                     : 0        : , "a", "user", "print", "server_can_execute" : Current user name
 namelockid                               : cmd      :                  : Prevent name changes for this userID.
@@ -986,7 +999,7 @@ r_rain_height                            : 500      : , "sv", "rep"    :
 r_rain_initialramp                       : 0        : , "sv", "rep"    :
 r_rain_length                            : 0        : , "sv", "rep"    :
 r_rain_playervelmultiplier               : 1        : , "sv", "rep"    :
-r_rain_radius                            : 700      : , "sv", "rep"    :
+r_rain_radiuws                           : 700      : , "sv", "rep"    :
 r_rain_sidevel                           : 130      : , "sv", "rep"    : How much sideways velocity rain gets.
 r_rain_speed                             : 600      : , "sv", "rep"    :
 r_rain_splashpercentage                  : 0        : , "sv", "rep"    :
@@ -1295,7 +1308,7 @@ sv_replay_instant_enabled                : 1        : , "sv", "nf"     :
 sv_replay_instant_first_enabled          : 1        : , "sv", "nf"     :
 sv_replay_instant_second_enabled         : 0        : , "sv", "nf"     :
 sv_replay_instant_third_enabled          : 1        : , "sv", "nf"     :
-sv_restart                               : cmd      :                  : Usage: sv_restart <countdown in minutes> <is ceremony> <kick-off team> <bottom team>
+sv_restart                               : cmd      :                  : Usage: sv_restart <countdown in minutes> <unused> <kick-off team> <bottom team>
 sv_restrict_aspect_ratio_fov             : 1        : , "rep"          : This can be used to limit the effective FOV of users using wide-screen resolutions with aspect ratios wider than 1.85:1 (slightly wider than 16:9).     0 = do not cap effective FOV     1 = limit the effective FOV on windowed mode users using resolutions         greater than 1.85:1     2 = limit the effective FOV on both windowed mode and full-screen users
 sv_resumematch                           : cmd      :                  :
 sv_savematchdata                         : cmd      :                  :
@@ -1493,4 +1506,4 @@ xbox_throttlebias                        : 100      : , "a", "sv"      :
 xbox_throttlespoof                       : 200      : , "a", "sv"      :
 xc_crouch_debounce                       : 0        : , "sv"           :
 --------------
-1492 total convars/concommands
+1505 total convars/concommands
