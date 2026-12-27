@@ -2194,6 +2194,7 @@ vietnam_zombies_currency_win_wave        : 0        : , "sv", "nf", "rep" : Prov
 vietnam_zombies_default_carry_weight     : 19       : , "sv", "nf", "rep" : Default weapon carry weight for players in Zombie Mode. They can extend it using special items.
 vietnam_zombies_default_nades_amount     : 5        : , "sv", "nf", "rep" : Default grenades amount in Zombie Mode.
 vietnam_zombies_difficulty_mode          : 1        : , "sv", "rep"    : Switch between four (0-4) difficulty modes.
+vietnam_zombies_disconnect_debuff        : 1        : , "sv", "nf"     : Debuff current wave every time a player disconnects during combat phase.
 vietnam_zombies_extramagazine_price      : 3000     : , "sv", "nf", "rep" : Cost of extra magazine perk in zombie mode.
 vietnam_zombies_extramagazine_ratio      : 0        : , "sv", "rep"    : Certain percentage of total ammo per extra magazine perk level.
 vietnam_zombies_extranades_price         : 500      : , "sv", "nf", "rep" : Cost of extra nades perk in zombie mode.
@@ -2574,4 +2575,4 @@ zombie_step_height                       : 18       : , "sv"           :
 zombie_walk_speed                        : 40       : , "sv"           :
 zombie_walk_speed_buffalo                : 40       : , "sv"           :
 --------------
-2573 total convars/concommands
+2574 total convars/concommands
